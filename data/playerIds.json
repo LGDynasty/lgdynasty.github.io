@@ -33995,7 +33995,7 @@
   "sportRadarId": "0b72206e-0b85-43b9-a836-8a538269c2e1",
   "name": "Montes De Oca, Christian",
   "fantraxId": "069xv",
-  "team": "(N/A)",
+  "team": "MIL",
   "position": "RP"
  },
  "069xx": {
@@ -35639,7 +35639,7 @@
   "sportRadarId": "016e7b25-5855-447a-aa10-10372bcc1fa3",
   "name": "Ginkel, Kevin",
   "fantraxId": "03dpg",
-  "team": "ARI",
+  "team": "MIN",
   "position": "RP"
  },
  "10250#40": {
@@ -47317,10 +47317,11 @@
  },
  "06ax2": {
   "rotowireId": 19184,
+  "sportRadarId": "83dd46b6-ffce-40c5-a8ee-487513ea6c58",
   "name": "Takahashi, Kona",
   "fantraxId": "06ax2",
   "team": "ARI",
-  "position": "SP"
+  "position": "RP"
  },
  "06ax0": {
   "rotowireId": 18797,
@@ -53297,6 +53298,7 @@
  },
  "06sms": {
   "rotowireId": 18560,
+  "sportRadarId": "2e2b9480-3cf8-4368-a4be-2c5d4de20be9",
   "name": "Itoh, Hiromi",
   "fantraxId": "06sms",
   "team": "CHC",
