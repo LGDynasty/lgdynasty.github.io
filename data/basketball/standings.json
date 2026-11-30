@@ -1,74 +1,74 @@
 [
  {
   "teamName": "West Hills Action",
-  "totalPointsFor": 7701.1,
+  "totalPointsFor": 7745.8,
   "teamId": "xzwygdtfmq35l0a3",
   "gamesBack": 0,
   "rank": 1,
-  "points": "9-1-0",
-  "winPercentage": 0.9
+  "points": "11-1-0",
+  "winPercentage": 0.917
  },
  {
   "teamName": "Cleveland Heights",
-  "totalPointsFor": 7313.8,
+  "totalPointsFor": 7370.8,
   "teamId": "aygevjhvmpeez8dj",
   "gamesBack": 0,
   "rank": 2,
-  "points": "9-1-0",
-  "winPercentage": 0.9
+  "points": "11-1-0",
+  "winPercentage": 0.917
+ },
+ {
+  "teamName": "Maryland Raccoons",
+  "totalPointsFor": 7270,
+  "teamId": "84erhx5gmpddhfnw",
+  "gamesBack": 3,
+  "rank": 3,
+  "points": "8-4-0",
+  "winPercentage": 0.667
  },
  {
   "teamName": "Hanoi Haramball",
   "totalPointsFor": 7558.2,
   "teamId": "xoho393wmpebjlgp",
-  "gamesBack": 2,
-  "rank": 3,
-  "points": "7-3-0",
-  "winPercentage": 0.7
+  "gamesBack": 3,
+  "rank": 4,
+  "points": "8-4-0",
+  "winPercentage": 0.667
  },
  {
   "teamName": "Olympia Hippies",
-  "totalPointsFor": 7147.8,
+  "totalPointsFor": 7148.4,
   "teamId": "r860p8dvmpejphif",
-  "gamesBack": 3,
-  "rank": 4,
-  "points": "6-4-0",
-  "winPercentage": 0.6
- },
- {
-  "teamName": "Maryland Raccoons",
-  "totalPointsFor": 7245.7,
-  "teamId": "84erhx5gmpddhfnw",
-  "gamesBack": 3,
+  "gamesBack": 4,
   "rank": 5,
-  "points": "6-4-0",
-  "winPercentage": 0.6
+  "points": "7-5-0",
+  "winPercentage": 0.583
  },
  {
   "teamName": "MidWes BearTigers",
-  "totalPointsFor": 6599.7,
+  "totalPointsFor": 6629.7,
   "teamId": "98x5yrsdmpoj14hk",
-  "gamesBack": 7,
+  "gamesBack": 8,
   "rank": 6,
-  "points": "2-8-0",
-  "winPercentage": 0.2
+  "points": "3-9-0",
+  "winPercentage": 0.25
  },
  {
   "teamName": "Joinville Flying Capybaras",
-  "totalPointsFor": 6564.5,
+  "totalPointsFor": 6583.2,
   "teamId": "3dcj85vrmpeclie8",
-  "gamesBack": 7,
+  "gamesBack": 9,
   "rank": 7,
-  "points": "2-8-0",
-  "winPercentage": 0.2
+  "points": "2-10-0",
+  "winPercentage": 0.167
  },
  {
   "teamName": "Milwaukee Brats",
-  "totalPointsFor": 6711.1,
+  "totalPointsFor": 6741.4,
   "teamId": "yvhv3mpqmphanev0",
-  "gamesBack": 8,
+  "gamesBack": 10,
   "rank": 8,
-  "points": "1-9-0",
-  "winPercentage": 0.1
+  "points": "1-11-0",
+  "winPercentage": 0.083
  }
 ]
