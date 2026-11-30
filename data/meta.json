@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T13:21:25.986Z",
+ "updatedAt": "2026-11-30T17:28:12.908Z",
  "leagueId": "j3rxu8e0mhspuuim",
  "ok": {
   "leagueInfo": true,
@@ -9,6 +9,7 @@
   "draftPicks": true,
   "draftResults": true,
   "playerIds": true,
+  "sheet:Hometowns": true,
   "sheet:Champions": true,
   "sheet:FootballChampions": true,
   "sheet:Trades": true
