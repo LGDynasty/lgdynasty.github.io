@@ -104,6 +104,16 @@ function buildNames(src){
   return m;
 }
 const wl = r => String(r||"").split("-").slice(0,2).join("-"); // W-L only, no ties
+const HOUSE = `<svg viewBox="0 0 24 24" width="14" height="14" fill="#e8710a" style="display:inline-block;vertical-align:-2px;margin-left:5px"><title>Hometown hero</title><path d="M12 3 2 12h3v9h5v-6h4v6h5v-9h3z"/></svg>`;
+const isHero = (pid, tid) => !!(D.home && D.home[tid] && teams[pid] && D.home[tid].has(String(teams[pid]).toUpperCase()));
+const hero = (pid, tid) => isHero(pid, tid) ? HOUSE : "";
+const heroFooter = (R, tid) => { if(!(D.home && D.home[tid])) return ""; const hs = R.rosterItems.filter(p => isHero(p.id, tid));
+  return `<div class="lbl px-4 py-2 row">Hometown heroes</div><div class="px-4 py-3 row text-sm">${HOUSE.replace('margin-left:5px','margin-right:5px')}<b>${hs.length}</b>${hs.length ? ` <span class="text-xs" style="color:var(--muted)">${hs.map(p => esc(names[p.id]||p.id)).join(", ")}</span>` : ""}</div>`; };
+const homeGuideHtml = (label, tnames, codes) => `<div class="card p-4 text-sm"><div class="slab text-lg mb-2">Hometown heroes · ${esc(label)}</div>
+  <p>In your Google Sheet, add a tab named <span class="mono">Hometowns</span> with the columns <span class="mono">Sport, Team, Hometown</span>. One row per fantasy team. Put the pro team code (or several, separated by commas) in Hometown.</p>
+  <p class="mono text-xs mt-2">${esc(label.toLowerCase())}, ${esc(tnames[0]||"Team name")}, ${esc(codes[0]||"CODE")}</p>
+  <div class="lbl mt-3">Teams</div><p>${tnames.map(esc).join(" · ")}</p>
+  <div class="lbl mt-3">Pro team codes in this league’s data</div><p class="mono text-xs">${[...codes].sort().map(esc).join(" ")}</p></div>`;
 const sc = t => t.score != null ? t.score : (t.categoryWins != null ? `${t.categoryWins}-${t.categoryLosses}-${t.categoryTies}` : "–");
 const won = (a,b) => a.score != null ? a.score > b.score : (a.categoryWins||0) > (b.categoryWins||0);
 const stat = (l,v,s) => `<div class="card p-4"><div class="lbl">${l}</div><div class="slab text-xl mt-1">${v}</div><div class="text-xs mt-1" style="color:var(--muted)">${s||""}</div></div>`;
@@ -158,7 +168,7 @@ const V = {
     if(R) R.rosterItems.forEach(p => { if(!groups.some(g => g[0]===p.status)) groups.push([p.status, String(p.status).replace(/_/g," ").toLowerCase()]); });
     const roster = R ? groups.map(([k,l]) => { const list = R.rosterItems.filter(p=>p.status===k); if(!list.length) return "";
       return `<div class="lbl px-4 py-2 row">${l} · ${list.length}</div>` + list.map(p =>
-        `<div class="px-4 py-2 flex justify-between items-center row text-sm"><span>${esc(names[p.id]||p.id)}${teams[p.id]?` <span class="mono text-xs" style="color:var(--muted)">${esc(teams[p.id])}</span>`:""}</span><span class="pill">${esc(p.position)}</span></div>`).join(""); }).join("") : `<div class="p-4 text-sm">No roster data.</div>`;
+        `<div class="px-4 py-2 flex justify-between items-center row text-sm"><span>${esc(names[p.id]||p.id)}${teams[p.id]?` <span class="mono text-xs" style="color:var(--muted)">${esc(teams[p.id])}</span>`:""}${hero(p.id,id)}</span><span class="pill">${esc(p.position)}</span></div>`).join(""); }).join("") + heroFooter(R, id) : `<div class="p-4 text-sm">No roster data.</div>`;
     const mine = (D.picks||[]).filter(p=>p.currentOwnerTeamId===id).sort((a,b)=>a.year-b.year||a.round-b.round);
     const years = [...new Set(mine.map(p=>p.year))];
     const picks = years.map(y => `<div class="lbl px-4 py-2 row">${y}</div>` + mine.filter(p=>p.year===y).map(p =>
@@ -208,6 +218,26 @@ function parseTrades(txt){
     }).filter(Boolean);
     return {n: parseInt(r[iN],10) || ri+1, date: (r[iD]||"").trim(), parts};
   }).filter(t => t.parts.length >= 2);
+}
+const SPORT_NAMES = {baseball:["baseball","mlb"], football:["football","nfl"], basketball:["basketball","nba"]};
+function matchTeamName(raw, list){
+  const a = toks(cleanName(raw || "")); let best = null, score = 0;
+  list.forEach(t => { const sh = a.filter(w => toks(t.name).includes(w)).length; if(sh > score){ score = sh; best = t; } });
+  return best && score >= Math.min(a.length, 2) ? best : null;
+}
+// Hometowns tab -> { teamId: Set of pro team codes } for one sport
+function parseHome(txt, sport, list){
+  const out = {}; if(!txt) return out;
+  const rows = parseCSV(txt); if(rows.length < 2) return out;
+  const h = rows[0].map(x => x.trim().toLowerCase()), iS = h.indexOf("sport"), iT = h.indexOf("team"), iH = h.indexOf("hometown");
+  if(iS < 0 || iT < 0 || iH < 0) return out;
+  rows.slice(1).forEach(r => {
+    if(!SPORT_NAMES[sport].includes((r[iS]||"").trim().toLowerCase())) return;
+    const t = matchTeamName(r[iT], list); if(!t) return;
+    const codes = (r[iH]||"").split(/[,;\/\s]+/).map(x => x.trim().toUpperCase()).filter(Boolean);
+    if(codes.length) out[t.id] = new Set([...(out[t.id] || []), ...codes]);
+  });
+  return out;
 }
 function parseChamps(txt){
   if(!txt) return [];
@@ -274,9 +304,11 @@ const CTX = {};
 const use = c => { ({D, names, teams, pos} = c.state); SPORT = c.sport; };
 // Loads one sport's data files. Network first, then a quick synchronous swap so a half-built context is never visible.
 async function buildCtx(dir, full){
+  const homeP = loadText("hometowns.csv");
   const files = ["standings","matchups","rosters","playerIds","meta","draftPicks","power-start","period-scores"];
   const extra = full ? [loadText("champions-baseball.csv"), loadText("champions-football.csv"), ...SEASONS.map(x => loadText(x.file))] : [];
   const [st,mu,ro,pi,meta,dp,ps,psc,...rest] = await Promise.all([...files.map(n => load(n, dir)), ...extra]);
+  const homeTxt = await homeP;
   const saved = {D, names, teams, pos};
   D = {}; names = {}; teams = {}; pos = {};
   D.standings = Array.isArray(st) ? st : (st && st.standings) || null;
@@ -284,6 +316,7 @@ async function buildCtx(dir, full){
   if(full){ D.champBB = parseChamps(rest[0]); D.champFB = parseChamps(rest[1]); D.trades = {}; SEASONS.forEach((x,i) => D.trades[x.label] = parseTrades(rest[2+i])); }
   D.tn = {}; (D.standings||[]).forEach(t => D.tn[t.teamId] = t.teamName);
   if(D.matchups && D.matchups.matchups) D.matchups = {...D.matchups, matchups: D.matchups.matchups.filter(m => D.tn[m.away && m.away.teamId] && D.tn[m.home && m.home.teamId])};
+  D.home = parseHome(homeTxt, full ? "baseball" : "basketball", (D.standings||[]).map(t => ({id:t.teamId, name:t.teamName})));
   names = buildNames(pi);
   const ctx = { state: {D, names, teams, pos}, sport: full ? "bb" : "nb",
     updated: meta && meta.updatedAt ? "Updated " + new Date(meta.updatedAt).toLocaleString() : "Waiting for first data update" };
@@ -297,7 +330,7 @@ const nbLogos = () => !(D.standings||[]).length ? empty("No basketball data yet.
 async function routeNB(h, keep){
   setSport("nb");
   const r = h.replace(/^nb-?/, "") || "home", isTeam = r.startsWith("team-");
-  const cur = isTeam ? "teams" : (TABS.some(t=>t[0]===r) || r==="logos" ? r : "home");
+  const cur = isTeam ? "teams" : (TABS.some(t=>t[0]===r) || r==="logos" || r==="hometowns" ? r : "home");
   drawTabs(TABS, "nb-", cur);
   const view = document.getElementById("view");
   if(!CTX.nb){ view.innerHTML = empty("Loading basketball data…"); CTX.nb = await buildCtx("data/basketball", false); }
@@ -308,13 +341,14 @@ async function routeNB(h, keep){
   view.innerHTML = html.replace(/href="#(?!nb-)/g, 'href="#nb-'); // keep links inside the basketball section
   if(!keep) window.scrollTo(0,0);
 }
+V.hometowns = () => homeGuideHtml(SPORT==="nb" ? "Basketball" : "Baseball", (D.standings||[]).map(t => t.teamName), new Set(Object.values(teams).filter(c => c && c !== "(N/A)")));
 let bbUpdated = "";
 const setSport = s => { document.getElementById("hallLink").classList.toggle("on", s==="hall"); document.querySelectorAll("#sport a").forEach(a => a.classList.toggle("on", a.dataset.s===s)); document.getElementById("lsub").textContent = s==="fb" ? (CFG.subFB||"Football Hub") : s==="nb" ? (CFG.subNB||"Basketball Hub") : s==="hall" ? (CFG.subHall||"Hall of Fame") : CFG.sub; };
 const drawTabs = (list, prefix, cur) => { document.getElementById("tabs").innerHTML = list.map(([k,l]) => `<a href="#${prefix}${k}" class="tab ${k===cur?"on":""}">${l}</a>`).join(""); };
 async function routeFB(h, keep){
   setSport("fb");
   const r = h.replace(/^fb-?/, "") || "home", isTeam = r.startsWith("team-");
-  const cur = isTeam ? "teams" : (FB.tabs.some(t=>t[0]===r) || r==="logos" ? r : "home");
+  const cur = isTeam ? "teams" : (FB.tabs.some(t=>t[0]===r) || r==="logos" || r==="hometowns" ? r : "home");
   drawTabs(FB.tabs, "fb-", cur);
   const view = document.getElementById("view");
   if(!FB.ready) view.innerHTML = empty("Loading football data…");
@@ -353,7 +387,7 @@ function route(keep){
   use(CTX.bb);
   setSport("bb"); document.getElementById("updated").textContent = bbUpdated;
   const h = location.hash.slice(1) || "home", isTeam = h.startsWith("team-");
-  const cur = isTeam ? "teams" : (TABS.some(t=>t[0]===h) ? h : "home");
+  const cur = isTeam ? "teams" : (TABS.some(t=>t[0]===h) || h==="hometowns" ? h : "home");
   drawTabs(TABS, "", cur);
   document.getElementById("view").innerHTML = isTeam ? V.team(h.slice(5)) : V[cur]();
   if(!keep) window.scrollTo(0,0);
