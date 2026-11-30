@@ -62,12 +62,12 @@
   "daily_waivers_last_ran": 8
  },
  "avatar": null,
- "league_id": "1344914797510004736",
  "company_id": null,
- "sport": "nfl",
- "season_type": "regular",
- "season": "2026",
+ "league_id": "1344914797510004736",
  "shard": 748,
+ "season": "2026",
+ "season_type": "regular",
+ "sport": "nfl",
  "scoring_settings": {
   "sack": 1,
   "fgm_40_49": 4,
