@@ -24,15 +24,21 @@
   const board = w => games(w).map(([a, b]) => { const aw = a.p > b.p;
     return `<div class="card p-4 mb-3"><div class="flex justify-between ${aw ? "font-bold" : ""}"><span>${lnk(a.r)}</span><span class="mono">${a.p}</span></div><div class="flex justify-between mt-1 ${!aw ? "font-bold" : ""}"><span>${lnk(b.r)}</span><span class="mono">${b.p}</span></div></div>`; }).join("");
   const seasonTeam = (s, rid) => { const r = s.rosters.find(x => x.roster_id === rid); const u = r && s.users.find(x => x.user_id === r.owner_id); return ((u && (u.team_name || u.display_name)) || "Team " + rid).trim(); };
-  const pRow = id => { const p = D.pl[id];
-    return `<div class="px-4 py-2 flex justify-between items-center row text-sm"><span>${esc(p ? p[0] : id)}${p && p[2] ? ` <span class="mono text-xs" style="color:var(--muted)">${esc(p[2])}</span>` : ""}${p && p[3] ? ` <span class="mono text-xs" style="color:var(--muted)">age ${p[3]}</span>` : ""}</span><span class="pill">${esc(p ? p[1] : "?")}</span></div>`; };
+  const house = () => (typeof HOUSE !== "undefined" ? HOUSE : "🏠");
+  const heroF = (pid, rid) => { const p = D.pl[pid]; return !!(D.home && D.home[rid] && p && p[2] && D.home[rid].has(String(p[2]).toUpperCase())); };
+  const heroFooterF = R => { if (!(D.home && D.home[R.roster_id])) return ""; const hs = R.players.filter(id => heroF(id, R.roster_id));
+    return `<div class="lbl px-4 py-2 row">Hometown heroes</div><div class="px-4 py-3 row text-sm">${house().replace("margin-left:5px", "margin-right:5px")}<b>${hs.length}</b>${hs.length ? ` <span class="text-xs" style="color:var(--muted)">${hs.map(id => esc(D.pl[id] ? D.pl[id][0] : id)).join(", ")}</span>` : ""}</div>`; };
+  const pRow = (id, rid) => { const p = D.pl[id];
+    return `<div class="px-4 py-2 flex justify-between items-center row text-sm"><span>${esc(p ? p[0] : id)}${p && p[2] ? ` <span class="mono text-xs" style="color:var(--muted)">${esc(p[2])}</span>` : ""}${p && p[3] ? ` <span class="mono text-xs" style="color:var(--muted)">age ${p[3]}</span>` : ""}${heroF(id, rid) ? house() : ""}</span><span class="pill">${esc(p ? p[1] : "?")}</span></div>`; };
   const byPos = (a, b) => { const pa = D.pl[a], pb = D.pl[b]; const ia = pa ? POS.indexOf(pa[1]) : 99, ib = pb ? POS.indexOf(pb[1]) : 99; return (ia < 0 ? 98 : ia) - (ib < 0 ? 98 : ib) || (pa ? pa[0] : a).localeCompare(pb ? pb[0] : b); };
 
   FB.ensure = async () => {
     if (FB.ready) return;
+    const homeTxt = await fetch("data/hometowns.csv", { cache: "no-cache" }).then(r => r.ok ? r.text() : "").catch(() => "");
     const [teams, mu, pl, tp, lg, meta, champs] = await Promise.all(["teams.json","matchups.json","players.json","traded_picks.json","league.json","meta.json","champions.json"].map(get));
     D = { teams: (teams || []).map(t => ({ ...t, name: (t.name || "").trim() })), mu: mu || { weeks: {}, currentWeek: 0 }, pl: pl || {}, tp: tp || [], lg: lg || {}, meta: meta || {}, champs: champs || {}, seasons: {} };
     D.tm = Object.fromEntries(D.teams.map(t => [t.roster_id, t]));
+    D.home = typeof parseHome === "function" ? parseHome(homeTxt, "football", D.teams.map(t => ({ id: t.roster_id, name: t.name }))) : {};
     const y = Number(D.lg.season) || new Date().getFullYear();
     (await Promise.all(Array.from({ length: 7 }, (_, i) => get(`season-${y - i}.json`)))).forEach(s => { if (s) D.seasons[s.season] = s; });
     const yrs = Object.keys(D.seasons).sort();
@@ -109,7 +115,7 @@
       const R = D.tm[Number(id)]; if (!R) return empty("Team not found.");
       const used = [...R.starters, ...R.reserve, ...R.taxi];
       const groups = [["Starters", R.starters.filter(x => x && x !== "0")], ["Bench", R.players.filter(x => !used.includes(x)).sort(byPos)], ["Injured reserve", [...R.reserve].sort(byPos)], ["Taxi squad", [...R.taxi].sort(byPos)]];
-      const roster = groups.map(([l, list]) => list.length ? `<div class="lbl px-4 py-2 row">${l} · ${list.length}</div>` + list.map(pRow).join("") : "").join("");
+      const roster = groups.map(([l, list]) => list.length ? `<div class="lbl px-4 py-2 row">${l} · ${list.length}</div>` + list.map(x => pRow(x, R.roster_id)).join("") : "").join("") + heroFooterF(R);
       const pk = p => `<div class="px-4 py-2 flex justify-between row text-sm"><span>${esc(p.season)} round ${p.round}</span><span class="pill">${p.owner_id === R.roster_id ? "via " + esc(tn(p.roster_id)) : "to " + esc(tn(p.owner_id))}</span></div>`;
       const got = D.tp.filter(p => p.owner_id === R.roster_id && p.roster_id !== R.roster_id), away = D.tp.filter(p => p.roster_id === R.roster_id && p.owner_id !== R.roster_id);
       const picks = (got.length ? `<div class="lbl px-4 py-2 row">Acquired</div>` + got.map(pk).join("") : "") + (away.length ? `<div class="lbl px-4 py-2 row">Traded away</div>` + away.map(pk).join("") : "");
@@ -117,6 +123,11 @@
         <p class="mono text-sm mt-1">${esc(R.manager || "")} · ${rec(R)} · ${fmt(R.pf)} PF</p>
         <div class="card mt-4 overflow-hidden"><div class="slab px-4 py-3">Roster</div>${roster}</div>
         <div class="card mt-4 overflow-hidden"><div class="slab px-4 py-3">Draft picks</div>${picks || `<div class="p-4 text-sm">No traded picks.</div>`}</div>`;
+    },
+    hometowns() {
+      if (!D.teams.length) return empty("No football data yet.");
+      const codes = new Set(Object.values(D.pl).map(p => p[2]).filter(Boolean));
+      return homeGuideHtml("Football", D.teams.map(t => t.name), codes);
     },
     logos() {
       if (!D.teams.length) return empty("No football data yet.");
