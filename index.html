@@ -105,12 +105,13 @@ function buildNames(src){
 }
 const wl = r => String(r||"").split("-").slice(0,2).join("-"); // W-L only, no ties
 const HOUSE = `<svg viewBox="0 0 24 24" width="14" height="14" fill="#e8710a" style="display:inline-block;vertical-align:-2px;margin-left:5px"><title>Hometown hero</title><path d="M12 3 2 12h3v9h5v-6h4v6h5v-9h3z"/></svg>`;
-const isHero = (pid, tid) => !!(D.home && D.home[tid] && teams[pid] && D.home[tid].has(String(teams[pid]).toUpperCase()));
+const isHero = (pid, tid) => !!(D.home && D.home[tid] && teams[pid] && D.home[tid].codes.has(String(teams[pid]).toUpperCase()));
 const hero = (pid, tid) => isHero(pid, tid) ? HOUSE : "";
-const heroFooter = (R, tid) => { if(!(D.home && D.home[tid])) return ""; const hs = R.rosterItems.filter(p => isHero(p.id, tid));
-  return `<div class="lbl px-4 py-2 row">Hometown heroes</div><div class="px-4 py-3 row text-sm">${HOUSE.replace('margin-left:5px','margin-right:5px')}<b>${hs.length}</b>${hs.length ? ` <span class="text-xs" style="color:var(--muted)">${hs.map(p => esc(names[p.id]||p.id)).join(", ")}</span>` : ""}</div>`; };
+// Roster footer: house, how many, and the hometown team's name (even when it is a joke team with 0 players)
+const heroRow = (n, label, ns) => `<div class="lbl px-4 py-2 row">Hometown heroes</div><div class="px-4 py-3 row text-sm">${HOUSE.replace('margin-left:5px','margin-right:5px')}<b>${n}</b>${label ? ` <span class="lbl" style="letter-spacing:.08em">· ${esc(label)}</span>` : ""}${ns.length ? `<div class="text-xs mt-1" style="color:var(--muted)">${ns.map(esc).join(", ")}</div>` : ""}</div>`;
+const heroFooter = (R, tid) => D.home && D.home[tid] ? heroRow(R.rosterItems.filter(p => isHero(p.id, tid)).length, D.home[tid].label, R.rosterItems.filter(p => isHero(p.id, tid)).map(p => names[p.id]||p.id)) : "";
 const homeGuideHtml = (label, tnames, codes) => `<div class="card p-4 text-sm"><div class="slab text-lg mb-2">Hometown heroes · ${esc(label)}</div>
-  <p>In your Google Sheet, add a tab named <span class="mono">Hometowns</span> with the columns <span class="mono">Sport, Team, Hometown</span>. One row per fantasy team. Put the pro team code (or several, separated by commas) in Hometown.</p>
+  <p>In your Google Sheet, add a tab named <span class="mono">Hometowns</span> with the columns <span class="mono">Sport, Team, Hometown</span>. One row per fantasy team. Put the pro team code (or several, separated by commas) in Hometown. For a joke favorite, like a team that no longer exists, just type its name there: it shows on the roster with a count of 0. An optional <span class="mono">Label</span> column sets the display name instead (for example, New York Yankees).</p>
   <p class="mono text-xs mt-2">${esc(label.toLowerCase())}, ${esc(tnames[0]||"Team name")}, ${esc(codes[0]||"CODE")}</p>
   <div class="lbl mt-3">Teams</div><p>${tnames.map(esc).join(" · ")}</p>
   <div class="lbl mt-3">Pro team codes in this league’s data</div><p class="mono text-xs">${[...codes].sort().map(esc).join(" ")}</p></div>`;
@@ -225,17 +226,22 @@ function matchTeamName(raw, list){
   list.forEach(t => { const sh = a.filter(w => toks(t.name).includes(w)).length; if(sh > score){ score = sh; best = t; } });
   return best && score >= Math.min(a.length, 2) ? best : null;
 }
-// Hometowns tab -> { teamId: Set of pro team codes } for one sport
+// Hometowns tab -> { teamId: {codes:Set of pro team codes, label} } for one sport.
+// A joke favorite (say a defunct team) is fine: it matches no players, so it shows 0 next to its label.
 function parseHome(txt, sport, list){
   const out = {}; if(!txt) return out;
   const rows = parseCSV(txt); if(rows.length < 2) return out;
-  const h = rows[0].map(x => x.trim().toLowerCase()), iS = h.indexOf("sport"), iT = h.indexOf("team"), iH = h.indexOf("hometown");
+  const h = rows[0].map(x => x.trim().toLowerCase()), iS = h.indexOf("sport"), iT = h.indexOf("team"), iH = h.indexOf("hometown"), iL = h.indexOf("label");
   if(iS < 0 || iT < 0 || iH < 0) return out;
   rows.slice(1).forEach(r => {
     if(!SPORT_NAMES[sport].includes((r[iS]||"").trim().toLowerCase())) return;
     const t = matchTeamName(r[iT], list); if(!t) return;
-    const codes = (r[iH]||"").split(/[,;\/\s]+/).map(x => x.trim().toUpperCase()).filter(Boolean);
-    if(codes.length) out[t.id] = new Set([...(out[t.id] || []), ...codes]);
+    const raw = (r[iH]||"").trim(), codes = raw.split(/[,;\/\s]+/).map(x => x.trim().toUpperCase()).filter(Boolean);
+    if(!codes.length) return;
+    const cur = out[t.id] || (out[t.id] = {codes: new Set(), label: ""});
+    codes.forEach(c => cur.codes.add(c));
+    const label = ((iL >= 0 ? r[iL] : "") || "").trim() || raw;
+    if(!cur.label.split(", ").includes(label)) cur.label = cur.label ? cur.label + ", " + label : label;
   });
   return out;
 }
@@ -342,8 +348,42 @@ async function routeNB(h, keep){
   if(!keep) window.scrollTo(0,0);
 }
 V.hometowns = () => homeGuideHtml(SPORT==="nb" ? "Basketball" : "Baseball", (D.standings||[]).map(t => t.teamName), new Set(Object.values(teams).filter(c => c && c !== "(N/A)")));
+// ---- #dev: daily change log (hidden page, no tab or button points to it). One league at a time. ----
+const DEV_LEAGUES = [["bb","Baseball","baseball"],["fb","Football","football"],["nb","Basketball","basketball"]];
+const ptWhen = iso => iso ? new Date(iso).toLocaleString("en-US", {timeZone:"America/Los_Angeles", month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}) + " PT" : "";
+const signed = n => (n > 0 ? "+" : "") + (Math.round(n*100)/100);
+function logEntryHtml(e, open){
+  const m = e.matchups || {}, t = e.transactions || {}, A = t.added || [], Dr = t.dropped || [], Mv = t.moved || [];
+  const nScores = m.kind === "changes" ? m.changes.length : 0, nMoves = A.length + Dr.length + Mv.length;
+  const muted = "color:var(--muted)", pos = p => p ? ` <span class="pill">${esc(p)}</span>` : "";
+  const row = (l, r) => `<div class="row py-2 text-sm flex justify-between gap-3"><span>${l}</span><span class="mono text-right">${r}</span></div>`;
+  const sec = (title, rows) => rows.length ? `<div class="lbl mt-4 mb-1">${title} · ${rows.length}</div>${rows.join("")}` : "";
+  let body = "";
+  if(e.baseline) body = `<p class="text-sm mt-2" style="${muted}">Starting point saved. Changes show from the next log.</p>`;
+  else {
+    if(m.kind === "changes") body += sec("Matchup scores", m.changes.map(c => `<div class="row py-2 text-sm"><div class="flex justify-between"><span>${esc(c.away)}</span><span class="mono">${esc(c.awayScore)} <span style="${muted}">(${signed(c.awayDelta)})</span></span></div><div class="flex justify-between"><span>${esc(c.home)}</span><span class="mono">${esc(c.homeScore)} <span style="${muted}">(${signed(c.homeDelta)})</span></span></div></div>`));
+    if(m.kind === "new-period") body += sec(`New scoring period ${esc(m.period)} started`, (m.games||[]).map(g => row(`${esc(g.away)} vs ${esc(g.home)}`, "")));
+    body += sec("Added", A.map(x => row(`${esc(x.player)}${pos(x.pos)}`, `to ${esc(x.team)}`)));
+    body += sec("Dropped", Dr.map(x => row(`${esc(x.player)}${pos(x.pos)}`, `by ${esc(x.team)}`)));
+    body += sec("Moved between teams", Mv.map(x => row(`${esc(x.player)}${pos(x.pos)}`, `${esc(x.from)} → ${esc(x.to)}`)));
+    if(!body) body = `<p class="text-sm mt-2" style="${muted}">No changes since the last log.</p>`;
+  }
+  const summary = e.baseline ? "starting point" : ([nScores && nScores + " score change" + (nScores===1?"":"s"), nMoves && nMoves + " roster move" + (nMoves===1?"":"s")].filter(Boolean).join(" · ") || "no changes");
+  return `<details class="card mb-3 overflow-hidden" ${open ? "open" : ""}><summary class="px-4 py-3"><span class="slab">${esc(e.date)}</span> <span class="mono text-xs" style="${muted}">${esc(ptWhen(e.takenAt))} · ${esc(summary)}</span></summary><div class="px-4 pb-4">${body}</div></details>`;
+}
+async function routeDev(raw){
+  setSport("dev"); document.getElementById("tabs").innerHTML = ""; document.getElementById("updated").textContent = "";
+  const key = raw.replace(/^dev-?/, "") || "bb", cur = DEV_LEAGUES.find(s => s[0] === key) || DEV_LEAGUES[0];
+  const pick = `<div class="grid grid-cols-3 gap-2 mb-3">${DEV_LEAGUES.map(s => `<a href="#dev${s[0]==="bb" ? "" : "-" + s[0]}" class="tab ${s===cur ? "on" : ""}">${s[1]}</a>`).join("")}</div><p class="text-xs mb-4" style="color:var(--muted)">Daily at 10:30 PT. Only what changed since the previous log: matchup scores, and players added, dropped or moved between teams.</p>`;
+  const view = document.getElementById("view");
+  view.innerHTML = pick + empty("Loading the change log…");
+  const log = await load(`${cur[2]}-log`, "data/changelog");
+  if(location.hash.slice(1) !== raw) return; // you tapped elsewhere while it loaded
+  view.innerHTML = pick + (log && log.entries && log.entries.length ? log.entries.slice(0, 30).map((e,i) => logEntryHtml(e, i < 2)).join("") : empty("Nothing logged yet. The first entry is saved at the next 10:30 PT run, and changes show from the run after that."));
+  window.scrollTo(0,0);
+}
 let bbUpdated = "";
-const setSport = s => { document.getElementById("hallLink").classList.toggle("on", s==="hall"); document.querySelectorAll("#sport a").forEach(a => a.classList.toggle("on", a.dataset.s===s)); document.getElementById("lsub").textContent = s==="fb" ? (CFG.subFB||"Football Hub") : s==="nb" ? (CFG.subNB||"Basketball Hub") : s==="hall" ? (CFG.subHall||"Hall of Fame") : CFG.sub; };
+const setSport = s => { document.getElementById("hallLink").classList.toggle("on", s==="hall"); document.querySelectorAll("#sport a").forEach(a => a.classList.toggle("on", a.dataset.s===s)); document.getElementById("lsub").textContent = s==="fb" ? (CFG.subFB||"Football Hub") : s==="nb" ? (CFG.subNB||"Basketball Hub") : s==="dev" ? "Change log" : s==="hall" ? (CFG.subHall||"Hall of Fame") : CFG.sub; };
 const drawTabs = (list, prefix, cur) => { document.getElementById("tabs").innerHTML = list.map(([k,l]) => `<a href="#${prefix}${k}" class="tab ${k===cur?"on":""}">${l}</a>`).join(""); };
 async function routeFB(h, keep){
   setSport("fb");
@@ -381,6 +421,7 @@ async function routeHall(){
 }
 function route(keep){
   const raw = location.hash.slice(1);
+  if(raw === "dev" || raw.startsWith("dev-")) return routeDev(raw);
   if(raw.startsWith("nb")) return routeNB(raw, keep);
   if(raw.startsWith("fb")) return routeFB(raw, keep);
   if(raw === "" || raw === "hall") return routeHall();
