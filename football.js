@@ -25,9 +25,9 @@
     return `<div class="card p-4 mb-3"><div class="flex justify-between ${aw ? "font-bold" : ""}"><span>${lnk(a.r)}</span><span class="mono">${a.p}</span></div><div class="flex justify-between mt-1 ${!aw ? "font-bold" : ""}"><span>${lnk(b.r)}</span><span class="mono">${b.p}</span></div></div>`; }).join("");
   const seasonTeam = (s, rid) => { const r = s.rosters.find(x => x.roster_id === rid); const u = r && s.users.find(x => x.user_id === r.owner_id); return ((u && (u.team_name || u.display_name)) || "Team " + rid).trim(); };
   const house = () => (typeof HOUSE !== "undefined" ? HOUSE : "🏠");
-  const heroF = (pid, rid) => { const p = D.pl[pid]; return !!(D.home && D.home[rid] && p && p[2] && D.home[rid].has(String(p[2]).toUpperCase())); };
+  const heroF = (pid, rid) => { const p = D.pl[pid]; return !!(D.home && D.home[rid] && p && p[2] && D.home[rid].codes.has(String(p[2]).toUpperCase())); };
   const heroFooterF = R => { if (!(D.home && D.home[R.roster_id])) return ""; const hs = R.players.filter(id => heroF(id, R.roster_id));
-    return `<div class="lbl px-4 py-2 row">Hometown heroes</div><div class="px-4 py-3 row text-sm">${house().replace("margin-left:5px", "margin-right:5px")}<b>${hs.length}</b>${hs.length ? ` <span class="text-xs" style="color:var(--muted)">${hs.map(id => esc(D.pl[id] ? D.pl[id][0] : id)).join(", ")}</span>` : ""}</div>`; };
+    return heroRow(hs.length, D.home[R.roster_id].label, hs.map(id => D.pl[id] ? D.pl[id][0] : id)); };
   const pRow = (id, rid) => { const p = D.pl[id];
     return `<div class="px-4 py-2 flex justify-between items-center row text-sm"><span>${esc(p ? p[0] : id)}${p && p[2] ? ` <span class="mono text-xs" style="color:var(--muted)">${esc(p[2])}</span>` : ""}${p && p[3] ? ` <span class="mono text-xs" style="color:var(--muted)">age ${p[3]}</span>` : ""}${heroF(id, rid) ? house() : ""}</span><span class="pill">${esc(p ? p[1] : "?")}</span></div>`; };
   const byPos = (a, b) => { const pa = D.pl[a], pb = D.pl[b]; const ia = pa ? POS.indexOf(pa[1]) : 99, ib = pb ? POS.indexOf(pb[1]) : 99; return (ia < 0 ? 98 : ia) - (ib < 0 ? 98 : ib) || (pa ? pa[0] : a).localeCompare(pb ? pb[0] : b); };
