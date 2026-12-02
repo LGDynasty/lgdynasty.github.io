@@ -65,7 +65,7 @@ if (Date.now() >= SEASON_START && curPeriod > 1) {
   if (cache.season !== SEASON) cache = { season: SEASON, periods: {} };
   for (const k of Object.keys(cache.periods)) cache.periods[k] = clean(cache.periods[k]); // tidy periods saved earlier
   for (let p = 1; p < curPeriod; p++) {
-    if (cache.periods[p]) continue; // finished periods are cached
+    if (cache.periods[p] && p < curPeriod - 1) continue; // older finished periods are cached; the latest one is refreshed until the next rollover (its last games may still be finishing)
     try {
       const j = await get(`getMatchupScores?leagueId=${LEAGUE_ID}&period=${p}`);
       // category leagues may report category wins instead of a points score
