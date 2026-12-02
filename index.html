@@ -371,16 +371,18 @@ function logEntryHtml(e, open){
   const summary = e.baseline ? "starting point" : ([nScores && nScores + " score change" + (nScores===1?"":"s"), nMoves && nMoves + " roster move" + (nMoves===1?"":"s")].filter(Boolean).join(" · ") || "no changes");
   return `<details class="card mb-3 overflow-hidden" ${open ? "open" : ""}><summary class="px-4 py-3"><span class="slab">${esc(e.date)}</span> <span class="mono text-xs" style="${muted}">${esc(ptWhen(e.takenAt))} · ${esc(summary)}</span></summary><div class="px-4 pb-4">${body}</div></details>`;
 }
-async function routeDev(raw){
+let devLimit = 30;
+async function routeDev(raw, keep){
   setSport("dev"); document.getElementById("tabs").innerHTML = ""; document.getElementById("updated").textContent = "";
   const key = raw.replace(/^dev-?/, "") || "bb", cur = DEV_LEAGUES.find(s => s[0] === key) || DEV_LEAGUES[0];
-  const pick = `<div class="grid grid-cols-3 gap-2 mb-3">${DEV_LEAGUES.map(s => `<a href="#dev${s[0]==="bb" ? "" : "-" + s[0]}" class="tab ${s===cur ? "on" : ""}">${s[1]}</a>`).join("")}</div><p class="text-xs mb-4" style="color:var(--muted)">Daily at 10:30 PT. Only what changed since the previous log: matchup scores, and players added, dropped or moved between teams.</p>`;
+  const pick = `<div class="grid grid-cols-3 gap-2 mb-3">${DEV_LEAGUES.map(s => `<a href="#dev${s[0]==="bb" ? "" : "-" + s[0]}" class="tab ${s===cur ? "on" : ""}">${s[1]}</a>`).join("")}</div><p class="text-xs mb-4" style="color:var(--muted)">Every night at 10:30 PM PT. Only what changed since the previous log: matchup scores, and players added, dropped or moved between teams.</p>`;
   const view = document.getElementById("view");
   view.innerHTML = pick + empty("Loading the change log…");
   const log = await load(`${cur[2]}-log`, "data/changelog");
   if(location.hash.slice(1) !== raw) return; // you tapped elsewhere while it loaded
-  view.innerHTML = pick + (log && log.entries && log.entries.length ? log.entries.slice(0, 30).map((e,i) => logEntryHtml(e, i < 2)).join("") : empty("Nothing logged yet. The first entry is saved at the next 10:30 PT run, and changes show from the run after that."));
-  window.scrollTo(0,0);
+  view.innerHTML = pick + (log && log.entries && log.entries.length ? log.entries.slice(0, devLimit).map((e,i) => logEntryHtml(e, i < 2)).join("") + (log.entries.length > devLimit ? `<button id="devMore" class="tab" style="width:100%">Show older entries (${log.entries.length - devLimit} more)</button>` : "") : empty("Nothing logged yet. The first entry is saved at the next 10:30 PM PT run, and changes show from the run after that."));
+  const more = document.getElementById("devMore"); if(more) more.onclick = () => { devLimit += 30; routeDev(raw, true); };
+  if(!keep) window.scrollTo(0,0);
 }
 let bbUpdated = "";
 const setSport = s => { document.getElementById("hallLink").classList.toggle("on", s==="hall"); document.querySelectorAll("#sport a").forEach(a => a.classList.toggle("on", a.dataset.s===s)); document.getElementById("lsub").textContent = s==="fb" ? (CFG.subFB||"Football Hub") : s==="nb" ? (CFG.subNB||"Basketball Hub") : s==="dev" ? "Change log" : s==="hall" ? (CFG.subHall||"Hall of Fame") : CFG.sub; };
