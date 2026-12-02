@@ -90,10 +90,12 @@ if (league) {
     let cache = await readJSON(`${OUT}/matchups.json`);
     if (!cache || cache.season !== league.season) cache = { season: league.season, weeks: {} };
     const cur = Math.min(Number(state && state.week) || 0, 18);
+    cache.final = cache.final || {}; // a week is only final once it was fetched after the week had ended
     for (let w = 1; w <= cur; w++) {
-      if (w < cur && cache.weeks[w]) continue;
+      if (w < cur && cache.final[w]) continue;
       const m = await get(`/league/${LEAGUE_ID}/matchups/${w}`);
       cache.weeks[w] = (m || []).map(x => ({ r: x.roster_id, m: x.matchup_id, p: x.points }));
+      if (w < cur) cache.final[w] = true;
     }
     cache.currentWeek = cur;
     await save("matchups.json", cache, false);
