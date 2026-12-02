@@ -2,6 +2,59 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-01",
+   "takenAt": "2026-12-02T02:00:51.456Z",
+   "previousAt": "2026-12-01T01:40:18.606Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "new-period",
+    "period": 13,
+    "previousPeriod": 12,
+    "games": [
+     {
+      "away": "Dallas Contenders",
+      "home": "I Miss The Podcast"
+     },
+     {
+      "away": "SoFL Silver Medalists",
+      "home": "Podunkville Praire Dogs"
+     },
+     {
+      "away": "PNW Geoducks",
+      "home": "Flower City Flyers"
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "Charlevoix Shanties"
+     },
+     {
+      "away": "MidWes BearTigers",
+      "home": "Alton Owls"
+     },
+     {
+      "away": "San Diego Spirit",
+      "home": "High Line Hitmen"
+     }
+    ]
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [
+     {
+      "player": "Jauan Jennings",
+      "pos": "WR",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Roman Wilson",
+      "pos": "WR",
+      "team": "High Line Hitmen"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-11-30",
    "takenAt": "2026-12-01T01:40:18.606Z",
    "previousAt": null,

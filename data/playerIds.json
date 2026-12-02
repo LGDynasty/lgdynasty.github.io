@@ -631,7 +631,7 @@
   "rotowireId": 19103,
   "name": "Kemp, Kannon",
   "fantraxId": "06fzh",
-  "team": "SD",
+  "team": "BOS",
   "position": "SP"
  },
  "06fzi": {
@@ -3607,7 +3607,7 @@
   "name": "Quinn, JT",
   "fantraxId": "06ybe",
   "team": "BAL",
-  "position": "RP"
+  "position": "SP"
  },
  "06ybc": {
   "name": "Niu, Maika",
@@ -7385,7 +7385,7 @@
   "sportRadarId": "cea58712-8897-4ac5-84a0-93df339f30e2",
   "name": "Nishida, Rikuu",
   "fantraxId": "06gju",
-  "team": "CHW",
+  "team": "COL",
   "position": "RF"
  },
  "04af8": {
@@ -8024,7 +8024,7 @@
   "name": "Church, Marc",
   "fantraxId": "051du",
   "team": "WSH",
-  "position": "SP"
+  "position": "RP"
  },
  "051dt": {
   "rotowireId": 19898,
@@ -8534,7 +8534,7 @@
   "name": "Birdsong, Hayden",
   "fantraxId": "06650",
   "team": "SF",
-  "position": "SP"
+  "position": "RP"
  },
  "04aq9": {
   "rotowireId": 17717,
@@ -9014,7 +9014,7 @@
   "name": "Bergolla, William",
   "fantraxId": "05w8l",
   "team": "CHW",
-  "position": "2B"
+  "position": "SS"
  },
  "05w8m": {
   "rotowireId": 19756,
@@ -9648,7 +9648,7 @@
   "name": "Crisantes, Demetrio",
   "fantraxId": "064o4",
   "team": "ARI",
-  "position": "SS"
+  "position": "2B"
  },
  "077r3": {
   "name": "Bell, Devin",
@@ -10086,7 +10086,7 @@
   "name": "Walcott, Sebastian",
   "fantraxId": "0662o",
   "team": "TEX",
-  "position": "SS"
+  "position": "DH"
  },
  "0662n": {
   "rotowireId": 18308,
@@ -10226,7 +10226,7 @@
   "name": "Dempsey, Evan",
   "fantraxId": "077rt",
   "team": "DET",
-  "position": "SP"
+  "position": "RF"
  },
  "077ru": {
   "rotowireId": 21147,
@@ -11013,7 +11013,7 @@
   "name": "Wiggins, Carson",
   "fantraxId": "06if9",
   "team": "NYM",
-  "position": "SP"
+  "position": "RP"
  },
  "06zfh": {
   "name": "Taussig, James",
@@ -13190,7 +13190,7 @@
   "name": "Cruz, Omar",
   "fantraxId": "04tf0",
   "team": "WSH",
-  "position": "SP"
+  "position": "RP"
  },
  "066dn": {
   "name": "Merda, Hayden",
@@ -14667,7 +14667,7 @@
   "sportRadarId": "f7d2d621-f361-4e1b-b61e-b0f184d5ba74",
   "name": "Soroka, Michael",
   "fantraxId": "03pjf",
-  "team": "ARI",
+  "team": "MIL",
   "position": "SP"
  },
  "03pje": {
@@ -15073,7 +15073,7 @@
   "name": "Brasch, Cody",
   "fantraxId": "078l9",
   "team": "SF",
-  "position": "SP"
+  "position": "RP"
  },
  "078jx": {
   "name": "Nash, Jackson",
@@ -18088,7 +18088,7 @@
  "078tm": {
   "name": "Brewer, Garrett",
   "fantraxId": "078tm",
-  "team": "COL",
+  "team": "CHW",
   "position": "RP"
  },
  "06ywn": {
@@ -18782,7 +18782,7 @@
   "sportRadarId": "bee1e3eb-c746-40c1-a129-e487e27312de",
   "name": "Lux, Gavin",
   "fantraxId": "041ai",
-  "team": "TB",
+  "team": "CIN",
   "position": "2B"
  },
  "02ob9": {
@@ -20053,7 +20053,7 @@
   "sportRadarId": "276cbbde-fb0e-43ff-99be-355a6ebb531c",
   "name": "Fairbanks, Pete",
   "fantraxId": "03qo0",
-  "team": "MIA",
+  "team": "STL",
   "position": "RP"
  },
  "066r1": {
@@ -23266,7 +23266,7 @@
   "sportRadarId": "f6051d1c-ad5c-4979-94ef-b5151f963336",
   "name": "Monteverde, Patrick",
   "fantraxId": "05yer",
-  "team": "MIA",
+  "team": "PIT",
   "position": "SP"
  },
  "05yak": {
@@ -24162,7 +24162,7 @@
   "sportRadarId": "01a8f455-0263-43fc-b438-ee2d464acb08",
   "name": "Estrada, Jeremiah",
   "fantraxId": "04ehz",
-  "team": "SD",
+  "team": "BOS",
   "position": "RP"
  },
  "05ymh": {
@@ -24347,7 +24347,7 @@
   "sportRadarId": "d954e80f-b7c3-46a6-b75c-15038552c138",
   "name": "Zimmermann, Bruce",
   "fantraxId": "04egr",
-  "team": "(N/A)",
+  "team": "COL",
   "position": "RP"
  },
  "04ei4": {
@@ -25620,8 +25620,8 @@
   "sportRadarId": "4105ade0-d8a5-45b7-ba36-93c3bf372a44",
   "name": "Mercado, Michael",
   "fantraxId": "04eeq",
-  "team": "PHI",
-  "position": "SP"
+  "team": "(N/A)",
+  "position": "RP"
  },
  "04eep": {
   "statsIncId": 11527,
@@ -25663,7 +25663,7 @@
   "sportRadarId": "01d0dcb1-4d87-4a28-824d-9c5a17cd1d27",
   "name": "Waters, Drew",
   "fantraxId": "04eer",
-  "team": "(N/A)",
+  "team": "MIN",
   "position": "CF"
  },
  "04eel": {
@@ -27318,7 +27318,7 @@
   "sportRadarId": "1b65d697-deeb-4eec-8bc3-c704a21c7cda",
   "name": "Civale, Aaron",
   "fantraxId": "041qr",
-  "team": "CHC",
+  "team": "BOS",
   "position": "SP"
  },
  "067wu": {
@@ -27933,7 +27933,7 @@
   "sportRadarId": "de342f88-03b5-4dcf-9107-9e5527cd4bde",
   "name": "Robles, Victor",
   "fantraxId": "03c65",
-  "team": "SEA",
+  "team": "NYY",
   "position": "RF"
  },
  "0433b": {
@@ -28068,7 +28068,7 @@
   "sportRadarId": "5ca17cbf-ae13-4b22-b5cb-d5ea7d203320",
   "name": "Trammell, Taylor",
   "fantraxId": "041pq",
-  "team": "HOU",
+  "team": "ATL",
   "position": "LF"
  },
  "041pr": {
@@ -28199,7 +28199,7 @@
   "sportRadarId": "26f74b4f-77f4-4808-971d-1266d58ab292",
   "name": "Eder, Jake",
   "fantraxId": "05gwt",
-  "team": "(N/A)",
+  "team": "TB",
   "position": "SP"
  },
  "05gwr": {
@@ -28961,7 +28961,7 @@
   "name": "Gracia, AJ",
   "fantraxId": "06kx4",
   "team": "ATL",
-  "position": "RF"
+  "position": "CF"
  },
  "04epq": {
   "statsIncId": 11978,
@@ -29619,7 +29619,7 @@
   "name": "Lawson, Brendan",
   "fantraxId": "068nx",
   "team": "(N/A)",
-  "position": "3B"
+  "position": "SS"
  },
  "04emj": {
   "rotowireId": 18267,
@@ -30794,6 +30794,7 @@
  "04evj": {
   "statsIncId": 11746,
   "rotowireId": 14915,
+  "sportRadarId": "170f94cf-e7c0-4ae2-aec1-edf4adfd7967",
   "name": "Thompson, Riley",
   "fantraxId": "04evj",
   "team": "NYM",
@@ -32107,7 +32108,7 @@
   "sportRadarId": "294840a7-54cc-4a25-bcc5-13d422c032a9",
   "name": "Seymour, Carson",
   "fantraxId": "05jqk",
-  "team": "SF",
+  "team": "TOR",
   "position": "SP"
  },
  "05jqh": {
@@ -32664,7 +32665,7 @@
   "name": "Dinges, Marco",
   "fantraxId": "06o0e",
   "team": "MIL",
-  "position": "C"
+  "position": "DH"
  },
  "06mne": {
   "rotowireId": 19551,
@@ -33707,7 +33708,7 @@
   "name": "Mena, Cristian",
   "fantraxId": "05ita",
   "team": "ARI",
-  "position": "SP"
+  "position": "RP"
  },
  "06n8y": {
   "rotowireId": 20149,
@@ -34270,7 +34271,7 @@
   "sportRadarId": "c600f34b-b32e-4369-9f9b-e4b0fef2c8c4",
   "name": "Moncada, Yoan",
   "fantraxId": "03eet",
-  "team": "LAA",
+  "team": "CHC",
   "position": "3B"
  },
  "04yjb": {
@@ -34670,7 +34671,7 @@
   "name": "Santana, Cristian",
   "fantraxId": "05m4a",
   "team": "DET",
-  "position": "1B"
+  "position": "3B"
  },
  "06nub": {
   "rotowireId": 19567,
@@ -35738,7 +35739,7 @@
   "sportRadarId": "bec82782-dc29-487b-8aea-96dea289375b",
   "name": "Laureano, Ramon",
   "fantraxId": "03dp8",
-  "team": "SD",
+  "team": "PHI",
   "position": "LF"
  },
  "03dnu": {
@@ -37219,7 +37220,7 @@
   "name": "Polo, Davis",
   "fantraxId": "06nyu",
   "team": "ATL",
-  "position": "RP"
+  "position": "SP"
  },
  "04yua": {
   "rotowireId": 18511,
@@ -39224,7 +39225,7 @@
   "name": "Mendez, Miguel",
   "fantraxId": "06r8f",
   "team": "SF",
-  "position": "RP"
+  "position": "SP"
  },
  "06r8g": {
   "rotowireId": 20520,
@@ -39885,7 +39886,7 @@
   "sportRadarId": "5a1ba87b-8ec6-4588-97c8-79db8d044cca",
   "name": "Grichuk, Randal",
   "fantraxId": "01s9c",
-  "team": "CHW",
+  "team": "MIA",
   "position": "DH"
  },
  "06pey": {
@@ -42746,7 +42747,7 @@
   "sportRadarId": "3f8e111b-c76c-47db-8b5e-eddea94258a8",
   "name": "Pozo, Yohel",
   "fantraxId": "03yr2",
-  "team": "BAL",
+  "team": "PIT",
   "position": "C"
  },
  "06qxb": {
@@ -45675,7 +45676,7 @@
   "name": "Volantis, Dylan",
   "fantraxId": "06run",
   "team": "(N/A)",
-  "position": "RP"
+  "position": "SP"
  },
  "06ruk": {
   "name": "Pinales, Yostin",
@@ -47711,7 +47712,7 @@
   "sportRadarId": "9e798b78-22d9-44df-a4c3-fc9db6c0133d",
   "name": "Jansen, Kenley",
   "fantraxId": "01svz",
-  "team": "DET",
+  "team": "SF",
   "position": "RP"
  },
  "01svq": {
@@ -49433,7 +49434,7 @@
   "name": "Taira, Kaima",
   "fantraxId": "06ag9",
   "team": "TOR",
-  "position": "RP"
+  "position": "SP"
  },
  "06rgh": {
   "rotowireId": 20410,
@@ -50640,7 +50641,7 @@
   "sportRadarId": "76375b42-68b1-42a1-94e6-81f152197c81",
   "name": "Springs, Jeffrey",
   "fantraxId": "04mlr",
-  "team": "ATH",
+  "team": "TB",
   "position": "SP"
  },
  "04mn3": {
@@ -51403,7 +51404,7 @@
   "sportRadarId": "8450f368-0e7a-4be6-9996-aba9248a7a8e",
   "name": "Suarez, Albert",
   "fantraxId": "02xid",
-  "team": "BAL",
+  "team": "TB",
   "position": "RP"
  },
  "06su8": {
@@ -53302,7 +53303,7 @@
   "name": "Itoh, Hiromi",
   "fantraxId": "06sms",
   "team": "CHC",
-  "position": "RP"
+  "position": "SP"
  },
  "072ji": {
   "rotowireId": 20627,
@@ -54953,7 +54954,7 @@
   "name": "Riojas, Ruger",
   "fantraxId": "073u8",
   "team": "PHI",
-  "position": "RP"
+  "position": "SP"
  },
  "0622r": {
   "rotowireId": 20079,
@@ -55090,7 +55091,7 @@
   "name": "Hairston, Landon",
   "fantraxId": "06tvm",
   "team": "(N/A)",
-  "position": "CF"
+  "position": "LF"
  },
  "073si": {
   "rotowireId": 19605,
@@ -55131,7 +55132,7 @@
   "name": "Kelly, Gavin",
   "fantraxId": "073sg",
   "team": "(N/A)",
-  "position": "2B"
+  "position": "C"
  },
  "060pi": {
   "rotowireId": 17864,
@@ -55682,7 +55683,7 @@
   "sportRadarId": "a3195d6d-5889-43ef-b1fa-ba16d922c047",
   "name": "Peralta, Luis",
   "fantraxId": "060x5",
-  "team": "CHC",
+  "team": "(N/A)",
   "position": "RP"
  },
  "060x4": {
@@ -57992,8 +57993,8 @@
   "sportRadarId": "f4cbd525-3cca-47dc-847a-5e4c68ccdada",
   "name": "Campbell, Isaiah",
   "fantraxId": "04q6c",
-  "team": "ARI",
-  "position": "SP"
+  "team": "(N/A)",
+  "position": "RP"
  },
  "02k19": {
   "statsIncId": 11095,
@@ -59395,7 +59396,7 @@
   "name": "Lynch, Ryan",
   "fantraxId": "06uwr",
   "team": "SD",
-  "position": "RP"
+  "position": "SP"
  },
  "06uy4": {
   "name": "Jimenez, Yeuris",
@@ -60239,7 +60240,7 @@
   "name": "Walter, Brandon",
   "fantraxId": "05rk4",
   "team": "HOU",
-  "position": "RP"
+  "position": "SP"
  },
  "06uls": {
   "name": "Mejia, Naoel",
@@ -61057,7 +61058,7 @@
   "name": "Guerra, Daniel",
   "fantraxId": "06uhj",
   "team": "TOR",
-  "position": "RP"
+  "position": "SP"
  },
  "06uhg": {
   "name": "William, Junior",
@@ -62000,7 +62001,7 @@
   "sportRadarId": "a563b219-2cea-40e5-a523-0161749003c6",
   "name": "Brannigan, Jack",
   "fantraxId": "0630j",
-  "team": "PIT",
+  "team": "KC",
   "position": "SS"
  },
  "0763i": {
@@ -62413,7 +62414,7 @@
   "name": "Melton, Jacob",
   "fantraxId": "061gx",
   "team": "TB",
-  "position": "LF"
+  "position": "CF"
  },
  "06umx": {
   "name": "Smith, Darien",
@@ -64228,7 +64229,7 @@
   "sportRadarId": "e5c37424-eb29-4e6f-9816-645172d0af93",
   "name": "Cellucci, Brendan",
   "fantraxId": "05191",
-  "team": "TOR",
+  "team": "SF",
   "position": "RP"
  },
  "04pxp": {
@@ -65462,7 +65463,7 @@
   "sportRadarId": "775b2646-dffa-4f37-9ba1-7e70532e7cb5",
   "name": "Roberts, Ethan",
   "fantraxId": "04pql",
-  "team": "CHC",
+  "team": "NYM",
   "position": "RP"
  },
  "05u6k": {
@@ -65915,7 +65916,7 @@
   "name": "Curiel, Derek",
   "fantraxId": "05u9r",
   "team": "PIT",
-  "position": "LF"
+  "position": "CF"
  },
  "0779r": {
   "name": "Brown, Austin",
@@ -66240,7 +66241,7 @@
   "sportRadarId": "b8124420-b124-4e28-a719-c7a124917735",
   "name": "Duran, Jarren",
   "fantraxId": "04pst",
-  "team": "BOS",
+  "team": "SD",
   "position": "LF"
  },
  "0778w": {
@@ -68501,7 +68502,7 @@
   "sportRadarId": "da719a63-21d3-46bc-a1a5-89b87ca1fbea",
   "name": "Hoffman, Nolan",
   "fantraxId": "04pr7",
-  "team": "KC",
+  "team": "PIT",
   "position": "RP"
  },
  "04ppt": {
@@ -69017,7 +69018,7 @@
   "name": "Areinamo, Jadher",
   "fantraxId": "062l0",
   "team": "TB",
-  "position": "2B"
+  "position": "SS"
  },
  "062l3": {
   "rotowireId": 20834,
