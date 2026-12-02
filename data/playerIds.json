@@ -2818,7 +2818,7 @@
  "06y9p": {
   "name": "De Leon, Luis",
   "fantraxId": "06y9p",
-  "team": "HOU",
+  "team": "MIL",
   "position": "C"
  },
  "06y9q": {
@@ -3410,7 +3410,7 @@
  "076s1": {
   "name": "Weber, Charlie",
   "fantraxId": "076s1",
-  "team": "HOU",
+  "team": "COL",
   "position": "RP"
  },
  "076qm": {
@@ -3977,7 +3977,7 @@
   "sportRadarId": "073dec8b-c79f-49b3-b062-0f9c79e4c8c8",
   "name": "Banda, Anthony",
   "fantraxId": "02n2v",
-  "team": "MIN",
+  "team": "ARI",
   "position": "RP"
  },
  "064vx": {
@@ -10241,7 +10241,7 @@
   "sportRadarId": "03601df7-83d6-4692-b540-fac0a5f3984e",
   "name": "Fernandez, Julian",
   "fantraxId": "04ana",
-  "team": "(N/A)",
+  "team": "DET",
   "position": "RP"
  },
  "064os": {
@@ -15528,8 +15528,8 @@
   "rotowireId": 21198,
   "name": "Conover, Alex",
   "fantraxId": "078lz",
-  "team": "SD",
-  "position": "LF"
+  "team": "BOS",
+  "position": "CF"
  },
  "065iv": {
   "rotowireId": 19904,
@@ -27817,7 +27817,7 @@
   "sportRadarId": "163de0a1-a550-437d-a099-bd4c05b9826f",
   "name": "Criswell, Jeff",
   "fantraxId": "05gx2",
-  "team": "COL",
+  "team": "HOU",
   "position": "SP"
  },
  "05gx3": {
@@ -28511,7 +28511,7 @@
   "sportRadarId": "d49a253f-518e-4a86-9dcf-c91497c29d92",
   "name": "Pivetta, Nick",
   "fantraxId": "0316j",
-  "team": "SD",
+  "team": "WSH",
   "position": "SP"
  },
  "06lfx": {
@@ -34958,7 +34958,7 @@
   "sportRadarId": "5929fbff-e36a-4a4c-9eb4-c88ffe38e32e",
   "name": "Friedl, TJ",
   "fantraxId": "045gu",
-  "team": "CIN",
+  "team": "SD",
   "position": "CF"
  },
  "05m1c": {
@@ -50022,7 +50022,7 @@
   "sportRadarId": "f48aaaa7-9891-4752-a650-1f625d153e6e",
   "name": "Schneider, Davis",
   "fantraxId": "04o2x",
-  "team": "TOR",
+  "team": "DET",
   "position": "LF"
  },
  "06149": {
@@ -59395,7 +59395,7 @@
   "rotowireId": 21158,
   "name": "Lynch, Ryan",
   "fantraxId": "06uwr",
-  "team": "SD",
+  "team": "BOS",
   "position": "SP"
  },
  "06uy4": {
@@ -66373,7 +66373,7 @@
   "sportRadarId": "ccd80613-409a-43cb-9e90-579cbf4ed227",
   "name": "Stallings, Garrett",
   "fantraxId": "05142",
-  "team": "MIL",
+  "team": "HOU",
   "position": "SP"
  },
  "0512p": {
