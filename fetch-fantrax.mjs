@@ -47,7 +47,7 @@ if (Date.now() >= SEASON_START && curPeriod > 1) {
   let cache = { season: SEASON, periods: {} };
   try { const c = JSON.parse(await readFile("data/period-scores.json", "utf8")); if (c.season === SEASON) cache = c; } catch {}
   for (let p = 1; p < curPeriod; p++) {
-    if (cache.periods[p]) continue; // finished periods are cached; only new ones get fetched
+    if (cache.periods[p] && p < curPeriod - 1) continue; // older finished periods are cached; the latest one is refreshed until the next rollover (its last games may still be finishing)
     try {
       const r = await fetch(`${BASE}/getMatchupScores?leagueId=${LEAGUE_ID}&period=${p}`, { headers: HEADERS });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
