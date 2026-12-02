@@ -1,4 +1,4 @@
-// Daily change log. Runs at 10:30 Pacific (see .github/workflows/daily-log.yml).
+// Daily change log. Runs at 10:30 PM Pacific (see .github/workflows/daily-log.yml).
 // Reads the data the fetch scripts just wrote, compares it with the last saved snapshot, and records only what
 // changed, separately for each league: matchup score changes, and players added / dropped / moved between teams.
 import { mkdir, writeFile, readFile } from "node:fs/promises";
@@ -9,8 +9,8 @@ const now = process.env.LOG_NOW ? new Date(process.env.LOG_NOW) : new Date();
 const pt = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(now).map(p => [p.type, p.value]));
 const today = `${pt.year}-${pt.month}-${pt.day}`;
 const minutes = Number(pt.hour) * 60 + Number(pt.minute);
-// Two cron times cover daylight and standard time, so only the one that lands at 10:00-11:45 Pacific does the work
-if (!FORCE && (minutes < 600 || minutes > 705)) { console.log(`It is ${pt.hour}:${pt.minute} Pacific, not the 10:30 window. Nothing to do.`); process.exit(0); }
+// Two cron times cover daylight and standard time, so only the one that lands at 10:00-11:45 PM Pacific does the work
+if (!FORCE && (minutes < 1320 || minutes > 1425)) { console.log(`It is ${pt.hour}:${pt.minute} Pacific, not the 10:30 PM window. Nothing to do.`); process.exit(0); }
 
 const readJSON = async f => { try { return JSON.parse(await readFile(f, "utf8")); } catch { return null; } };
 const round2 = n => Math.round(n * 100) / 100;
@@ -80,7 +80,7 @@ for (const [sport, [dir, build]] of Object.entries(SPORTS)) {
     if (!FORCE && log.entries[0] && log.entries[0].date === today) { console.log(`${sport}: already logged today`); continue; }
     const prev = await readJSON(snapPath);
     log.entries.unshift({ date: today, takenAt: now.toISOString(), previousAt: prev ? prev.takenAt : null, baseline: !prev, ...(prev ? diff(prev, cur) : {}) });
-    log.entries = log.entries.slice(0, 120);
+    // no cap: every day stays in the log permanently
     await writeFile(logPath, JSON.stringify(log, null, 1));
     await writeFile(snapPath, JSON.stringify({ takenAt: now.toISOString(), ...cur }));
     console.log(`${sport}: ${prev ? "logged changes" : "saved the starting snapshot"}`);
