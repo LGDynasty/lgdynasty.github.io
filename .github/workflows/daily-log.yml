@@ -1,12 +1,12 @@
 name: Daily change log
 on:
   schedule:
-    - cron: "30 17 * * *"   # 10:30 Pacific while daylight saving time is in effect
-    - cron: "30 18 * * *"   # 10:30 Pacific the rest of the year (the one that misses the window just exits)
+    - cron: "30 5 * * *"    # 10:30 PM Pacific while daylight saving time is in effect (05:30 UTC)
+    - cron: "30 6 * * *"    # 10:30 PM Pacific the rest of the year (06:30 UTC); the one that misses the window just exits
   workflow_dispatch:
     inputs:
       force:
-        description: "Run now and skip the 10:30 Pacific check (for testing)"
+        description: "Run now and skip the 10:30 PM Pacific check (for testing)"
         type: boolean
         default: false
 concurrency:
@@ -19,11 +19,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Is it 10:30 Pacific?
+      - name: Is it 10:30 PM Pacific?
         id: gate
         run: |
           T=$(( $(TZ=America/Los_Angeles date +%-H) * 60 + $(TZ=America/Los_Angeles date +%-M) ))
-          if [ "${{ inputs.force }}" = "true" ] || { [ $T -ge 600 ] && [ $T -le 705 ]; }; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
+          if [ "${{ inputs.force }}" = "true" ] || { [ $T -ge 1320 ] && [ $T -le 1425 ]; }; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-node@v4
         if: steps.gate.outputs.go == 'true'
         with:
