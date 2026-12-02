@@ -349,7 +349,7 @@ async function routeNB(h, keep){
 }
 V.hometowns = () => homeGuideHtml(SPORT==="nb" ? "Basketball" : "Baseball", (D.standings||[]).map(t => t.teamName), new Set(Object.values(teams).filter(c => c && c !== "(N/A)")));
 // ---- #dev: daily change log (hidden page, no tab or button points to it). One league at a time. ----
-const DEV_LEAGUES = [["bb","Baseball","baseball"],["fb","Football","football"],["nb","Basketball","basketball"]];
+const DEV_LEAGUES = [["bb","Baseball","baseball","Sunday night"],["fb","Football","football","Monday night"],["nb","Basketball","basketball","Sunday night"]];
 const ptWhen = iso => iso ? new Date(iso).toLocaleString("en-US", {timeZone:"America/Los_Angeles", month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}) + " PT" : "";
 const signed = n => (n > 0 ? "+" : "") + (Math.round(n*100)/100);
 function logEntryHtml(e, open){
@@ -362,20 +362,24 @@ function logEntryHtml(e, open){
   if(e.baseline) body = `<p class="text-sm mt-2" style="${muted}">Starting point saved. Changes show from the next log.</p>`;
   else {
     if(m.kind === "changes") body += sec("Matchup scores", m.changes.map(c => `<div class="row py-2 text-sm"><div class="flex justify-between"><span>${esc(c.away)}</span><span class="mono">${esc(c.awayScore)} <span style="${muted}">(${signed(c.awayDelta)})</span></span></div><div class="flex justify-between"><span>${esc(c.home)}</span><span class="mono">${esc(c.homeScore)} <span style="${muted}">(${signed(c.homeDelta)})</span></span></div></div>`));
+    if(m.kind === "new-period" && m.finals && m.finals.length) body += sec(`Final scores, period ${esc(m.previousPeriod)}`, m.finals.map(c => { const aw = (c.awayScore ?? 0) > (c.homeScore ?? 0), d = v => v ? ` <span style="${muted}">(${signed(v)})</span>` : "";
+      return `<div class="row py-2 text-sm"><div class="flex justify-between ${aw ? "font-bold" : ""}"><span>${esc(c.away)}</span><span class="mono">${esc(c.awayScore)}${d(c.awayDelta)}</span></div><div class="flex justify-between ${!aw ? "font-bold" : ""}"><span>${esc(c.home)}</span><span class="mono">${esc(c.homeScore)}${d(c.homeDelta)}</span></div></div>`; }));
+    if(m.kind === "new-period" && m.finals === null) body += `<p class="text-xs mt-3" style="${muted}">Final scores for period ${esc(m.previousPeriod)} weren’t available when this was logged.</p>`;
     if(m.kind === "new-period") body += sec(`New scoring period ${esc(m.period)} started`, (m.games||[]).map(g => row(`${esc(g.away)} vs ${esc(g.home)}`, "")));
+    if(e.corrections && e.corrections.length) body += sec(`Late corrections to period ${esc(e.corrections[0].period)} final scores`, e.corrections.map(c => `<div class="row py-2 text-sm"><div class="flex justify-between"><span>${esc(c.away)}</span><span class="mono">${esc(c.awayScore)} <span style="${muted}">(${signed(c.awayDelta)})</span></span></div><div class="flex justify-between"><span>${esc(c.home)}</span><span class="mono">${esc(c.homeScore)} <span style="${muted}">(${signed(c.homeDelta)})</span></span></div></div>`));
     body += sec("Added", A.map(x => row(`${esc(x.player)}${pos(x.pos)}`, `to ${esc(x.team)}`)));
     body += sec("Dropped", Dr.map(x => row(`${esc(x.player)}${pos(x.pos)}`, `by ${esc(x.team)}`)));
     body += sec("Moved between teams", Mv.map(x => row(`${esc(x.player)}${pos(x.pos)}`, `${esc(x.from)} → ${esc(x.to)}`)));
     if(!body) body = `<p class="text-sm mt-2" style="${muted}">No changes since the last log.</p>`;
   }
-  const summary = e.baseline ? "starting point" : ([nScores && nScores + " score change" + (nScores===1?"":"s"), nMoves && nMoves + " roster move" + (nMoves===1?"":"s")].filter(Boolean).join(" · ") || "no changes");
+  const summary = e.baseline ? "starting point" : ([m.kind === "new-period" && `period ${m.previousPeriod} → ${m.period}`, (e.corrections||[]).length && (e.corrections.length + " late correction" + (e.corrections.length===1?"":"s")), nScores && nScores + " score change" + (nScores===1?"":"s"), nMoves && nMoves + " roster move" + (nMoves===1?"":"s")].filter(Boolean).join(" · ") || "no changes");
   return `<details class="card mb-3 overflow-hidden" ${open ? "open" : ""}><summary class="px-4 py-3"><span class="slab">${esc(e.date)}</span> <span class="mono text-xs" style="${muted}">${esc(ptWhen(e.takenAt))} · ${esc(summary)}</span></summary><div class="px-4 pb-4">${body}</div></details>`;
 }
 let devLimit = 30;
 async function routeDev(raw, keep){
   setSport("dev"); document.getElementById("tabs").innerHTML = ""; document.getElementById("updated").textContent = "";
   const key = raw.replace(/^dev-?/, "") || "bb", cur = DEV_LEAGUES.find(s => s[0] === key) || DEV_LEAGUES[0];
-  const pick = `<div class="grid grid-cols-3 gap-2 mb-3">${DEV_LEAGUES.map(s => `<a href="#dev${s[0]==="bb" ? "" : "-" + s[0]}" class="tab ${s===cur ? "on" : ""}">${s[1]}</a>`).join("")}</div><p class="text-xs mb-4" style="color:var(--muted)">Every night at 10:30 PM PT. Only what changed since the previous log: matchup scores, and players added, dropped or moved between teams.</p>`;
+  const pick = `<div class="grid grid-cols-3 gap-2 mb-3">${DEV_LEAGUES.map(s => `<a href="#dev${s[0]==="bb" ? "" : "-" + s[0]}" class="tab ${s===cur ? "on" : ""}">${s[1]}</a>`).join("")}</div><p class="text-xs mb-4" style="color:var(--muted)">Every night at 10:30 PM PT. Only what changed since the previous log: matchup scores, and players added, dropped or moved between teams.</p><p class="text-xs mb-4" style="color:var(--muted)">${cur[2][0].toUpperCase() + cur[2].slice(1)} scoring periods end ${cur[3]}. The first log after a period ends shows its final scores; the next night’s log lists any late corrections, for games that were still finishing when the log ran.</p>`;
   const view = document.getElementById("view");
   view.innerHTML = pick + empty("Loading the change log…");
   const log = await load(`${cur[2]}-log`, "data/changelog");
