@@ -2,6 +2,64 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-03",
+   "takenAt": "2026-12-03T13:55:10.496Z",
+   "previousAt": "2026-12-02T02:00:51.456Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "none",
+    "period": 13,
+    "changes": []
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Jason Myers",
+      "pos": "K",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Cooper Kupp",
+      "pos": "WR",
+      "team": "I Miss The Podcast"
+     },
+     {
+      "player": "Treylon Burks",
+      "pos": "WR",
+      "team": "The Valley Gridlords"
+     },
+     {
+      "player": "Spencer Rattler",
+      "pos": "QB",
+      "team": "Podunkville Praire Dogs"
+     },
+     {
+      "player": "Sam Roush",
+      "pos": "TE",
+      "team": "Charlevoix Shanties"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Alvin Kamara",
+      "pos": "RB",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Drew Lock",
+      "pos": "QB",
+      "team": "The Valley Gridlords"
+     },
+     {
+      "player": "Matthew Caldwell",
+      "pos": "QB",
+      "team": "I Miss The Podcast"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-01",
    "takenAt": "2026-12-02T02:00:51.456Z",
    "previousAt": "2026-12-01T01:40:18.606Z",
