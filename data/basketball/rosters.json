@@ -515,19 +515,14 @@
      "status": "MINORS"
     },
     {
-     "id": "06cel",
-     "position": "SF",
-     "status": "RESERVE"
-    },
-    {
      "id": "076td",
      "position": "PF",
      "status": "MINORS"
     },
     {
      "id": "04kj6",
-     "position": "SG",
-     "status": "RESERVE"
+     "position": "SG/SF",
+     "status": "ACTIVE"
     },
     {
      "id": "06v5q",
@@ -541,8 +536,8 @@
     },
     {
      "id": "0011e",
-     "position": "SF",
-     "status": "INJURED_RESERVE"
+     "position": "PF",
+     "status": "ACTIVE"
     }
    ]
   },
