@@ -42,7 +42,7 @@
     {
      "id": "04qs4",
      "position": "C",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "06213",
@@ -111,8 +111,8 @@
     },
     {
      "id": "076tq",
-     "position": "G/F",
-     "status": "ACTIVE"
+     "position": "SG",
+     "status": "MINORS"
     },
     {
      "id": "01uyj",
@@ -126,8 +126,8 @@
     },
     {
      "id": "076sw",
-     "position": "PG",
-     "status": "MINORS"
+     "position": "G/F",
+     "status": "ACTIVE"
     },
     {
      "id": "05uij",
@@ -162,7 +162,7 @@
     {
      "id": "0626t",
      "position": "C",
-     "status": "RESERVE"
+     "status": "ACTIVE"
     },
     {
      "id": "076tl",
@@ -1071,8 +1071,8 @@
     },
     {
      "id": "05ujt",
-     "position": "SG",
-     "status": "RESERVE"
+     "position": "G",
+     "status": "ACTIVE"
     },
     {
      "id": "06v5k",
@@ -1086,8 +1086,8 @@
     },
     {
      "id": "05qtq",
-     "position": "G",
-     "status": "ACTIVE"
+     "position": "PG",
+     "status": "RESERVE"
     },
     {
      "id": "06cc7",
