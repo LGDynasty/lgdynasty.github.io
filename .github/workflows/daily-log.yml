@@ -1,12 +1,14 @@
 name: Daily change log
 on:
   schedule:
-    - cron: "30 5 * * *"    # 10:30 PM Pacific while daylight saving time is in effect (05:30 UTC)
-    - cron: "30 6 * * *"    # 10:30 PM Pacific the rest of the year (06:30 UTC); the one that misses the window just exits
+    # Aimed at 10:30 PM Pacific. GitHub can start scheduled jobs late or skip one, so this tries every hour
+    # (05:30-10:30 UTC = 10:30 PM-3:30 AM in daylight time, 9:30 PM-2:30 AM in standard time).
+    # Each run first checks whether tonight's log is already written, and quietly stops if so.
+    - cron: "30 5-10 * * *"
   workflow_dispatch:
     inputs:
       force:
-        description: "Run now and skip the 10:30 PM Pacific check (for testing)"
+        description: "Run now and skip the time check (for testing)"
         type: boolean
         default: false
 concurrency:
@@ -19,21 +21,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Is it 10:30 PM Pacific?
-        id: gate
-        run: |
-          T=$(( $(TZ=America/Los_Angeles date +%-H) * 60 + $(TZ=America/Los_Angeles date +%-M) ))
-          if [ "${{ inputs.force }}" = "true" ] || { [ $T -ge 1320 ] && [ $T -le 1425 ]; }; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-node@v4
-        if: steps.gate.outputs.go == 'true'
         with:
           node-version: 20
+      - name: Is there a log to write tonight?
+        id: gate
+        run: node daily-log.mjs --check >> "$GITHUB_OUTPUT"
+        env:
+          FORCE: ${{ inputs.force }}
       - name: Fresh data pull
         if: steps.gate.outputs.go == 'true'
         run: |
-          node fetch-fantrax.mjs
-          node fetch-sleeper.mjs || true
-          node fetch-basketball.mjs || true
+          # a failed pull must not cancel the log: it falls back on the data the regular refresh saved
+          node fetch-fantrax.mjs || echo "::warning::Baseball pull failed, using the last saved data"
+          node fetch-sleeper.mjs || echo "::warning::Football pull failed, using the last saved data"
+          node fetch-basketball.mjs || echo "::warning::Basketball pull failed, using the last saved data"
       - name: Write the change log
         if: steps.gate.outputs.go == 'true'
         run: node daily-log.mjs
