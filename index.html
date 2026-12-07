@@ -372,7 +372,7 @@ function logEntryHtml(e, open){
     body += sec("Moved between teams", Mv.map(x => row(`${esc(x.player)}${pos(x.pos)}`, `${esc(x.from)} → ${esc(x.to)}`)));
     if(!body) body = `<p class="text-sm mt-2" style="${muted}">No changes since the last log.</p>`;
   }
-  const summary = e.baseline ? "starting point" : ([m.kind === "new-period" && `period ${m.previousPeriod} → ${m.period}`, (e.corrections||[]).length && (e.corrections.length + " late correction" + (e.corrections.length===1?"":"s")), nScores && nScores + " score change" + (nScores===1?"":"s"), nMoves && nMoves + " roster move" + (nMoves===1?"":"s")].filter(Boolean).join(" · ") || "no changes");
+  const summary = (e.manual ? "manual run · " : "") + (e.baseline ? "starting point" : ([m.kind === "new-period" && `period ${m.previousPeriod} → ${m.period}`, (e.corrections||[]).length && (e.corrections.length + " late correction" + (e.corrections.length===1?"":"s")), nScores && nScores + " score change" + (nScores===1?"":"s"), nMoves && nMoves + " roster move" + (nMoves===1?"":"s")].filter(Boolean).join(" · ") || "no changes"));
   return `<details class="card mb-3 overflow-hidden" ${open ? "open" : ""}><summary class="px-4 py-3"><span class="slab">${esc(e.date)}</span> <span class="mono text-xs" style="${muted}">${esc(ptWhen(e.takenAt))} · ${esc(summary)}</span></summary><div class="px-4 pb-4">${body}</div></details>`;
 }
 let devLimit = 30;
