@@ -1,4 +1,4 @@
-// Daily change log. Runs at 10:30 PM Pacific (see .github/workflows/daily-log.yml).
+// Daily change log. Aimed at 10:30 PM Pacific, with retries until 4 AM (see .github/workflows/daily-log.yml).
 // Reads the data the fetch scripts just wrote, compares it with the last saved snapshot, and records only what
 // changed, separately for each league: matchup score changes, and players added / dropped / moved between teams.
 import { mkdir, writeFile, readFile } from "node:fs/promises";
@@ -7,10 +7,15 @@ const OUT = "data/changelog";
 const FORCE = process.env.FORCE === "true";                      // manual test run: skip the time check
 const now = process.env.LOG_NOW ? new Date(process.env.LOG_NOW) : new Date();
 const pt = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(now).map(p => [p.type, p.value]));
-const today = `${pt.year}-${pt.month}-${pt.day}`;
+const ptDate = `${pt.year}-${pt.month}-${pt.day}`;
 const minutes = Number(pt.hour) * 60 + Number(pt.minute);
-// Two cron times cover daylight and standard time, so only the one that lands at 10:00-11:45 PM Pacific does the work
-if (!FORCE && (minutes < 1320 || minutes > 1425)) { console.log(`It is ${pt.hour}:${pt.minute} Pacific, not the 10:30 PM window. Nothing to do.`); process.exit(0); }
+// GitHub can start scheduled jobs late, so anything from 10 PM to 4 AM Pacific counts as tonight's log.
+// A run after midnight is filed under the night it belongs to (the previous date).
+const yesterday = new Date(Date.UTC(+pt.year, +pt.month - 1, +pt.day - 1)).toISOString().slice(0, 10);
+const inWindow = minutes >= 1320 || minutes < 240;
+const today = minutes < 240 ? yesterday : ptDate;
+const CHECK = process.argv.includes("--check");                   // the workflow asks "is there anything to do?" before doing the heavy work
+if (!FORCE && !inWindow) { console.log(CHECK ? "go=false" : `It is ${pt.hour}:${pt.minute} Pacific, outside the 10 PM to 4 AM window. Nothing to do.`); process.exit(0); }
 
 const readJSON = async f => { try { return JSON.parse(await readFile(f, "utf8")); } catch { return null; } };
 const round2 = n => Math.round(n * 100) / 100;
@@ -107,19 +112,29 @@ function diff(prev, cur, finals, late) {
   return { matchups, transactions: { added, dropped, moved }, ...(corrections.length ? { corrections } : {}) };
 }
 
+if (CHECK) {
+  if (FORCE) { console.log("go=true"); process.exit(0); }
+  let pending = 0;
+  for (const [sport, { dir, build }] of Object.entries(SPORTS)) {
+    if (!(await readJSON(`${dir}/${build === sleeperState ? "teams" : "standings"}.json`))) continue; // that league has no data yet
+    const log = await readJSON(`${OUT}/${sport}-log.json`);
+    if (!(log && log.entries.some(e => !e.manual && e.date === today))) pending++;   // a manual test run does not count as tonight's log
+  }
+  console.log(`go=${pending ? "true" : "false"}`); process.exit(0);
+}
 for (const [sport, { dir, build, finals: getFinals }] of Object.entries(SPORTS)) {
   try {
     const cur = await build(dir);
     if (!cur) { console.log(`${sport}: no data files yet, skipped`); continue; }
     const logPath = `${OUT}/${sport}-log.json`, snapPath = `${OUT}/${sport}-snapshot.json`;
     const log = (await readJSON(logPath)) || { sport, entries: [] };
-    if (!FORCE && log.entries[0] && log.entries[0].date === today) { console.log(`${sport}: already logged today`); continue; }
+    if (!FORCE && log.entries.some(e => !e.manual && e.date === today)) { console.log(`${sport}: already logged today`); continue; }
     const prev = await readJSON(snapPath);
     const finals = prev && prev.period !== cur.period ? await getFinals(prev.period, cur) : null; // only needed when the period rolled over
     // the night after a rollover, re-read the period that just ended: its last games may have finished after the log ran
     const lateP = prev && prev.lastFinals && prev.period === cur.period ? prev.lastFinals.period : null;
     const late = lateP != null ? await getFinals(lateP, cur) : null;
-    log.entries.unshift({ date: today, takenAt: now.toISOString(), previousAt: prev ? prev.takenAt : null, baseline: !prev, ...(prev ? diff(prev, cur, finals, late) : {}) });
+    log.entries.unshift({ date: today, takenAt: now.toISOString(), previousAt: prev ? prev.takenAt : null, baseline: !prev, ...(FORCE ? { manual: true } : {}), ...(prev ? diff(prev, cur, finals, late) : {}) });
     // no cap: every day stays in the log permanently
     await writeFile(logPath, JSON.stringify(log, null, 1));
     const snap = { takenAt: now.toISOString(), ...cur };
