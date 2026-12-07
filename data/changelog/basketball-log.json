@@ -2,6 +2,113 @@
  "sport": "basketball",
  "entries": [
   {
+   "date": "2026-12-07",
+   "takenAt": "2026-12-07T21:30:23.051Z",
+   "previousAt": "2026-12-03T13:55:10.496Z",
+   "baseline": false,
+   "manual": true,
+   "matchups": {
+    "kind": "changes",
+    "period": 7,
+    "changes": [
+     {
+      "away": "Milwaukee Brats",
+      "home": "Maryland Raccoons",
+      "awayScore": 765.2,
+      "homeScore": 1253.3,
+      "awayDelta": 377.7,
+      "homeDelta": 549.8
+     },
+     {
+      "away": "Olympia Hippies",
+      "home": "Hanoi Haramball",
+      "awayScore": 1095.5,
+      "homeScore": 1247.4,
+      "awayDelta": 511,
+      "homeDelta": 541.7
+     },
+     {
+      "away": "Joinville Flying Capybaras",
+      "home": "MidWes BearTigers",
+      "awayScore": 928.4,
+      "homeScore": 1055.6,
+      "awayDelta": 331.1,
+      "homeDelta": 365.5
+     },
+     {
+      "away": "Cleveland Heights",
+      "home": "West Hills Action",
+      "awayScore": 1046,
+      "homeScore": 1073.4,
+      "awayDelta": 475.7,
+      "homeDelta": 429.3
+     }
+    ]
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Bones Hyland",
+      "pos": "PG",
+      "team": "Maryland Raccoons"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Draymond Green",
+      "pos": "PF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Kevin Porter",
+      "pos": "SG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Sidy Cissoko",
+      "pos": "G/F",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Isaiah Stewart",
+      "pos": "C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Clint Capela",
+      "pos": "C",
+      "team": "Milwaukee Brats"
+     }
+    ],
+    "moved": [
+     {
+      "player": "Cam Spencer",
+      "pos": "PG",
+      "from": "Hanoi Haramball",
+      "to": "Olympia Hippies"
+     },
+     {
+      "player": "Danny Wolf",
+      "pos": "PF",
+      "from": "Hanoi Haramball",
+      "to": "Olympia Hippies"
+     },
+     {
+      "player": "Buddy Hield",
+      "pos": "G/F",
+      "from": "Cleveland Heights",
+      "to": "Hanoi Haramball"
+     },
+     {
+      "player": "Paul George",
+      "pos": "SF",
+      "from": "Olympia Hippies",
+      "to": "Hanoi Haramball"
+     }
+    ]
+   }
+  },
+  {
    "date": "2026-12-03",
    "takenAt": "2026-12-03T13:55:10.496Z",
    "previousAt": "2026-12-02T02:00:51.456Z",

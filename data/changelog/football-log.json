@@ -2,6 +2,109 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-07",
+   "takenAt": "2026-12-07T21:30:23.051Z",
+   "previousAt": "2026-12-03T13:55:10.496Z",
+   "baseline": false,
+   "manual": true,
+   "matchups": {
+    "kind": "changes",
+    "period": 13,
+    "changes": [
+     {
+      "away": "Dallas Contenders",
+      "home": "I Miss The Podcast",
+      "awayScore": 75.44,
+      "homeScore": 144.48,
+      "awayDelta": 75.44,
+      "homeDelta": 144.48
+     },
+     {
+      "away": "SoFL Silver Medalists",
+      "home": "Podunkville Praire Dogs",
+      "awayScore": 68.8,
+      "homeScore": 60.2,
+      "awayDelta": 68.8,
+      "homeDelta": 60.2
+     },
+     {
+      "away": "PNW Geoducks",
+      "home": "Flower City Flyers",
+      "awayScore": 81,
+      "homeScore": 87.1,
+      "awayDelta": 81,
+      "homeDelta": 87.1
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "Charlevoix Shanties",
+      "awayScore": 126.84,
+      "homeScore": 108.62,
+      "awayDelta": 126.84,
+      "homeDelta": 108.62
+     },
+     {
+      "away": "MidWes BearTigers",
+      "home": "Alton Owls",
+      "awayScore": 137.64,
+      "homeScore": 111.66,
+      "awayDelta": 137.64,
+      "homeDelta": 111.66
+     },
+     {
+      "away": "San Diego Spirit",
+      "home": "High Line Hitmen",
+      "awayScore": 89.56,
+      "homeScore": 120.24,
+      "awayDelta": 89.56,
+      "homeDelta": 120.24
+     }
+    ]
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Hunter Henry",
+      "pos": "TE",
+      "team": "The Valley Gridlords"
+     },
+     {
+      "player": "Sean Tucker",
+      "pos": "RB",
+      "team": "Podunkville Praire Dogs"
+     },
+     {
+      "player": "Emanuel Wilson",
+      "pos": "RB",
+      "team": "Charlevoix Shanties"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Daniel Jones",
+      "pos": "QB",
+      "team": "Charlevoix Shanties"
+     },
+     {
+      "player": "Matt Gay",
+      "pos": "K",
+      "team": "Podunkville Praire Dogs"
+     },
+     {
+      "player": "Jalen McMillan",
+      "pos": "WR",
+      "team": "High Line Hitmen"
+     },
+     {
+      "player": "Marlin Klein",
+      "pos": "TE",
+      "team": "The Valley Gridlords"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-03",
    "takenAt": "2026-12-03T13:55:10.496Z",
    "previousAt": "2026-12-02T02:00:51.456Z",
