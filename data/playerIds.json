@@ -1178,7 +1178,7 @@
   "name": "Swanson, Nic",
   "fantraxId": "06ghi",
   "team": "HOU",
-  "position": "SP"
+  "position": "RP"
  },
  "051b2": {
   "rotowireId": 20082,
@@ -10963,7 +10963,7 @@
   "name": "Potter, Nick",
   "fantraxId": "06zfo",
   "team": "HOU",
-  "position": "RP"
+  "position": "SP"
  },
  "066b0": {
   "name": "Aguilar, Tayler",
@@ -11020,7 +11020,7 @@
   "name": "Taussig, James",
   "fantraxId": "06zfh",
   "team": "CHW",
-  "position": "RF"
+  "position": "LF"
  },
  "06idx": {
   "name": "Liriano, Hector",
@@ -12959,7 +12959,7 @@
   "name": "Stokes, Cole",
   "fantraxId": "06ig6",
   "team": "SF",
-  "position": "SP"
+  "position": "RP"
  },
  "06zge": {
   "name": "Hoskins, Luke",
@@ -13413,7 +13413,7 @@
   "name": "Troyer, Camden",
   "fantraxId": "06zij",
   "team": "NYY",
-  "position": "RF"
+  "position": "CF"
  },
  "06igv": {
   "name": "McCleon Jr, Dexter",
@@ -13601,7 +13601,7 @@
   "name": "Turner, Will",
   "fantraxId": "06j3i",
   "team": "BOS",
-  "position": "RF"
+  "position": "CF"
  },
  "03pit": {
   "statsIncId": 10522,
@@ -15300,7 +15300,7 @@
   "name": "True, Derek",
   "fantraxId": "06hoh",
   "team": "HOU",
-  "position": "SP"
+  "position": "RP"
  },
  "078mt": {
   "name": "Quintanar, Matt",
@@ -16371,7 +16371,7 @@
   "name": "Teus, Yereny",
   "fantraxId": "06hzh",
   "team": "TB",
-  "position": "SP"
+  "position": "RP"
  },
  "065uy": {
   "name": "Bower, Sam",
@@ -17653,7 +17653,7 @@
   "name": "McKenzie, Triston",
   "fantraxId": "03pon",
   "team": "(N/A)",
-  "position": "SP"
+  "position": "RP"
  },
  "03poq": {
   "statsIncId": 10864,
@@ -22547,7 +22547,7 @@
   "name": "Trice, Carter",
   "fantraxId": "05wy0",
   "team": "CHC",
-  "position": "CF"
+  "position": "LF"
  },
  "0420f": {
   "rotowireId": 18681,
@@ -23733,7 +23733,7 @@
   "name": "Spain, Garrett",
   "fantraxId": "05yd7",
   "team": "MIN",
-  "position": "RF"
+  "position": "CF"
  },
  "041z2": {
   "rotowireId": 17279,
@@ -24729,7 +24729,7 @@
   "name": "Smith, Travis",
   "fantraxId": "06kkd",
   "team": "MIL",
-  "position": "SP"
+  "position": "RP"
  },
  "05yit": {
   "rotowireId": 17415,
@@ -28436,7 +28436,7 @@
   "name": "McGwire, Max",
   "fantraxId": "05zd8",
   "team": "ATH",
-  "position": "1B"
+  "position": "RP"
  },
  "05zd5": {
   "rotowireId": 17848,
@@ -33925,7 +33925,7 @@
   "name": "Tejada, Oliver",
   "fantraxId": "06me9",
   "team": "SF",
-  "position": "RF"
+  "position": "LF"
  },
  "06me6": {
   "rotowireId": 19739,
@@ -34216,7 +34216,7 @@
   "name": "Teran, Efren",
   "fantraxId": "06nlm",
   "team": "CHW",
-  "position": "SS"
+  "position": "2B"
  },
  "04yi8": {
   "rotowireId": 16101,
@@ -40255,7 +40255,7 @@
   "name": "Switalski, Tyler",
   "fantraxId": "06qqy",
   "team": "SF",
-  "position": "RP"
+  "position": "SP"
  },
  "06qqv": {
   "rotowireId": 20746,
@@ -40774,7 +40774,7 @@
   "name": "Sparks, Nolan",
   "fantraxId": "06qtc",
   "team": "STL",
-  "position": "SP"
+  "position": "RP"
  },
  "06qtd": {
   "rotowireId": 19931,
@@ -44303,14 +44303,14 @@
   "name": "Solano, Warel",
   "fantraxId": "06qhc",
   "team": "TB",
-  "position": "3B"
+  "position": "LF"
  },
  "06qhd": {
   "rotowireId": 20644,
   "name": "Ozuna, Darwing",
   "fantraxId": "06qhd",
   "team": "ATH",
-  "position": "RF"
+  "position": "LF"
  },
  "10050#30": {
   "teamName": "Toronto Blue Jays",
@@ -45390,7 +45390,7 @@
   "name": "Rodriguez, Maikol",
   "fantraxId": "06rvx",
   "team": "SEA",
-  "position": "RF"
+  "position": "1B"
  },
  "06c7i": {
   "rotowireId": 18948,
@@ -46517,7 +46517,7 @@
   "name": "Ramirez, Joskairo",
   "fantraxId": "0731j",
   "team": "BOS",
-  "position": "LF"
+  "position": "CF"
  },
  "06c2z": {
   "rotowireId": 19490,
@@ -47461,7 +47461,7 @@
   "name": "Takemoto, Itsuki",
   "fantraxId": "071xb",
   "team": "ATH",
-  "position": "SP"
+  "position": "RP"
  },
  "05oxc": {
   "rotowireId": 17301,
@@ -48315,7 +48315,7 @@
   "name": "Suero, Larry",
   "fantraxId": "06rks",
   "team": "COL",
-  "position": "3B"
+  "position": "CF"
  },
  "06rm5": {
   "rotowireId": 20529,
@@ -50568,7 +50568,7 @@
   "name": "Santana, Randy",
   "fantraxId": "072oz",
   "team": "DET",
-  "position": "RF"
+  "position": "CF"
  },
  "05r1z": {
   "rotowireId": 18240,
@@ -52027,7 +52027,7 @@
   "name": "Mondesi, Adalberto",
   "fantraxId": "02i3g",
   "team": "(N/A)",
-  "position": "SS"
+  "position": "3B"
  },
  "02i45": {
   "statsIncId": 10767,
@@ -52366,7 +52366,7 @@
   "name": "Sojka, Andrew",
   "fantraxId": "072bt",
   "team": "DET",
-  "position": "CF"
+  "position": "RF"
  },
  "072bq": {
   "name": "Haskins, Trevor",
@@ -52493,7 +52493,7 @@
   "name": "Torres, Jose Gabriel",
   "fantraxId": "072g8",
   "team": "SEA",
-  "position": "SP"
+  "position": "RP"
  },
  "072et": {
   "name": "Tatis, Ivan",
@@ -61715,7 +61715,7 @@
   "name": "Salaya, Jubrayker",
   "fantraxId": "0760a",
   "team": "CHC",
-  "position": "RP"
+  "position": "SP"
  },
  "06f1q": {
   "rotowireId": 18835,
@@ -62428,7 +62428,7 @@
   "name": "Smith, Darien",
   "fantraxId": "06umx",
   "team": "SF",
-  "position": "RP"
+  "position": "SP"
  },
  "06umy": {
   "name": "Serrano, Jose",
@@ -65987,7 +65987,7 @@
   "name": "Stanford, Riley",
   "fantraxId": "05u9n",
   "team": "TB",
-  "position": "SP"
+  "position": "RP"
  },
  "0779n": {
   "name": "Nixon, Luke",
@@ -66162,7 +66162,7 @@
   "name": "Pantoja, Miguel",
   "fantraxId": "075wb",
   "team": "TOR",
-  "position": "RP"
+  "position": "SP"
  },
  "0779b": {
   "name": "Scott, Cullen",
@@ -66486,7 +66486,7 @@
   "name": "Taschin, Giacomo",
   "fantraxId": "076cp",
   "team": "TOR",
-  "position": "RP"
+  "position": "SP"
  },
  "076cn": {
   "name": "Beltre, Anibal",
