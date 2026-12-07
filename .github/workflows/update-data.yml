@@ -16,15 +16,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      # A failed pull shows up as a yellow warning instead of failing the whole run, so one league
+      # having a bad moment never blocks the others (or the change log below).
       - name: Baseball (Fantrax)
-        run: node fetch-fantrax.mjs
+        run: node fetch-fantrax.mjs || echo "::warning::Baseball pull failed; keeping the last saved data"
       - name: Football (Sleeper)
-        run: node fetch-sleeper.mjs
-        continue-on-error: true   # one sport hiccuping never blocks the others
+        run: node fetch-sleeper.mjs || echo "::warning::Football pull failed; keeping the last saved data"
       - name: Basketball (Fantrax)
-        run: node fetch-basketball.mjs
-        continue-on-error: true
+        run: node fetch-basketball.mjs || echo "::warning::Basketball pull failed; keeping the last saved data"
+      # Backup for the nightly log: this schedule is known to fire, so it also writes the log. The script only
+      # acts between 10 PM and 4 AM Pacific and only once per night, so every other run does nothing here.
+      - name: Daily change log
+        if: ${{ !cancelled() }}
+        run: node daily-log.mjs || echo "::warning::Change log step failed"
       - name: Commit changes
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "dynasty-hub-bot"
           git config user.email "bot@users.noreply.github.com"
