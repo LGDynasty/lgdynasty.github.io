@@ -27,7 +27,7 @@
     {
      "id": "02nf1",
      "position": "PF",
-     "status": "RESERVE"
+     "status": "ACTIVE"
     },
     {
      "id": "04qry",
@@ -36,8 +36,8 @@
     },
     {
      "id": "06mlz",
-     "position": "PG",
-     "status": "RESERVE"
+     "position": "G/F",
+     "status": "ACTIVE"
     },
     {
      "id": "051ol",
@@ -71,8 +71,8 @@
     },
     {
      "id": "05uiq",
-     "position": "PF",
-     "status": "RESERVE"
+     "position": "F",
+     "status": "ACTIVE"
     },
     {
      "id": "05qto",
@@ -111,8 +111,8 @@
     },
     {
      "id": "076tq",
-     "position": "G/F",
-     "status": "ACTIVE"
+     "position": "SG",
+     "status": "RESERVE"
     },
     {
      "id": "03ad2",
