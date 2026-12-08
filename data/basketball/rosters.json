@@ -1,5 +1,5 @@
 {
- "period": 49,
+ "period": 50,
  "rosters": {
   "r860p8dvmpejphif": {
    "teamName": "Olympia Hippies",
@@ -26,8 +26,8 @@
     },
     {
      "id": "02nf1",
-     "position": "F",
-     "status": "ACTIVE"
+     "position": "PF",
+     "status": "RESERVE"
     },
     {
      "id": "04qry",
@@ -66,8 +66,8 @@
     },
     {
      "id": "06mll",
-     "position": "SG",
-     "status": "RESERVE"
+     "position": "SF",
+     "status": "ACTIVE"
     },
     {
      "id": "05uiq",
@@ -86,18 +86,18 @@
     },
     {
      "id": "05uie",
-     "position": "SF",
-     "status": "ACTIVE"
+     "position": "PF",
+     "status": "RESERVE"
     },
     {
      "id": "02ym0",
-     "position": "G",
-     "status": "ACTIVE"
+     "position": "SG",
+     "status": "RESERVE"
     },
     {
      "id": "051p9",
-     "position": "SG",
-     "status": "RESERVE"
+     "position": "G",
+     "status": "ACTIVE"
     },
     {
      "id": "031lx",
@@ -162,7 +162,7 @@
     {
      "id": "06v5q",
      "position": "PF",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "076tl",
@@ -186,8 +186,8 @@
     },
     {
      "id": "06v5v",
-     "position": "SG/SF",
-     "status": "RESERVE"
+     "position": "SG",
+     "status": "INJURED_RESERVE"
     },
     {
      "id": "076tc",
@@ -317,7 +317,7 @@
     {
      "id": "06v5r",
      "position": "PG",
-     "status": "INJURED_RESERVE"
+     "status": "RESERVE"
     },
     {
      "id": "05ujd",
@@ -382,7 +382,7 @@
     {
      "id": "03ajv",
      "position": "PF",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "051p8",
@@ -417,7 +417,7 @@
     {
      "id": "0621l",
      "position": "PF/C",
-     "status": "RESERVE"
+     "status": "ACTIVE"
     },
     {
      "id": "03al2",
@@ -442,7 +442,7 @@
     {
      "id": "0496e",
      "position": "SF",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "03al0",
@@ -451,8 +451,8 @@
     },
     {
      "id": "076tb",
-     "position": "PF/C",
-     "status": "ACTIVE"
+     "position": "G/F",
+     "status": "MINORS"
     },
     {
      "id": "0621u",
@@ -472,7 +472,7 @@
     {
      "id": "05uig",
      "position": "PG",
-     "status": "ACTIVE"
+     "status": "INJURED_RESERVE"
     },
     {
      "id": "042n3",
@@ -482,7 +482,7 @@
     {
      "id": "01uyj",
      "position": "SF",
-     "status": "RESERVE"
+     "status": "ACTIVE"
     },
     {
      "id": "0527h",
@@ -506,8 +506,8 @@
     },
     {
      "id": "051p4",
-     "position": "SG",
-     "status": "RESERVE"
+     "position": "PG",
+     "status": "ACTIVE"
     },
     {
      "id": "076tz",
@@ -517,12 +517,12 @@
     {
      "id": "076td",
      "position": "PF",
-     "status": "MINORS"
+     "status": "ACTIVE"
     },
     {
      "id": "04kj6",
      "position": "PG",
-     "status": "INJURED_RESERVE"
+     "status": "RESERVE"
     },
     {
      "id": "027p4",
@@ -546,13 +546,13 @@
     },
     {
      "id": "04ewt",
-     "position": "SG",
-     "status": "RESERVE"
+     "position": "G",
+     "status": "ACTIVE"
     },
     {
      "id": "06v5a",
-     "position": "F",
-     "status": "ACTIVE"
+     "position": "C",
+     "status": "RESERVE"
     },
     {
      "id": "076u3",
@@ -561,13 +561,13 @@
     },
     {
      "id": "05qty",
-     "position": "G/F",
-     "status": "ACTIVE"
+     "position": "PF/C",
+     "status": "RESERVE"
     },
     {
      "id": "06mlk",
-     "position": "SG",
-     "status": "ACTIVE"
+     "position": "PG",
+     "status": "RESERVE"
     },
     {
      "id": "051oi",
@@ -586,8 +586,8 @@
     },
     {
      "id": "06v5d",
-     "position": "PF",
-     "status": "RESERVE"
+     "position": "SF",
+     "status": "ACTIVE"
     },
     {
      "id": "076sv",
@@ -596,8 +596,8 @@
     },
     {
      "id": "0621g",
-     "position": "SF",
-     "status": "ACTIVE"
+     "position": "PF",
+     "status": "RESERVE"
     },
     {
      "id": "051p0",
@@ -607,7 +607,7 @@
     {
      "id": "05qt1",
      "position": "PG",
-     "status": "RESERVE"
+     "status": "ACTIVE"
     },
     {
      "id": "05qtm",
@@ -617,7 +617,7 @@
     {
      "id": "076ta",
      "position": "SG/SF",
-     "status": "ACTIVE"
+     "status": "MINORS"
     },
     {
      "id": "06ccf",
@@ -626,8 +626,8 @@
     },
     {
      "id": "076tf",
-     "position": "PF/C",
-     "status": "MINORS"
+     "position": "G/F",
+     "status": "ACTIVE"
     },
     {
      "id": "042nt",
@@ -646,8 +646,8 @@
     },
     {
      "id": "06mjw",
-     "position": "PG",
-     "status": "RESERVE"
+     "position": "SG",
+     "status": "ACTIVE"
     },
     {
      "id": "02xg9",
@@ -656,13 +656,13 @@
     },
     {
      "id": "027ou",
-     "position": "G",
-     "status": "ACTIVE"
+     "position": "SG",
+     "status": "RESERVE"
     },
     {
      "id": "05uii",
-     "position": "PF",
-     "status": "ACTIVE"
+     "position": "SF",
+     "status": "RESERVE"
     },
     {
      "id": "051pb",
@@ -686,13 +686,13 @@
     },
     {
      "id": "03xmv",
-     "position": "SF",
-     "status": "RESERVE"
+     "position": "PF",
+     "status": "ACTIVE"
     },
     {
      "id": "05qtt",
-     "position": "C",
-     "status": "RESERVE"
+     "position": "F",
+     "status": "ACTIVE"
     }
    ]
   },
@@ -717,11 +717,11 @@
     {
      "id": "031m2",
      "position": "F",
-     "status": "ACTIVE"
+     "status": "INJURED_RESERVE"
     },
     {
      "id": "06mkg",
-     "position": "SG",
+     "position": "PF/C",
      "status": "ACTIVE"
     },
     {
@@ -732,7 +732,7 @@
     {
      "id": "06mk1",
      "position": "C",
-     "status": "RESERVE"
+     "status": "ACTIVE"
     },
     {
      "id": "05qt3",
@@ -751,23 +751,23 @@
     },
     {
      "id": "06v5h",
-     "position": "PF/C",
-     "status": "ACTIVE"
+     "position": "C",
+     "status": "RESERVE"
     },
     {
      "id": "06mjv",
-     "position": "G",
-     "status": "RESERVE"
+     "position": "PG",
+     "status": "ACTIVE"
     },
     {
      "id": "06mkd",
      "position": "PF",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "05ujr",
      "position": "C",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "0623a",
@@ -796,8 +796,8 @@
     },
     {
      "id": "06mju",
-     "position": "PF",
-     "status": "RESERVE"
+     "position": "F",
+     "status": "ACTIVE"
     },
     {
      "id": "027oz",
@@ -826,8 +826,8 @@
     },
     {
      "id": "06217",
-     "position": "G",
-     "status": "RESERVE"
+     "position": "SG",
+     "status": "ACTIVE"
     },
     {
      "id": "05qsp",
@@ -836,8 +836,8 @@
     },
     {
      "id": "05qt0",
-     "position": "SG/SF",
-     "status": "ACTIVE"
+     "position": "SF",
+     "status": "RESERVE"
     },
     {
      "id": "06210",
@@ -846,18 +846,18 @@
     },
     {
      "id": "042n7",
-     "position": "C",
-     "status": "RESERVE"
+     "position": "PF",
+     "status": "ACTIVE"
     },
     {
      "id": "05qu9",
-     "position": "PG",
-     "status": "ACTIVE"
+     "position": "G/F",
+     "status": "RESERVE"
     },
     {
      "id": "06mkb",
-     "position": "G",
-     "status": "ACTIVE"
+     "position": "SG",
+     "status": "RESERVE"
     },
     {
      "id": "0621t",
@@ -876,8 +876,8 @@
     },
     {
      "id": "06v5y",
-     "position": "SG/SF",
-     "status": "RESERVE"
+     "position": "PG",
+     "status": "ACTIVE"
     },
     {
      "id": "06v80",
@@ -902,7 +902,7 @@
     {
      "id": "05uj3",
      "position": "C",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "048zt",
@@ -991,8 +991,8 @@
     },
     {
      "id": "05uic",
-     "position": "SG/SF",
-     "status": "ACTIVE"
+     "position": "SG",
+     "status": "RESERVE"
     },
     {
      "id": "05uiu",
@@ -1012,7 +1012,7 @@
     {
      "id": "06v5g",
      "position": "PG",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "06cac",
@@ -1027,7 +1027,7 @@
     {
      "id": "062dn",
      "position": "SF",
-     "status": "RESERVE"
+     "status": "ACTIVE"
     },
     {
      "id": "05uiz",
@@ -1046,8 +1046,8 @@
     },
     {
      "id": "06cch",
-     "position": "C",
-     "status": "RESERVE"
+     "position": "PF/C",
+     "status": "ACTIVE"
     },
     {
      "id": "04qrn",
@@ -1062,7 +1062,7 @@
     {
      "id": "05ujt",
      "position": "SG",
-     "status": "RESERVE"
+     "status": "ACTIVE"
     },
     {
      "id": "06v5k",
@@ -1072,7 +1072,7 @@
     {
      "id": "04qs3",
      "position": "SG",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "05qtq",
@@ -1091,8 +1091,8 @@
     },
     {
      "id": "03nwk",
-     "position": "PF/C",
-     "status": "ACTIVE"
+     "position": "SF",
+     "status": "RESERVE"
     },
     {
      "id": "06ca8",
@@ -1107,7 +1107,7 @@
     {
      "id": "05ujc",
      "position": "SF",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "06mkj",
@@ -1131,8 +1131,8 @@
     },
     {
      "id": "01eo6",
-     "position": "PG",
-     "status": "ACTIVE"
+     "position": "SG",
+     "status": "RESERVE"
     },
     {
      "id": "0722s",
@@ -1141,8 +1141,8 @@
     },
     {
      "id": "051ox",
-     "position": "SG",
-     "status": "RESERVE"
+     "position": "PG",
+     "status": "ACTIVE"
     },
     {
      "id": "0723c",
@@ -1161,8 +1161,8 @@
    "rosterItems": [
     {
      "id": "04qrr",
-     "position": "SF",
-     "status": "RESERVE"
+     "position": "F",
+     "status": "ACTIVE"
     },
     {
      "id": "05uiw",
@@ -1186,8 +1186,8 @@
     },
     {
      "id": "04qrl",
-     "position": "PF/C",
-     "status": "ACTIVE"
+     "position": "C",
+     "status": "RESERVE"
     },
     {
      "id": "06215",
@@ -1196,8 +1196,8 @@
     },
     {
      "id": "06cbz",
-     "position": "G/F",
-     "status": "ACTIVE"
+     "position": "SF",
+     "status": "RESERVE"
     },
     {
      "id": "076ti",
@@ -1287,7 +1287,7 @@
     {
      "id": "049kf",
      "position": "C",
-     "status": "ACTIVE"
+     "status": "RESERVE"
     },
     {
      "id": "04qrw",
@@ -1306,13 +1306,13 @@
     },
     {
      "id": "03nwn",
-     "position": "PF",
-     "status": "RESERVE"
+     "position": "PF/C",
+     "status": "ACTIVE"
     },
     {
      "id": "042nm",
-     "position": "G/F",
-     "status": "RESERVE"
+     "position": "C",
+     "status": "ACTIVE"
     },
     {
      "id": "0527l",
@@ -1326,13 +1326,13 @@
     },
     {
      "id": "06mk7",
-     "position": "F",
-     "status": "ACTIVE"
+     "position": "C",
+     "status": "RESERVE"
     },
     {
      "id": "06cca",
-     "position": "SG",
-     "status": "RESERVE"
+     "position": "G/F",
+     "status": "ACTIVE"
     },
     {
      "id": "06cc1",
