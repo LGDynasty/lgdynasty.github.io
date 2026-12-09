@@ -16,14 +16,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      # A failed pull shows up as a yellow warning instead of failing the whole run, so one league
-      # having a bad moment never blocks the others (or the change log below).
+      # Each pull saves what it said to a run.log file next to its data, so a problem can be read straight from the repo.
+      # A failed pull is a yellow warning, not a failed run: one league having a bad moment never blocks the others or the log.
       - name: Baseball (Fantrax)
-        run: node fetch-fantrax.mjs || echo "::warning::Baseball pull failed; keeping the last saved data"
+        run: |
+          set -o pipefail
+          mkdir -p data
+          node fetch-fantrax.mjs 2>&1 | tee data/baseball-run.log || echo "::warning::Baseball pull failed; keeping the last saved data (see data/baseball-run.log)"
       - name: Football (Sleeper)
-        run: node fetch-sleeper.mjs || echo "::warning::Football pull failed; keeping the last saved data"
+        run: |
+          set -o pipefail
+          mkdir -p data/football
+          node fetch-sleeper.mjs 2>&1 | tee data/football/run.log || echo "::warning::Football pull failed; keeping the last saved data (see data/football/run.log)"
       - name: Basketball (Fantrax)
-        run: node fetch-basketball.mjs || echo "::warning::Basketball pull failed; keeping the last saved data"
+        run: |
+          set -o pipefail
+          mkdir -p data/basketball
+          node fetch-basketball.mjs 2>&1 | tee data/basketball/run.log || echo "::warning::Basketball pull failed; keeping the last saved data (see data/basketball/run.log)"
       # Backup for the nightly log: this schedule is known to fire, so it also writes the log. The script only
       # acts between 10 PM and 4 AM Pacific and only once per night, so every other run does nothing here.
       - name: Daily change log
