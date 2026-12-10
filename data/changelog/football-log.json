@@ -2,6 +2,160 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-09",
+   "takenAt": "2026-12-10T09:22:52.664Z",
+   "previousAt": "2026-12-07T21:30:23.051Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "new-period",
+    "period": 14,
+    "previousPeriod": 13,
+    "finals": [
+     {
+      "away": "Dallas Contenders",
+      "home": "I Miss The Podcast",
+      "awayScore": 80.74,
+      "homeScore": 146.68,
+      "awayDelta": 5.3,
+      "homeDelta": 2.2
+     },
+     {
+      "away": "SoFL Silver Medalists",
+      "home": "Podunkville Praire Dogs",
+      "awayScore": 84.9,
+      "homeScore": 67.8,
+      "awayDelta": 16.1,
+      "homeDelta": 7.6
+     },
+     {
+      "away": "PNW Geoducks",
+      "home": "Flower City Flyers",
+      "awayScore": 128.4,
+      "homeScore": 87.1,
+      "awayDelta": 47.4,
+      "homeDelta": 0
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "Charlevoix Shanties",
+      "awayScore": 126.84,
+      "homeScore": 113.82,
+      "awayDelta": 0,
+      "homeDelta": 5.2
+     },
+     {
+      "away": "MidWes BearTigers",
+      "home": "Alton Owls",
+      "awayScore": 141.64,
+      "homeScore": 111.66,
+      "awayDelta": 4,
+      "homeDelta": 0
+     },
+     {
+      "away": "San Diego Spirit",
+      "home": "High Line Hitmen",
+      "awayScore": 89.56,
+      "homeScore": 120.24,
+      "awayDelta": 0,
+      "homeDelta": 0
+     }
+    ],
+    "games": [
+     {
+      "away": "Dallas Contenders",
+      "home": "SoFL Silver Medalists"
+     },
+     {
+      "away": "Podunkville Praire Dogs",
+      "home": "I Miss The Podcast"
+     },
+     {
+      "away": "Charlevoix Shanties",
+      "home": "Flower City Flyers"
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "PNW Geoducks"
+     },
+     {
+      "away": "MidWes BearTigers",
+      "home": "High Line Hitmen"
+     },
+     {
+      "away": "San Diego Spirit",
+      "home": "Alton Owls"
+     }
+    ]
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Ameer Abdullah",
+      "pos": "RB",
+      "team": "The Valley Gridlords"
+     },
+     {
+      "player": "Matt Gay",
+      "pos": "K",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Audric Estime",
+      "pos": "RB",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "I Miss The Podcast"
+     },
+     {
+      "player": "Harrison Wallace III",
+      "pos": "WR",
+      "team": "Charlevoix Shanties"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Aaron Rodgers",
+      "pos": "QB",
+      "team": "San Diego Spirit"
+     },
+     {
+      "player": "Jason Myers",
+      "pos": "K",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Cooper Kupp",
+      "pos": "WR",
+      "team": "I Miss The Podcast"
+     },
+     {
+      "player": "Courtland Sutton",
+      "pos": "WR",
+      "team": "Charlevoix Shanties"
+     },
+     {
+      "player": "Keaton Mitchell",
+      "pos": "RB",
+      "team": "High Line Hitmen"
+     },
+     {
+      "player": "Corey Kiner",
+      "pos": "RB",
+      "team": "The Valley Gridlords"
+     },
+     {
+      "player": "CJ Daniels",
+      "pos": "WR",
+      "team": "PNW Geoducks"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-07",
    "takenAt": "2026-12-07T21:30:23.051Z",
    "previousAt": "2026-12-03T13:55:10.496Z",

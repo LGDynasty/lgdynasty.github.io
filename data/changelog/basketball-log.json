@@ -2,6 +2,55 @@
  "sport": "basketball",
  "entries": [
   {
+   "date": "2026-12-09",
+   "takenAt": "2026-12-10T09:22:52.664Z",
+   "previousAt": "2026-12-07T21:30:23.051Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "changes",
+    "period": 7,
+    "changes": [
+     {
+      "away": "Milwaukee Brats",
+      "home": "Maryland Raccoons",
+      "awayScore": 925.3,
+      "homeScore": 1496.4,
+      "awayDelta": 160.1,
+      "homeDelta": 243.1
+     },
+     {
+      "away": "Olympia Hippies",
+      "home": "Hanoi Haramball",
+      "awayScore": 1306.2,
+      "homeScore": 1446.8,
+      "awayDelta": 210.7,
+      "homeDelta": 199.4
+     },
+     {
+      "away": "Joinville Flying Capybaras",
+      "home": "MidWes BearTigers",
+      "awayScore": 1016.6,
+      "homeScore": 1249.4,
+      "awayDelta": 88.2,
+      "homeDelta": 193.8
+     },
+     {
+      "away": "Cleveland Heights",
+      "home": "West Hills Action",
+      "awayScore": 1172.7,
+      "homeScore": 1222.1,
+      "awayDelta": 126.7,
+      "homeDelta": 148.7
+     }
+    ]
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-07",
    "takenAt": "2026-12-07T21:30:23.051Z",
    "previousAt": "2026-12-03T13:55:10.496Z",
