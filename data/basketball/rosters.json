@@ -1222,7 +1222,7 @@
     {
      "id": "04azw",
      "position": "PF",
-     "status": "INJURED_RESERVE"
+     "status": "RESERVE"
     },
     {
      "id": "049kb",
@@ -1318,11 +1318,6 @@
      "id": "0527l",
      "position": "SG",
      "status": "INJURED_RESERVE"
-    },
-    {
-     "id": "03r7d",
-     "position": "PF",
-     "status": "RESERVE"
     },
     {
      "id": "06mk7",

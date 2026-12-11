@@ -170,7 +170,7 @@
   "rotowireId": 18299,
   "name": "Serretti, Danny",
   "fantraxId": "0657b",
-  "team": "ARI",
+  "team": "BOS",
   "position": "2B"
  },
  "06589": {
@@ -2248,7 +2248,7 @@
  "06fuk": {
   "name": "Banks, Brett",
   "fantraxId": "06fuk",
-  "team": "MIA",
+  "team": "(N/A)",
   "position": "RP"
  },
  "06ful": {
@@ -3663,7 +3663,7 @@
   "sportRadarId": "2945b9fb-77ed-4e60-a63d-0c4eb2feb458",
   "name": "Borucki, Ryan",
   "fantraxId": "02n6w",
-  "team": "CLE",
+  "team": "TB",
   "position": "RP"
  },
  "051wv": {
@@ -7309,7 +7309,7 @@
   "sportRadarId": "df8fb701-fc25-418d-80e7-b09b5accdcda",
   "name": "Estes, Joey",
   "fantraxId": "051cl",
-  "team": "ATH",
+  "team": "DET",
   "position": "SP"
  },
  "06z02": {
@@ -19000,7 +19000,7 @@
   "sportRadarId": "5c41bcc5-39c0-4427-915d-adb15b8a5d15",
   "name": "Robberse, Sem",
   "fantraxId": "05gea",
-  "team": "STL",
+  "team": "MIL",
   "position": "SP"
  },
  "05geb": {
@@ -20031,7 +20031,7 @@
   "sportRadarId": "bfa2cdb5-bcef-4d21-b84d-b2e7fb57d85c",
   "name": "Moore, Dylan",
   "fantraxId": "03qml",
-  "team": "PHI",
+  "team": "DET",
   "position": "2B"
  },
  "05y71": {
@@ -36371,7 +36371,7 @@
   "sportRadarId": "3d0785af-1261-446f-b351-f7c0c2eca231",
   "name": "Haynes, Jagger",
   "fantraxId": "05lfz",
-  "team": "SD",
+  "team": "TB",
   "position": "SP"
  },
  "05lfx": {
@@ -68298,7 +68298,7 @@
   "sportRadarId": "f3e012c5-daa2-406c-a9c4-2c8bfa16ff96",
   "name": "Woods-Richardson, Simeon",
   "fantraxId": "04pmp",
-  "team": "SEA",
+  "team": "MIL",
   "position": "SP"
  },
  "05u2o": {
@@ -68537,7 +68537,7 @@
   "sportRadarId": "a3b5d36f-2409-4671-8337-18d2b3896ba2",
   "name": "Kloffenstein, Adam",
   "fantraxId": "04ppt",
-  "team": "NYY",
+  "team": "COL",
   "position": "SP"
  },
  "07777": {
