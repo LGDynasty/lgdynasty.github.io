@@ -64,10 +64,10 @@
  "avatar": null,
  "company_id": null,
  "league_id": "1344914797510004736",
- "sport": "nfl",
- "season_type": "regular",
- "season": "2026",
  "shard": 748,
+ "season": "2026",
+ "season_type": "regular",
+ "sport": "nfl",
  "scoring_settings": {
   "sack": 1,
   "fgm_40_49": 4,
@@ -143,9 +143,9 @@
   "BN",
   "BN"
  ],
+ "group_id": null,
  "bracket_id": null,
  "bracket_overrides_id": null,
- "group_id": null,
  "loser_bracket_id": null,
  "loser_bracket_overrides_id": null,
  "total_rosters": 12
