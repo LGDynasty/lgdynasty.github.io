@@ -18,9 +18,9 @@
      "shortName": "FGM",
      "group": "Player",
      "home": {
-      "display": "427",
-      "value": 427,
-      "points": 128.1
+      "display": "480",
+      "value": 480,
+      "points": 144
      }
     },
     {
@@ -33,9 +33,9 @@
      "shortName": "FG-",
      "group": "Player",
      "home": {
-      "display": "474.0",
-      "value": 474,
-      "points": -142.2
+      "display": "530.0",
+      "value": 530,
+      "points": -159
      }
     },
     {
@@ -48,9 +48,9 @@
      "shortName": "3PTM",
      "group": "Player",
      "home": {
-      "display": "114",
-      "value": 114,
-      "points": 148.2
+      "display": "132",
+      "value": 132,
+      "points": 171.6
      }
     },
     {
@@ -63,9 +63,9 @@
      "shortName": "3PT-",
      "group": "Player",
      "home": {
-      "display": "201",
-      "value": 201,
-      "points": -140.7
+      "display": "231",
+      "value": 231,
+      "points": -161.7
      }
     },
     {
@@ -78,9 +78,9 @@
      "shortName": "FTM",
      "group": "Player",
      "home": {
-      "display": "224",
-      "value": 224,
-      "points": 112
+      "display": "247",
+      "value": 247,
+      "points": 123.5
      }
     },
     {
@@ -93,9 +93,9 @@
      "shortName": "FT-",
      "group": "Player",
      "home": {
-      "display": "53",
-      "value": 53,
-      "points": -26.5
+      "display": "58",
+      "value": 58,
+      "points": -29
      }
     },
     {
@@ -108,9 +108,9 @@
      "shortName": "PTS",
      "group": "Player",
      "home": {
-      "display": "1,192",
-      "value": 1192,
-      "points": 834.4
+      "display": "1,339",
+      "value": 1339,
+      "points": 937.3
      }
     },
     {
@@ -123,9 +123,9 @@
      "shortName": "OREB",
      "group": "Player",
      "home": {
-      "display": "108",
-      "value": 108,
-      "points": 108
+      "display": "118",
+      "value": 118,
+      "points": 118
      }
     },
     {
@@ -138,9 +138,9 @@
      "shortName": "DREB",
      "group": "Player",
      "home": {
-      "display": "325",
-      "value": 325,
-      "points": 227.5
+      "display": "352",
+      "value": 352,
+      "points": 246.4
      }
     },
     {
@@ -153,9 +153,9 @@
      "shortName": "AST",
      "group": "Player",
      "home": {
-      "display": "297",
-      "value": 297,
-      "points": 207.9
+      "display": "328",
+      "value": 328,
+      "points": 229.6
      }
     },
     {
@@ -168,9 +168,9 @@
      "shortName": "ST",
      "group": "Player",
      "home": {
-      "display": "62",
-      "value": 62,
-      "points": 124
+      "display": "69",
+      "value": 69,
+      "points": 138
      }
     },
     {
@@ -183,9 +183,9 @@
      "shortName": "BLK",
      "group": "Player",
      "home": {
-      "display": "50",
-      "value": 50,
-      "points": 135
+      "display": "56",
+      "value": 56,
+      "points": 151.2
      }
     },
     {
@@ -198,9 +198,9 @@
      "shortName": "TO",
      "group": "Player",
      "home": {
-      "display": "158",
-      "value": 158,
-      "points": -110.6
+      "display": "177",
+      "value": 177,
+      "points": -123.9
      }
     },
     {
@@ -213,9 +213,9 @@
      "shortName": "TF",
      "group": "Player",
      "home": {
-      "display": "2",
-      "value": 2,
-      "points": -2.6
+      "display": "4",
+      "value": 4,
+      "points": -5.2
      }
     },
     {
@@ -265,9 +265,9 @@
      "shortName": "2D",
      "group": "Player",
      "home": {
-      "display": "18",
-      "value": 18,
-      "points": 120.6
+      "display": "19",
+      "value": 19,
+      "points": 127.3
      }
     },
     {
@@ -280,235 +280,235 @@
      "shortName": "W",
      "group": "Player",
      "home": {
-      "display": "47",
-      "value": 47,
-      "points": 32.9
+      "display": "52",
+      "value": 52,
+      "points": 36.4
      }
     }
    ],
    "home": {
     "teamName": "Maryland Raccoons",
-    "score": 1767.3,
-    "gamesPlayed": 75,
+    "score": 1955.8,
+    "gamesPlayed": 83,
     "teamId": "84erhx5gmpddhfnw"
    }
   },
   {
    "away": {
     "teamName": "Olympia Hippies",
-    "score": 1606.2,
-    "gamesPlayed": 69,
+    "score": 1844.4,
+    "gamesPlayed": 79,
     "teamId": "r860p8dvmpejphif"
    },
    "categories": [
     {
      "away": {
-      "display": "425",
-      "value": 425,
-      "points": 127.5
+      "display": "478",
+      "value": 478,
+      "points": 143.4
      },
      "name": "Field Goals Made",
      "shortName": "FGM",
      "group": "Player",
      "home": {
-      "display": "392",
-      "value": 392,
-      "points": 117.6
+      "display": "448",
+      "value": 448,
+      "points": 134.4
      }
     },
     {
      "away": {
-      "display": "465.0",
-      "value": 465,
-      "points": -139.5
+      "display": "528.0",
+      "value": 528,
+      "points": -158.4
      },
      "name": "Field Goals Missed",
      "shortName": "FG-",
      "group": "Player",
      "home": {
-      "display": "469.0",
-      "value": 469,
-      "points": -140.7
+      "display": "528.0",
+      "value": 528,
+      "points": -158.4
      }
     },
     {
      "away": {
-      "display": "91",
-      "value": 91,
-      "points": 118.3
+      "display": "105",
+      "value": 105,
+      "points": 136.5
      },
      "name": "Three Pointers Made",
      "shortName": "3PTM",
      "group": "Player",
      "home": {
-      "display": "122",
-      "value": 122,
-      "points": 158.6
+      "display": "139",
+      "value": 139,
+      "points": 180.7
      }
     },
     {
      "away": {
-      "display": "175",
-      "value": 175,
-      "points": -122.5
+      "display": "203",
+      "value": 203,
+      "points": -142.1
      },
      "name": "Three Pointers Missed",
      "shortName": "3PT-",
      "group": "Player",
      "home": {
-      "display": "228",
-      "value": 228,
-      "points": -159.6
+      "display": "252",
+      "value": 252,
+      "points": -176.4
      }
     },
     {
      "away": {
-      "display": "183",
-      "value": 183,
-      "points": 91.5
+      "display": "205",
+      "value": 205,
+      "points": 102.5
      },
      "name": "Free Throws Made",
      "shortName": "FTM",
      "group": "Player",
      "home": {
-      "display": "227",
-      "value": 227,
-      "points": 113.5
+      "display": "252",
+      "value": 252,
+      "points": 126
      }
     },
     {
      "away": {
-      "display": "49",
-      "value": 49,
-      "points": -24.5
+      "display": "60",
+      "value": 60,
+      "points": -30
      },
      "name": "Free Throws Missed",
      "shortName": "FT-",
      "group": "Player",
      "home": {
-      "display": "59",
-      "value": 59,
-      "points": -29.5
+      "display": "74",
+      "value": 74,
+      "points": -37
      }
     },
     {
      "away": {
-      "display": "1,124",
-      "value": 1124,
-      "points": 786.8
+      "display": "1,266",
+      "value": 1266,
+      "points": 886.2
      },
      "name": "Points",
      "shortName": "PTS",
      "group": "Player",
      "home": {
-      "display": "1,133",
-      "value": 1133,
-      "points": 793.1
+      "display": "1,287",
+      "value": 1287,
+      "points": 900.9
      }
     },
     {
      "away": {
-      "display": "79",
-      "value": 79,
-      "points": 79
+      "display": "93",
+      "value": 93,
+      "points": 93
      },
      "name": "Offensive Rebounds",
      "shortName": "OREB",
      "group": "Player",
      "home": {
-      "display": "96",
-      "value": 96,
-      "points": 96
+      "display": "115",
+      "value": 115,
+      "points": 115
      }
     },
     {
      "away": {
-      "display": "307",
-      "value": 307,
-      "points": 214.9
+      "display": "352",
+      "value": 352,
+      "points": 246.4
      },
      "name": "Defensive Rebounds",
      "shortName": "DREB",
      "group": "Player",
      "home": {
-      "display": "337",
-      "value": 337,
-      "points": 235.9
+      "display": "395",
+      "value": 395,
+      "points": 276.5
      }
     },
     {
      "away": {
-      "display": "317",
-      "value": 317,
-      "points": 221.9
+      "display": "362",
+      "value": 362,
+      "points": 253.4
      },
      "name": "Assists",
      "shortName": "AST",
      "group": "Player",
      "home": {
-      "display": "296",
-      "value": 296,
-      "points": 207.2
+      "display": "336",
+      "value": 336,
+      "points": 235.2
      }
     },
     {
      "away": {
-      "display": "58",
-      "value": 58,
-      "points": 116
+      "display": "71",
+      "value": 71,
+      "points": 142
      },
      "name": "Steals",
      "shortName": "ST",
      "group": "Player",
      "home": {
-      "display": "87",
-      "value": 87,
-      "points": 174
+      "display": "98",
+      "value": 98,
+      "points": 196
      }
     },
     {
      "away": {
-      "display": "36",
-      "value": 36,
-      "points": 97.2
+      "display": "45",
+      "value": 45,
+      "points": 121.5
      },
      "name": "Blocks",
      "shortName": "BLK",
      "group": "Player",
      "home": {
-      "display": "46",
-      "value": 46,
-      "points": 124.2
+      "display": "52",
+      "value": 52,
+      "points": 140.4
      }
     },
     {
      "away": {
-      "display": "127",
-      "value": 127,
-      "points": -88.9
+      "display": "145",
+      "value": 145,
+      "points": -101.5
      },
      "name": "Turnovers",
      "shortName": "TO",
      "group": "Player",
      "home": {
-      "display": "179",
-      "value": 179,
-      "points": -125.3
+      "display": "200",
+      "value": 200,
+      "points": -140
      }
     },
     {
      "away": {
-      "display": "6",
-      "value": 6,
-      "points": -7.8
+      "display": "7",
+      "value": 7,
+      "points": -9.1
      },
      "name": "Technical Fouls",
      "shortName": "TF",
      "group": "Player",
      "home": {
-      "display": "4",
-      "value": 4,
-      "points": -5.2
+      "display": "6",
+      "value": 6,
+      "points": -7.8
      }
     },
     {
@@ -552,243 +552,243 @@
     },
     {
      "away": {
-      "display": "15",
-      "value": 15,
-      "points": 100.5
+      "display": "18",
+      "value": 18,
+      "points": 120.6
      },
      "name": "Double Doubles",
      "shortName": "2D",
      "group": "Player",
      "home": {
-      "display": "13",
-      "value": 13,
-      "points": 87.1
+      "display": "16",
+      "value": 16,
+      "points": 107.2
      }
     },
     {
      "away": {
-      "display": "35",
-      "value": 35,
-      "points": 24.5
+      "display": "41",
+      "value": 41,
+      "points": 28.7
      },
      "name": "Wins",
      "shortName": "W",
      "group": "Player",
      "home": {
-      "display": "31",
-      "value": 31,
-      "points": 21.7
+      "display": "34",
+      "value": 34,
+      "points": 23.8
      }
     }
    ],
    "home": {
     "teamName": "Hanoi Haramball",
-    "score": 1681.9,
-    "gamesPlayed": 71,
+    "score": 1929.8,
+    "gamesPlayed": 81,
     "teamId": "xoho393wmpebjlgp"
    }
   },
   {
    "away": {
     "teamName": "Joinville Flying Capybaras",
-    "score": 1206.8,
-    "gamesPlayed": 62,
+    "score": 1374.8,
+    "gamesPlayed": 72,
     "teamId": "3dcj85vrmpeclie8"
    },
    "categories": [
     {
      "away": {
-      "display": "325",
-      "value": 325,
-      "points": 97.5
+      "display": "377",
+      "value": 377,
+      "points": 113.1
      },
      "name": "Field Goals Made",
      "shortName": "FGM",
      "group": "Player",
      "home": {
-      "display": "333",
-      "value": 333,
-      "points": 99.9
+      "display": "397",
+      "value": 397,
+      "points": 119.1
      }
     },
     {
      "away": {
-      "display": "385.0",
-      "value": 385,
-      "points": -115.5
+      "display": "438.0",
+      "value": 438,
+      "points": -131.4
      },
      "name": "Field Goals Missed",
      "shortName": "FG-",
      "group": "Player",
      "home": {
-      "display": "333.0",
-      "value": 333,
-      "points": -99.9
+      "display": "404.0",
+      "value": 404,
+      "points": -121.2
      }
     },
     {
      "away": {
-      "display": "106",
-      "value": 106,
-      "points": 137.8
+      "display": "125",
+      "value": 125,
+      "points": 162.5
      },
      "name": "Three Pointers Made",
      "shortName": "3PTM",
      "group": "Player",
      "home": {
-      "display": "115",
-      "value": 115,
-      "points": 149.5
-     }
-    },
-    {
-     "away": {
-      "display": "191",
-      "value": 191,
-      "points": -133.7
-     },
-     "name": "Three Pointers Missed",
-     "shortName": "3PT-",
-     "group": "Player",
-     "home": {
-      "display": "159",
-      "value": 159,
-      "points": -111.3
-     }
-    },
-    {
-     "away": {
-      "display": "117",
-      "value": 117,
-      "points": 58.5
-     },
-     "name": "Free Throws Made",
-     "shortName": "FTM",
-     "group": "Player",
-     "home": {
-      "display": "181",
-      "value": 181,
-      "points": 90.5
-     }
-    },
-    {
-     "away": {
-      "display": "21",
-      "value": 21,
-      "points": -10.5
-     },
-     "name": "Free Throws Missed",
-     "shortName": "FT-",
-     "group": "Player",
-     "home": {
-      "display": "38",
-      "value": 38,
-      "points": -19
-     }
-    },
-    {
-     "away": {
-      "display": "873",
-      "value": 873,
-      "points": 611.1
-     },
-     "name": "Points",
-     "shortName": "PTS",
-     "group": "Player",
-     "home": {
-      "display": "962",
-      "value": 962,
-      "points": 673.4
-     }
-    },
-    {
-     "away": {
-      "display": "69",
-      "value": 69,
-      "points": 69
-     },
-     "name": "Offensive Rebounds",
-     "shortName": "OREB",
-     "group": "Player",
-     "home": {
-      "display": "84",
-      "value": 84,
-      "points": 84
+      "display": "137",
+      "value": 137,
+      "points": 178.1
      }
     },
     {
      "away": {
       "display": "223",
       "value": 223,
-      "points": 156.1
+      "points": -156.1
+     },
+     "name": "Three Pointers Missed",
+     "shortName": "3PT-",
+     "group": "Player",
+     "home": {
+      "display": "194",
+      "value": 194,
+      "points": -135.8
+     }
+    },
+    {
+     "away": {
+      "display": "138",
+      "value": 138,
+      "points": 69
+     },
+     "name": "Free Throws Made",
+     "shortName": "FTM",
+     "group": "Player",
+     "home": {
+      "display": "207",
+      "value": 207,
+      "points": 103.5
+     }
+    },
+    {
+     "away": {
+      "display": "26",
+      "value": 26,
+      "points": -13
+     },
+     "name": "Free Throws Missed",
+     "shortName": "FT-",
+     "group": "Player",
+     "home": {
+      "display": "41",
+      "value": 41,
+      "points": -20.5
+     }
+    },
+    {
+     "away": {
+      "display": "1,017",
+      "value": 1017,
+      "points": 711.9
+     },
+     "name": "Points",
+     "shortName": "PTS",
+     "group": "Player",
+     "home": {
+      "display": "1,138",
+      "value": 1138,
+      "points": 796.6
+     }
+    },
+    {
+     "away": {
+      "display": "78",
+      "value": 78,
+      "points": 78
+     },
+     "name": "Offensive Rebounds",
+     "shortName": "OREB",
+     "group": "Player",
+     "home": {
+      "display": "91",
+      "value": 91,
+      "points": 91
+     }
+    },
+    {
+     "away": {
+      "display": "265",
+      "value": 265,
+      "points": 185.5
      },
      "name": "Defensive Rebounds",
      "shortName": "DREB",
      "group": "Player",
      "home": {
-      "display": "253",
-      "value": 253,
-      "points": 177.1
+      "display": "288",
+      "value": 288,
+      "points": 201.6
      }
     },
     {
      "away": {
-      "display": "169",
-      "value": 169,
-      "points": 118.3
+      "display": "179",
+      "value": 179,
+      "points": 125.3
      },
      "name": "Assists",
      "shortName": "AST",
      "group": "Player",
      "home": {
-      "display": "219",
-      "value": 219,
-      "points": 153.3
+      "display": "279",
+      "value": 279,
+      "points": 195.3
      }
     },
     {
      "away": {
-      "display": "61",
-      "value": 61,
-      "points": 122
+      "display": "65",
+      "value": 65,
+      "points": 130
      },
      "name": "Steals",
      "shortName": "ST",
      "group": "Player",
      "home": {
-      "display": "48",
-      "value": 48,
-      "points": 96
+      "display": "58",
+      "value": 58,
+      "points": 116
      }
     },
     {
      "away": {
-      "display": "35",
-      "value": 35,
-      "points": 94.5
+      "display": "39",
+      "value": 39,
+      "points": 105.3
      },
      "name": "Blocks",
      "shortName": "BLK",
      "group": "Player",
      "home": {
-      "display": "47",
-      "value": 47,
-      "points": 126.9
+      "display": "53",
+      "value": 53,
+      "points": 143.1
      }
     },
     {
      "away": {
-      "display": "71",
-      "value": 71,
-      "points": -49.7
+      "display": "84",
+      "value": 84,
+      "points": -58.8
      },
      "name": "Turnovers",
      "shortName": "TO",
      "group": "Player",
      "home": {
-      "display": "127",
-      "value": 127,
-      "points": -88.9
+      "display": "151",
+      "value": 151,
+      "points": -105.7
      }
     },
     {
@@ -801,9 +801,9 @@
      "shortName": "TF",
      "group": "Player",
      "home": {
-      "display": "1",
-      "value": 1,
-      "points": -1.3
+      "display": "2",
+      "value": 2,
+      "points": -2.6
      }
     },
     {
@@ -853,235 +853,235 @@
      "shortName": "2D",
      "group": "Player",
      "home": {
-      "display": "8",
-      "value": 8,
-      "points": 53.6
+      "display": "11",
+      "value": 11,
+      "points": 73.7
      }
     },
     {
      "away": {
-      "display": "34",
-      "value": 34,
-      "points": 23.8
+      "display": "37",
+      "value": 37,
+      "points": 25.9
      },
      "name": "Wins",
      "shortName": "W",
      "group": "Player",
      "home": {
-      "display": "33",
-      "value": 33,
-      "points": 23.1
+      "display": "41",
+      "value": 41,
+      "points": 28.7
      }
     }
    ],
    "home": {
     "teamName": "MidWes BearTigers",
-    "score": 1433.5,
-    "gamesPlayed": 62,
+    "score": 1687.5,
+    "gamesPlayed": 72,
     "teamId": "98x5yrsdmpoj14hk"
    }
   },
   {
    "away": {
     "teamName": "Cleveland Heights",
-    "score": 1388.1,
-    "gamesPlayed": 71,
+    "score": 1595.7,
+    "gamesPlayed": 81,
     "teamId": "aygevjhvmpeez8dj"
    },
    "categories": [
     {
      "away": {
-      "display": "324",
-      "value": 324,
-      "points": 97.2
+      "display": "366",
+      "value": 366,
+      "points": 109.8
      },
      "name": "Field Goals Made",
      "shortName": "FGM",
      "group": "Player",
      "home": {
-      "display": "381",
-      "value": 381,
-      "points": 114.3
+      "display": "442",
+      "value": 442,
+      "points": 132.6
      }
     },
     {
      "away": {
-      "display": "371.0",
-      "value": 371,
-      "points": -111.3
+      "display": "422.0",
+      "value": 422,
+      "points": -126.6
      },
      "name": "Field Goals Missed",
      "shortName": "FG-",
      "group": "Player",
      "home": {
-      "display": "404.0",
-      "value": 404,
-      "points": -121.2
+      "display": "458.0",
+      "value": 458,
+      "points": -137.4
      }
     },
     {
      "away": {
-      "display": "116",
-      "value": 116,
-      "points": 150.8
+      "display": "131",
+      "value": 131,
+      "points": 170.3
      },
      "name": "Three Pointers Made",
      "shortName": "3PTM",
      "group": "Player",
      "home": {
-      "display": "132",
-      "value": 132,
-      "points": 171.6
+      "display": "154",
+      "value": 154,
+      "points": 200.2
      }
     },
     {
      "away": {
-      "display": "162",
-      "value": 162,
-      "points": -113.4
+      "display": "182",
+      "value": 182,
+      "points": -127.4
      },
      "name": "Three Pointers Missed",
      "shortName": "3PT-",
      "group": "Player",
      "home": {
-      "display": "212",
-      "value": 212,
-      "points": -148.4
+      "display": "239",
+      "value": 239,
+      "points": -167.3
      }
     },
     {
      "away": {
-      "display": "125",
-      "value": 125,
-      "points": 62.5
+      "display": "144",
+      "value": 144,
+      "points": 72
      },
      "name": "Free Throws Made",
      "shortName": "FTM",
      "group": "Player",
      "home": {
-      "display": "196",
-      "value": 196,
-      "points": 98
+      "display": "226",
+      "value": 226,
+      "points": 113
      }
     },
     {
      "away": {
-      "display": "59",
-      "value": 59,
-      "points": -29.5
+      "display": "70",
+      "value": 70,
+      "points": -35
      },
      "name": "Free Throws Missed",
      "shortName": "FT-",
      "group": "Player",
      "home": {
-      "display": "53",
-      "value": 53,
-      "points": -26.5
+      "display": "57",
+      "value": 57,
+      "points": -28.5
      }
     },
     {
      "away": {
-      "display": "889",
-      "value": 889,
-      "points": 622.3
+      "display": "1,007",
+      "value": 1007,
+      "points": 704.9
      },
      "name": "Points",
      "shortName": "PTS",
      "group": "Player",
      "home": {
-      "display": "1,090",
-      "value": 1090,
-      "points": 763
+      "display": "1,264",
+      "value": 1264,
+      "points": 884.8
      }
     },
     {
      "away": {
-      "display": "110",
-      "value": 110,
-      "points": 110
+      "display": "127",
+      "value": 127,
+      "points": 127
      },
      "name": "Offensive Rebounds",
      "shortName": "OREB",
      "group": "Player",
      "home": {
-      "display": "93",
-      "value": 93,
-      "points": 93
+      "display": "110",
+      "value": 110,
+      "points": 110
      }
     },
     {
      "away": {
-      "display": "280",
-      "value": 280,
-      "points": 196
+      "display": "327",
+      "value": 327,
+      "points": 228.9
      },
      "name": "Defensive Rebounds",
      "shortName": "DREB",
      "group": "Player",
      "home": {
-      "display": "253",
-      "value": 253,
-      "points": 177.1
+      "display": "287",
+      "value": 287,
+      "points": 200.9
      }
     },
     {
      "away": {
-      "display": "219",
-      "value": 219,
-      "points": 153.3
+      "display": "256",
+      "value": 256,
+      "points": 179.2
      },
      "name": "Assists",
      "shortName": "AST",
      "group": "Player",
      "home": {
-      "display": "193",
-      "value": 193,
-      "points": 135.1
+      "display": "235",
+      "value": 235,
+      "points": 164.5
      }
     },
     {
      "away": {
-      "display": "75",
-      "value": 75,
-      "points": 150
+      "display": "90",
+      "value": 90,
+      "points": 180
      },
      "name": "Steals",
      "shortName": "ST",
      "group": "Player",
      "home": {
-      "display": "57",
-      "value": 57,
-      "points": 114
+      "display": "67",
+      "value": 67,
+      "points": 134
      }
     },
     {
      "away": {
-      "display": "36",
-      "value": 36,
-      "points": 97.2
+      "display": "42",
+      "value": 42,
+      "points": 113.4
      },
      "name": "Blocks",
      "shortName": "BLK",
      "group": "Player",
      "home": {
-      "display": "39",
-      "value": 39,
-      "points": 105.3
+      "display": "44",
+      "value": 44,
+      "points": 118.8
      }
     },
     {
      "away": {
-      "display": "117",
-      "value": 117,
-      "points": -81.9
+      "display": "138",
+      "value": 138,
+      "points": -96.6
      },
      "name": "Turnovers",
      "shortName": "TO",
      "group": "Player",
      "home": {
-      "display": "96",
-      "value": 96,
-      "points": -67.2
+      "display": "108",
+      "value": 108,
+      "points": -75.6
      }
     },
     {
@@ -1094,9 +1094,9 @@
      "shortName": "TF",
      "group": "Player",
      "home": {
-      "display": "4",
-      "value": 4,
-      "points": -5.2
+      "display": "5",
+      "value": 5,
+      "points": -6.5
      }
     },
     {
@@ -1134,55 +1134,55 @@
     },
     {
      "away": {
-      "display": "10",
-      "value": 10,
-      "points": 67
+      "display": "11",
+      "value": 11,
+      "points": 73.7
      },
      "name": "Double Doubles",
      "shortName": "2D",
      "group": "Player",
      "home": {
-      "display": "9",
-      "value": 9,
-      "points": 60.3
+      "display": "11",
+      "value": 11,
+      "points": 73.7
      }
     },
     {
      "away": {
-      "display": "33",
-      "value": 33,
-      "points": 23.1
+      "display": "39",
+      "value": 39,
+      "points": 27.3
      },
      "name": "Wins",
      "shortName": "W",
      "group": "Player",
      "home": {
-      "display": "36",
-      "value": 36,
-      "points": 25.2
+      "display": "40",
+      "value": 40,
+      "points": 28
      }
     }
    ],
    "home": {
     "teamName": "West Hills Action",
-    "score": 1488.4,
-    "gamesPlayed": 64,
+    "score": 1745.2,
+    "gamesPlayed": 73,
     "teamId": "xzwygdtfmq35l0a3"
    }
   },
   {
    "away": {
     "teamName": "Olympia Hippies",
-    "score": 1606.2,
-    "gamesPlayed": 69,
+    "score": 1844.4,
+    "gamesPlayed": 79,
     "teamId": "r860p8dvmpejphif"
    },
    "categories": [
     {
      "away": {
-      "display": "425",
-      "value": 425,
-      "points": 127.5
+      "display": "478",
+      "value": 478,
+      "points": 143.4
      },
      "name": "Field Goals Made",
      "shortName": "FGM",
@@ -1191,9 +1191,9 @@
     },
     {
      "away": {
-      "display": "465.0",
-      "value": 465,
-      "points": -139.5
+      "display": "528.0",
+      "value": 528,
+      "points": -158.4
      },
      "name": "Field Goals Missed",
      "shortName": "FG-",
@@ -1202,9 +1202,9 @@
     },
     {
      "away": {
-      "display": "91",
-      "value": 91,
-      "points": 118.3
+      "display": "105",
+      "value": 105,
+      "points": 136.5
      },
      "name": "Three Pointers Made",
      "shortName": "3PTM",
@@ -1213,9 +1213,9 @@
     },
     {
      "away": {
-      "display": "175",
-      "value": 175,
-      "points": -122.5
+      "display": "203",
+      "value": 203,
+      "points": -142.1
      },
      "name": "Three Pointers Missed",
      "shortName": "3PT-",
@@ -1224,9 +1224,9 @@
     },
     {
      "away": {
-      "display": "183",
-      "value": 183,
-      "points": 91.5
+      "display": "205",
+      "value": 205,
+      "points": 102.5
      },
      "name": "Free Throws Made",
      "shortName": "FTM",
@@ -1235,9 +1235,9 @@
     },
     {
      "away": {
-      "display": "49",
-      "value": 49,
-      "points": -24.5
+      "display": "60",
+      "value": 60,
+      "points": -30
      },
      "name": "Free Throws Missed",
      "shortName": "FT-",
@@ -1246,9 +1246,9 @@
     },
     {
      "away": {
-      "display": "1,124",
-      "value": 1124,
-      "points": 786.8
+      "display": "1,266",
+      "value": 1266,
+      "points": 886.2
      },
      "name": "Points",
      "shortName": "PTS",
@@ -1257,9 +1257,9 @@
     },
     {
      "away": {
-      "display": "79",
-      "value": 79,
-      "points": 79
+      "display": "93",
+      "value": 93,
+      "points": 93
      },
      "name": "Offensive Rebounds",
      "shortName": "OREB",
@@ -1268,9 +1268,9 @@
     },
     {
      "away": {
-      "display": "307",
-      "value": 307,
-      "points": 214.9
+      "display": "352",
+      "value": 352,
+      "points": 246.4
      },
      "name": "Defensive Rebounds",
      "shortName": "DREB",
@@ -1279,9 +1279,9 @@
     },
     {
      "away": {
-      "display": "317",
-      "value": 317,
-      "points": 221.9
+      "display": "362",
+      "value": 362,
+      "points": 253.4
      },
      "name": "Assists",
      "shortName": "AST",
@@ -1290,9 +1290,9 @@
     },
     {
      "away": {
-      "display": "58",
-      "value": 58,
-      "points": 116
+      "display": "71",
+      "value": 71,
+      "points": 142
      },
      "name": "Steals",
      "shortName": "ST",
@@ -1301,9 +1301,9 @@
     },
     {
      "away": {
-      "display": "36",
-      "value": 36,
-      "points": 97.2
+      "display": "45",
+      "value": 45,
+      "points": 121.5
      },
      "name": "Blocks",
      "shortName": "BLK",
@@ -1312,9 +1312,9 @@
     },
     {
      "away": {
-      "display": "127",
-      "value": 127,
-      "points": -88.9
+      "display": "145",
+      "value": 145,
+      "points": -101.5
      },
      "name": "Turnovers",
      "shortName": "TO",
@@ -1323,671 +1323,9 @@
     },
     {
      "away": {
-      "display": "6",
-      "value": 6,
-      "points": -7.8
-     },
-     "name": "Technical Fouls",
-     "shortName": "TF",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "1",
-      "value": 1,
-      "points": -2
-     },
-     "name": "Flagrant Fouls",
-     "shortName": "FF",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "points": 0
-     },
-     "name": "Ejections",
-     "shortName": "EJ",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "1",
-      "value": 1,
-      "points": 13.3
-     },
-     "name": "Triple Doubles",
-     "shortName": "3D",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "15",
-      "value": 15,
-      "points": 100.5
-     },
-     "name": "Double Doubles",
-     "shortName": "2D",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "35",
-      "value": 35,
-      "points": 24.5
-     },
-     "name": "Wins",
-     "shortName": "W",
-     "group": "Player",
-     "home": {}
-    }
-   ],
-   "home": {
-    "teamName": "League Average",
-    "score": 1467.86,
-    "teamId": "-3"
-   }
-  },
-  {
-   "away": {
-    "teamName": "MidWes BearTigers",
-    "score": 1433.5,
-    "gamesPlayed": 62,
-    "teamId": "98x5yrsdmpoj14hk"
-   },
-   "categories": [
-    {
-     "away": {
-      "display": "333",
-      "value": 333,
-      "points": 99.9
-     },
-     "name": "Field Goals Made",
-     "shortName": "FGM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "333.0",
-      "value": 333,
-      "points": -99.9
-     },
-     "name": "Field Goals Missed",
-     "shortName": "FG-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "115",
-      "value": 115,
-      "points": 149.5
-     },
-     "name": "Three Pointers Made",
-     "shortName": "3PTM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "159",
-      "value": 159,
-      "points": -111.3
-     },
-     "name": "Three Pointers Missed",
-     "shortName": "3PT-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "181",
-      "value": 181,
-      "points": 90.5
-     },
-     "name": "Free Throws Made",
-     "shortName": "FTM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "38",
-      "value": 38,
-      "points": -19
-     },
-     "name": "Free Throws Missed",
-     "shortName": "FT-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "962",
-      "value": 962,
-      "points": 673.4
-     },
-     "name": "Points",
-     "shortName": "PTS",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "84",
-      "value": 84,
-      "points": 84
-     },
-     "name": "Offensive Rebounds",
-     "shortName": "OREB",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "253",
-      "value": 253,
-      "points": 177.1
-     },
-     "name": "Defensive Rebounds",
-     "shortName": "DREB",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "219",
-      "value": 219,
-      "points": 153.3
-     },
-     "name": "Assists",
-     "shortName": "AST",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "48",
-      "value": 48,
-      "points": 96
-     },
-     "name": "Steals",
-     "shortName": "ST",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "47",
-      "value": 47,
-      "points": 126.9
-     },
-     "name": "Blocks",
-     "shortName": "BLK",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "127",
-      "value": 127,
-      "points": -88.9
-     },
-     "name": "Turnovers",
-     "shortName": "TO",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "1",
-      "value": 1,
-      "points": -1.3
-     },
-     "name": "Technical Fouls",
-     "shortName": "TF",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "points": 0
-     },
-     "name": "Flagrant Fouls",
-     "shortName": "FF",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "points": 0
-     },
-     "name": "Ejections",
-     "shortName": "EJ",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "2",
-      "value": 2,
-      "points": 26.6
-     },
-     "name": "Triple Doubles",
-     "shortName": "3D",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "8",
-      "value": 8,
-      "points": 53.6
-     },
-     "name": "Double Doubles",
-     "shortName": "2D",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "33",
-      "value": 33,
-      "points": 23.1
-     },
-     "name": "Wins",
-     "shortName": "W",
-     "group": "Player",
-     "home": {}
-    }
-   ],
-   "home": {
-    "teamName": "League Average",
-    "score": 1467.86,
-    "teamId": "-3"
-   }
-  },
-  {
-   "away": {
-    "teamName": "Hanoi Haramball",
-    "score": 1681.9,
-    "gamesPlayed": 71,
-    "teamId": "xoho393wmpebjlgp"
-   },
-   "categories": [
-    {
-     "away": {
-      "display": "392",
-      "value": 392,
-      "points": 117.6
-     },
-     "name": "Field Goals Made",
-     "shortName": "FGM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "469.0",
-      "value": 469,
-      "points": -140.7
-     },
-     "name": "Field Goals Missed",
-     "shortName": "FG-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "122",
-      "value": 122,
-      "points": 158.6
-     },
-     "name": "Three Pointers Made",
-     "shortName": "3PTM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "228",
-      "value": 228,
-      "points": -159.6
-     },
-     "name": "Three Pointers Missed",
-     "shortName": "3PT-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "227",
-      "value": 227,
-      "points": 113.5
-     },
-     "name": "Free Throws Made",
-     "shortName": "FTM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "59",
-      "value": 59,
-      "points": -29.5
-     },
-     "name": "Free Throws Missed",
-     "shortName": "FT-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "1,133",
-      "value": 1133,
-      "points": 793.1
-     },
-     "name": "Points",
-     "shortName": "PTS",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "96",
-      "value": 96,
-      "points": 96
-     },
-     "name": "Offensive Rebounds",
-     "shortName": "OREB",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "337",
-      "value": 337,
-      "points": 235.9
-     },
-     "name": "Defensive Rebounds",
-     "shortName": "DREB",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "296",
-      "value": 296,
-      "points": 207.2
-     },
-     "name": "Assists",
-     "shortName": "AST",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "87",
-      "value": 87,
-      "points": 174
-     },
-     "name": "Steals",
-     "shortName": "ST",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "46",
-      "value": 46,
-      "points": 124.2
-     },
-     "name": "Blocks",
-     "shortName": "BLK",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "179",
-      "value": 179,
-      "points": -125.3
-     },
-     "name": "Turnovers",
-     "shortName": "TO",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "4",
-      "value": 4,
-      "points": -5.2
-     },
-     "name": "Technical Fouls",
-     "shortName": "TF",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "points": 0
-     },
-     "name": "Flagrant Fouls",
-     "shortName": "FF",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "points": 0
-     },
-     "name": "Ejections",
-     "shortName": "EJ",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "1",
-      "value": 1,
-      "points": 13.3
-     },
-     "name": "Triple Doubles",
-     "shortName": "3D",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "13",
-      "value": 13,
-      "points": 87.1
-     },
-     "name": "Double Doubles",
-     "shortName": "2D",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "31",
-      "value": 31,
-      "points": 21.7
-     },
-     "name": "Wins",
-     "shortName": "W",
-     "group": "Player",
-     "home": {}
-    }
-   ],
-   "home": {
-    "teamName": "League Average",
-    "score": 1467.86,
-    "teamId": "-3"
-   }
-  },
-  {
-   "away": {
-    "teamName": "Maryland Raccoons",
-    "score": 1767.3,
-    "gamesPlayed": 75,
-    "teamId": "84erhx5gmpddhfnw"
-   },
-   "categories": [
-    {
-     "away": {
-      "display": "427",
-      "value": 427,
-      "points": 128.1
-     },
-     "name": "Field Goals Made",
-     "shortName": "FGM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "474.0",
-      "value": 474,
-      "points": -142.2
-     },
-     "name": "Field Goals Missed",
-     "shortName": "FG-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "114",
-      "value": 114,
-      "points": 148.2
-     },
-     "name": "Three Pointers Made",
-     "shortName": "3PTM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "201",
-      "value": 201,
-      "points": -140.7
-     },
-     "name": "Three Pointers Missed",
-     "shortName": "3PT-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "224",
-      "value": 224,
-      "points": 112
-     },
-     "name": "Free Throws Made",
-     "shortName": "FTM",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "53",
-      "value": 53,
-      "points": -26.5
-     },
-     "name": "Free Throws Missed",
-     "shortName": "FT-",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "1,192",
-      "value": 1192,
-      "points": 834.4
-     },
-     "name": "Points",
-     "shortName": "PTS",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "108",
-      "value": 108,
-      "points": 108
-     },
-     "name": "Offensive Rebounds",
-     "shortName": "OREB",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "325",
-      "value": 325,
-      "points": 227.5
-     },
-     "name": "Defensive Rebounds",
-     "shortName": "DREB",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "297",
-      "value": 297,
-      "points": 207.9
-     },
-     "name": "Assists",
-     "shortName": "AST",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "62",
-      "value": 62,
-      "points": 124
-     },
-     "name": "Steals",
-     "shortName": "ST",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "50",
-      "value": 50,
-      "points": 135
-     },
-     "name": "Blocks",
-     "shortName": "BLK",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "158",
-      "value": 158,
-      "points": -110.6
-     },
-     "name": "Turnovers",
-     "shortName": "TO",
-     "group": "Player",
-     "home": {}
-    },
-    {
-     "away": {
-      "display": "2",
-      "value": 2,
-      "points": -2.6
+      "display": "7",
+      "value": 7,
+      "points": -9.1
      },
      "name": "Technical Fouls",
      "shortName": "TF",
@@ -2038,9 +1376,9 @@
     },
     {
      "away": {
-      "display": "47",
-      "value": 47,
-      "points": 32.9
+      "display": "41",
+      "value": 41,
+      "points": 28.7
      },
      "name": "Wins",
      "shortName": "W",
@@ -2050,23 +1388,23 @@
    ],
    "home": {
     "teamName": "League Average",
-    "score": 1467.86,
+    "score": 1662.99,
     "teamId": "-3"
    }
   },
   {
    "away": {
-    "teamName": "Cleveland Heights",
-    "score": 1388.1,
-    "gamesPlayed": 71,
-    "teamId": "aygevjhvmpeez8dj"
+    "teamName": "MidWes BearTigers",
+    "score": 1687.5,
+    "gamesPlayed": 72,
+    "teamId": "98x5yrsdmpoj14hk"
    },
    "categories": [
     {
      "away": {
-      "display": "324",
-      "value": 324,
-      "points": 97.2
+      "display": "397",
+      "value": 397,
+      "points": 119.1
      },
      "name": "Field Goals Made",
      "shortName": "FGM",
@@ -2075,9 +1413,9 @@
     },
     {
      "away": {
-      "display": "371.0",
-      "value": 371,
-      "points": -111.3
+      "display": "404.0",
+      "value": 404,
+      "points": -121.2
      },
      "name": "Field Goals Missed",
      "shortName": "FG-",
@@ -2086,9 +1424,9 @@
     },
     {
      "away": {
-      "display": "116",
-      "value": 116,
-      "points": 150.8
+      "display": "137",
+      "value": 137,
+      "points": 178.1
      },
      "name": "Three Pointers Made",
      "shortName": "3PTM",
@@ -2097,9 +1435,9 @@
     },
     {
      "away": {
-      "display": "162",
-      "value": 162,
-      "points": -113.4
+      "display": "194",
+      "value": 194,
+      "points": -135.8
      },
      "name": "Three Pointers Missed",
      "shortName": "3PT-",
@@ -2108,9 +1446,9 @@
     },
     {
      "away": {
-      "display": "125",
-      "value": 125,
-      "points": 62.5
+      "display": "207",
+      "value": 207,
+      "points": 103.5
      },
      "name": "Free Throws Made",
      "shortName": "FTM",
@@ -2119,9 +1457,9 @@
     },
     {
      "away": {
-      "display": "59",
-      "value": 59,
-      "points": -29.5
+      "display": "41",
+      "value": 41,
+      "points": -20.5
      },
      "name": "Free Throws Missed",
      "shortName": "FT-",
@@ -2130,9 +1468,9 @@
     },
     {
      "away": {
-      "display": "889",
-      "value": 889,
-      "points": 622.3
+      "display": "1,138",
+      "value": 1138,
+      "points": 796.6
      },
      "name": "Points",
      "shortName": "PTS",
@@ -2141,9 +1479,9 @@
     },
     {
      "away": {
-      "display": "110",
-      "value": 110,
-      "points": 110
+      "display": "91",
+      "value": 91,
+      "points": 91
      },
      "name": "Offensive Rebounds",
      "shortName": "OREB",
@@ -2152,9 +1490,9 @@
     },
     {
      "away": {
-      "display": "280",
-      "value": 280,
-      "points": 196
+      "display": "288",
+      "value": 288,
+      "points": 201.6
      },
      "name": "Defensive Rebounds",
      "shortName": "DREB",
@@ -2163,9 +1501,9 @@
     },
     {
      "away": {
-      "display": "219",
-      "value": 219,
-      "points": 153.3
+      "display": "279",
+      "value": 279,
+      "points": 195.3
      },
      "name": "Assists",
      "shortName": "AST",
@@ -2174,9 +1512,9 @@
     },
     {
      "away": {
-      "display": "75",
-      "value": 75,
-      "points": 150
+      "display": "58",
+      "value": 58,
+      "points": 116
      },
      "name": "Steals",
      "shortName": "ST",
@@ -2185,9 +1523,9 @@
     },
     {
      "away": {
-      "display": "36",
-      "value": 36,
-      "points": 97.2
+      "display": "53",
+      "value": 53,
+      "points": 143.1
      },
      "name": "Blocks",
      "shortName": "BLK",
@@ -2196,9 +1534,671 @@
     },
     {
      "away": {
-      "display": "117",
-      "value": 117,
-      "points": -81.9
+      "display": "151",
+      "value": 151,
+      "points": -105.7
+     },
+     "name": "Turnovers",
+     "shortName": "TO",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "2",
+      "value": 2,
+      "points": -2.6
+     },
+     "name": "Technical Fouls",
+     "shortName": "TF",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "points": 0
+     },
+     "name": "Flagrant Fouls",
+     "shortName": "FF",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "points": 0
+     },
+     "name": "Ejections",
+     "shortName": "EJ",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "2",
+      "value": 2,
+      "points": 26.6
+     },
+     "name": "Triple Doubles",
+     "shortName": "3D",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "11",
+      "value": 11,
+      "points": 73.7
+     },
+     "name": "Double Doubles",
+     "shortName": "2D",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "41",
+      "value": 41,
+      "points": 28.7
+     },
+     "name": "Wins",
+     "shortName": "W",
+     "group": "Player",
+     "home": {}
+    }
+   ],
+   "home": {
+    "teamName": "League Average",
+    "score": 1662.99,
+    "teamId": "-3"
+   }
+  },
+  {
+   "away": {
+    "teamName": "Hanoi Haramball",
+    "score": 1929.8,
+    "gamesPlayed": 81,
+    "teamId": "xoho393wmpebjlgp"
+   },
+   "categories": [
+    {
+     "away": {
+      "display": "448",
+      "value": 448,
+      "points": 134.4
+     },
+     "name": "Field Goals Made",
+     "shortName": "FGM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "528.0",
+      "value": 528,
+      "points": -158.4
+     },
+     "name": "Field Goals Missed",
+     "shortName": "FG-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "139",
+      "value": 139,
+      "points": 180.7
+     },
+     "name": "Three Pointers Made",
+     "shortName": "3PTM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "252",
+      "value": 252,
+      "points": -176.4
+     },
+     "name": "Three Pointers Missed",
+     "shortName": "3PT-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "252",
+      "value": 252,
+      "points": 126
+     },
+     "name": "Free Throws Made",
+     "shortName": "FTM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "74",
+      "value": 74,
+      "points": -37
+     },
+     "name": "Free Throws Missed",
+     "shortName": "FT-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "1,287",
+      "value": 1287,
+      "points": 900.9
+     },
+     "name": "Points",
+     "shortName": "PTS",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "115",
+      "value": 115,
+      "points": 115
+     },
+     "name": "Offensive Rebounds",
+     "shortName": "OREB",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "395",
+      "value": 395,
+      "points": 276.5
+     },
+     "name": "Defensive Rebounds",
+     "shortName": "DREB",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "336",
+      "value": 336,
+      "points": 235.2
+     },
+     "name": "Assists",
+     "shortName": "AST",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "98",
+      "value": 98,
+      "points": 196
+     },
+     "name": "Steals",
+     "shortName": "ST",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "52",
+      "value": 52,
+      "points": 140.4
+     },
+     "name": "Blocks",
+     "shortName": "BLK",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "200",
+      "value": 200,
+      "points": -140
+     },
+     "name": "Turnovers",
+     "shortName": "TO",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "6",
+      "value": 6,
+      "points": -7.8
+     },
+     "name": "Technical Fouls",
+     "shortName": "TF",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "points": 0
+     },
+     "name": "Flagrant Fouls",
+     "shortName": "FF",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "points": 0
+     },
+     "name": "Ejections",
+     "shortName": "EJ",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "1",
+      "value": 1,
+      "points": 13.3
+     },
+     "name": "Triple Doubles",
+     "shortName": "3D",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "16",
+      "value": 16,
+      "points": 107.2
+     },
+     "name": "Double Doubles",
+     "shortName": "2D",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "34",
+      "value": 34,
+      "points": 23.8
+     },
+     "name": "Wins",
+     "shortName": "W",
+     "group": "Player",
+     "home": {}
+    }
+   ],
+   "home": {
+    "teamName": "League Average",
+    "score": 1662.99,
+    "teamId": "-3"
+   }
+  },
+  {
+   "away": {
+    "teamName": "Maryland Raccoons",
+    "score": 1955.8,
+    "gamesPlayed": 83,
+    "teamId": "84erhx5gmpddhfnw"
+   },
+   "categories": [
+    {
+     "away": {
+      "display": "480",
+      "value": 480,
+      "points": 144
+     },
+     "name": "Field Goals Made",
+     "shortName": "FGM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "530.0",
+      "value": 530,
+      "points": -159
+     },
+     "name": "Field Goals Missed",
+     "shortName": "FG-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "132",
+      "value": 132,
+      "points": 171.6
+     },
+     "name": "Three Pointers Made",
+     "shortName": "3PTM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "231",
+      "value": 231,
+      "points": -161.7
+     },
+     "name": "Three Pointers Missed",
+     "shortName": "3PT-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "247",
+      "value": 247,
+      "points": 123.5
+     },
+     "name": "Free Throws Made",
+     "shortName": "FTM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "58",
+      "value": 58,
+      "points": -29
+     },
+     "name": "Free Throws Missed",
+     "shortName": "FT-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "1,339",
+      "value": 1339,
+      "points": 937.3
+     },
+     "name": "Points",
+     "shortName": "PTS",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "118",
+      "value": 118,
+      "points": 118
+     },
+     "name": "Offensive Rebounds",
+     "shortName": "OREB",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "352",
+      "value": 352,
+      "points": 246.4
+     },
+     "name": "Defensive Rebounds",
+     "shortName": "DREB",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "328",
+      "value": 328,
+      "points": 229.6
+     },
+     "name": "Assists",
+     "shortName": "AST",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "69",
+      "value": 69,
+      "points": 138
+     },
+     "name": "Steals",
+     "shortName": "ST",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "56",
+      "value": 56,
+      "points": 151.2
+     },
+     "name": "Blocks",
+     "shortName": "BLK",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "177",
+      "value": 177,
+      "points": -123.9
+     },
+     "name": "Turnovers",
+     "shortName": "TO",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "4",
+      "value": 4,
+      "points": -5.2
+     },
+     "name": "Technical Fouls",
+     "shortName": "TF",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "1",
+      "value": 1,
+      "points": -2
+     },
+     "name": "Flagrant Fouls",
+     "shortName": "FF",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "points": 0
+     },
+     "name": "Ejections",
+     "shortName": "EJ",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "1",
+      "value": 1,
+      "points": 13.3
+     },
+     "name": "Triple Doubles",
+     "shortName": "3D",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "19",
+      "value": 19,
+      "points": 127.3
+     },
+     "name": "Double Doubles",
+     "shortName": "2D",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "52",
+      "value": 52,
+      "points": 36.4
+     },
+     "name": "Wins",
+     "shortName": "W",
+     "group": "Player",
+     "home": {}
+    }
+   ],
+   "home": {
+    "teamName": "League Average",
+    "score": 1662.99,
+    "teamId": "-3"
+   }
+  },
+  {
+   "away": {
+    "teamName": "Cleveland Heights",
+    "score": 1595.7,
+    "gamesPlayed": 81,
+    "teamId": "aygevjhvmpeez8dj"
+   },
+   "categories": [
+    {
+     "away": {
+      "display": "366",
+      "value": 366,
+      "points": 109.8
+     },
+     "name": "Field Goals Made",
+     "shortName": "FGM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "422.0",
+      "value": 422,
+      "points": -126.6
+     },
+     "name": "Field Goals Missed",
+     "shortName": "FG-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "131",
+      "value": 131,
+      "points": 170.3
+     },
+     "name": "Three Pointers Made",
+     "shortName": "3PTM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "182",
+      "value": 182,
+      "points": -127.4
+     },
+     "name": "Three Pointers Missed",
+     "shortName": "3PT-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "144",
+      "value": 144,
+      "points": 72
+     },
+     "name": "Free Throws Made",
+     "shortName": "FTM",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "70",
+      "value": 70,
+      "points": -35
+     },
+     "name": "Free Throws Missed",
+     "shortName": "FT-",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "1,007",
+      "value": 1007,
+      "points": 704.9
+     },
+     "name": "Points",
+     "shortName": "PTS",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "127",
+      "value": 127,
+      "points": 127
+     },
+     "name": "Offensive Rebounds",
+     "shortName": "OREB",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "327",
+      "value": 327,
+      "points": 228.9
+     },
+     "name": "Defensive Rebounds",
+     "shortName": "DREB",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "256",
+      "value": 256,
+      "points": 179.2
+     },
+     "name": "Assists",
+     "shortName": "AST",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "90",
+      "value": 90,
+      "points": 180
+     },
+     "name": "Steals",
+     "shortName": "ST",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "42",
+      "value": 42,
+      "points": 113.4
+     },
+     "name": "Blocks",
+     "shortName": "BLK",
+     "group": "Player",
+     "home": {}
+    },
+    {
+     "away": {
+      "display": "138",
+      "value": 138,
+      "points": -96.6
      },
      "name": "Turnovers",
      "shortName": "TO",
@@ -2245,9 +2245,9 @@
     },
     {
      "away": {
-      "display": "10",
-      "value": 10,
-      "points": 67
+      "display": "11",
+      "value": 11,
+      "points": 73.7
      },
      "name": "Double Doubles",
      "shortName": "2D",
@@ -2256,9 +2256,9 @@
     },
     {
      "away": {
-      "display": "33",
-      "value": 33,
-      "points": 23.1
+      "display": "39",
+      "value": 39,
+      "points": 27.3
      },
      "name": "Wins",
      "shortName": "W",
@@ -2268,7 +2268,7 @@
    ],
    "home": {
     "teamName": "League Average",
-    "score": 1467.86,
+    "score": 1662.99,
     "teamId": "-3"
    }
   },
@@ -2486,23 +2486,23 @@
    ],
    "home": {
     "teamName": "League Average",
-    "score": 1467.86,
+    "score": 1662.99,
     "teamId": "-3"
    }
   },
   {
    "away": {
     "teamName": "West Hills Action",
-    "score": 1488.4,
-    "gamesPlayed": 64,
+    "score": 1745.2,
+    "gamesPlayed": 73,
     "teamId": "xzwygdtfmq35l0a3"
    },
    "categories": [
     {
      "away": {
-      "display": "381",
-      "value": 381,
-      "points": 114.3
+      "display": "442",
+      "value": 442,
+      "points": 132.6
      },
      "name": "Field Goals Made",
      "shortName": "FGM",
@@ -2511,9 +2511,9 @@
     },
     {
      "away": {
-      "display": "404.0",
-      "value": 404,
-      "points": -121.2
+      "display": "458.0",
+      "value": 458,
+      "points": -137.4
      },
      "name": "Field Goals Missed",
      "shortName": "FG-",
@@ -2522,9 +2522,9 @@
     },
     {
      "away": {
-      "display": "132",
-      "value": 132,
-      "points": 171.6
+      "display": "154",
+      "value": 154,
+      "points": 200.2
      },
      "name": "Three Pointers Made",
      "shortName": "3PTM",
@@ -2533,9 +2533,9 @@
     },
     {
      "away": {
-      "display": "212",
-      "value": 212,
-      "points": -148.4
+      "display": "239",
+      "value": 239,
+      "points": -167.3
      },
      "name": "Three Pointers Missed",
      "shortName": "3PT-",
@@ -2544,9 +2544,9 @@
     },
     {
      "away": {
-      "display": "196",
-      "value": 196,
-      "points": 98
+      "display": "226",
+      "value": 226,
+      "points": 113
      },
      "name": "Free Throws Made",
      "shortName": "FTM",
@@ -2555,9 +2555,9 @@
     },
     {
      "away": {
-      "display": "53",
-      "value": 53,
-      "points": -26.5
+      "display": "57",
+      "value": 57,
+      "points": -28.5
      },
      "name": "Free Throws Missed",
      "shortName": "FT-",
@@ -2566,9 +2566,9 @@
     },
     {
      "away": {
-      "display": "1,090",
-      "value": 1090,
-      "points": 763
+      "display": "1,264",
+      "value": 1264,
+      "points": 884.8
      },
      "name": "Points",
      "shortName": "PTS",
@@ -2577,9 +2577,9 @@
     },
     {
      "away": {
-      "display": "93",
-      "value": 93,
-      "points": 93
+      "display": "110",
+      "value": 110,
+      "points": 110
      },
      "name": "Offensive Rebounds",
      "shortName": "OREB",
@@ -2588,9 +2588,9 @@
     },
     {
      "away": {
-      "display": "253",
-      "value": 253,
-      "points": 177.1
+      "display": "287",
+      "value": 287,
+      "points": 200.9
      },
      "name": "Defensive Rebounds",
      "shortName": "DREB",
@@ -2599,9 +2599,9 @@
     },
     {
      "away": {
-      "display": "193",
-      "value": 193,
-      "points": 135.1
+      "display": "235",
+      "value": 235,
+      "points": 164.5
      },
      "name": "Assists",
      "shortName": "AST",
@@ -2610,9 +2610,9 @@
     },
     {
      "away": {
-      "display": "57",
-      "value": 57,
-      "points": 114
+      "display": "67",
+      "value": 67,
+      "points": 134
      },
      "name": "Steals",
      "shortName": "ST",
@@ -2621,9 +2621,9 @@
     },
     {
      "away": {
-      "display": "39",
-      "value": 39,
-      "points": 105.3
+      "display": "44",
+      "value": 44,
+      "points": 118.8
      },
      "name": "Blocks",
      "shortName": "BLK",
@@ -2632,9 +2632,9 @@
     },
     {
      "away": {
-      "display": "96",
-      "value": 96,
-      "points": -67.2
+      "display": "108",
+      "value": 108,
+      "points": -75.6
      },
      "name": "Turnovers",
      "shortName": "TO",
@@ -2643,9 +2643,9 @@
     },
     {
      "away": {
-      "display": "4",
-      "value": 4,
-      "points": -5.2
+      "display": "5",
+      "value": 5,
+      "points": -6.5
      },
      "name": "Technical Fouls",
      "shortName": "TF",
@@ -2681,9 +2681,9 @@
     },
     {
      "away": {
-      "display": "9",
-      "value": 9,
-      "points": 60.3
+      "display": "11",
+      "value": 11,
+      "points": 73.7
      },
      "name": "Double Doubles",
      "shortName": "2D",
@@ -2692,9 +2692,9 @@
     },
     {
      "away": {
-      "display": "36",
-      "value": 36,
-      "points": 25.2
+      "display": "40",
+      "value": 40,
+      "points": 28
      },
      "name": "Wins",
      "shortName": "W",
@@ -2704,23 +2704,23 @@
    ],
    "home": {
     "teamName": "League Average",
-    "score": 1467.86,
+    "score": 1662.99,
     "teamId": "-3"
    }
   },
   {
    "away": {
     "teamName": "Joinville Flying Capybaras",
-    "score": 1206.8,
-    "gamesPlayed": 62,
+    "score": 1374.8,
+    "gamesPlayed": 72,
     "teamId": "3dcj85vrmpeclie8"
    },
    "categories": [
     {
      "away": {
-      "display": "325",
-      "value": 325,
-      "points": 97.5
+      "display": "377",
+      "value": 377,
+      "points": 113.1
      },
      "name": "Field Goals Made",
      "shortName": "FGM",
@@ -2729,9 +2729,9 @@
     },
     {
      "away": {
-      "display": "385.0",
-      "value": 385,
-      "points": -115.5
+      "display": "438.0",
+      "value": 438,
+      "points": -131.4
      },
      "name": "Field Goals Missed",
      "shortName": "FG-",
@@ -2740,9 +2740,9 @@
     },
     {
      "away": {
-      "display": "106",
-      "value": 106,
-      "points": 137.8
+      "display": "125",
+      "value": 125,
+      "points": 162.5
      },
      "name": "Three Pointers Made",
      "shortName": "3PTM",
@@ -2751,9 +2751,9 @@
     },
     {
      "away": {
-      "display": "191",
-      "value": 191,
-      "points": -133.7
+      "display": "223",
+      "value": 223,
+      "points": -156.1
      },
      "name": "Three Pointers Missed",
      "shortName": "3PT-",
@@ -2762,9 +2762,9 @@
     },
     {
      "away": {
-      "display": "117",
-      "value": 117,
-      "points": 58.5
+      "display": "138",
+      "value": 138,
+      "points": 69
      },
      "name": "Free Throws Made",
      "shortName": "FTM",
@@ -2773,9 +2773,9 @@
     },
     {
      "away": {
-      "display": "21",
-      "value": 21,
-      "points": -10.5
+      "display": "26",
+      "value": 26,
+      "points": -13
      },
      "name": "Free Throws Missed",
      "shortName": "FT-",
@@ -2784,9 +2784,9 @@
     },
     {
      "away": {
-      "display": "873",
-      "value": 873,
-      "points": 611.1
+      "display": "1,017",
+      "value": 1017,
+      "points": 711.9
      },
      "name": "Points",
      "shortName": "PTS",
@@ -2795,9 +2795,9 @@
     },
     {
      "away": {
-      "display": "69",
-      "value": 69,
-      "points": 69
+      "display": "78",
+      "value": 78,
+      "points": 78
      },
      "name": "Offensive Rebounds",
      "shortName": "OREB",
@@ -2806,9 +2806,9 @@
     },
     {
      "away": {
-      "display": "223",
-      "value": 223,
-      "points": 156.1
+      "display": "265",
+      "value": 265,
+      "points": 185.5
      },
      "name": "Defensive Rebounds",
      "shortName": "DREB",
@@ -2817,9 +2817,9 @@
     },
     {
      "away": {
-      "display": "169",
-      "value": 169,
-      "points": 118.3
+      "display": "179",
+      "value": 179,
+      "points": 125.3
      },
      "name": "Assists",
      "shortName": "AST",
@@ -2828,9 +2828,9 @@
     },
     {
      "away": {
-      "display": "61",
-      "value": 61,
-      "points": 122
+      "display": "65",
+      "value": 65,
+      "points": 130
      },
      "name": "Steals",
      "shortName": "ST",
@@ -2839,9 +2839,9 @@
     },
     {
      "away": {
-      "display": "35",
-      "value": 35,
-      "points": 94.5
+      "display": "39",
+      "value": 39,
+      "points": 105.3
      },
      "name": "Blocks",
      "shortName": "BLK",
@@ -2850,9 +2850,9 @@
     },
     {
      "away": {
-      "display": "71",
-      "value": 71,
-      "points": -49.7
+      "display": "84",
+      "value": 84,
+      "points": -58.8
      },
      "name": "Turnovers",
      "shortName": "TO",
@@ -2912,9 +2912,9 @@
     },
     {
      "away": {
-      "display": "34",
-      "value": 34,
-      "points": 23.8
+      "display": "37",
+      "value": 37,
+      "points": 25.9
      },
      "name": "Wins",
      "shortName": "W",
@@ -2924,7 +2924,7 @@
    ],
    "home": {
     "teamName": "League Average",
-    "score": 1467.86,
+    "score": 1662.99,
     "teamId": "-3"
    }
   }
