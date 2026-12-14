@@ -1,74 +1,74 @@
 [
  {
   "teamName": "West Hills Action",
-  "totalPointsFor": 9491,
+  "totalPointsFor": 9680.1,
   "teamId": "xzwygdtfmq35l0a3",
   "gamesBack": 0,
   "rank": 1,
-  "points": "11-1-0",
-  "winPercentage": 0.917
+  "points": "13-1-0",
+  "winPercentage": 0.929
  },
  {
   "teamName": "Cleveland Heights",
-  "totalPointsFor": 8996,
+  "totalPointsFor": 9174.5,
   "teamId": "aygevjhvmpeez8dj",
-  "gamesBack": 0,
+  "gamesBack": 2,
   "rank": 2,
-  "points": "11-1-0",
-  "winPercentage": 0.917
+  "points": "11-3-0",
+  "winPercentage": 0.786
  },
  {
   "teamName": "Maryland Raccoons",
-  "totalPointsFor": 9255.1,
+  "totalPointsFor": 9471.8,
   "teamId": "84erhx5gmpddhfnw",
   "gamesBack": 3,
   "rank": 3,
-  "points": "8-4-0",
-  "winPercentage": 0.667
+  "points": "10-4-0",
+  "winPercentage": 0.714
  },
  {
   "teamName": "Hanoi Haramball",
-  "totalPointsFor": 9528.1,
+  "totalPointsFor": 9671.8,
   "teamId": "xoho393wmpebjlgp",
   "gamesBack": 3,
   "rank": 4,
-  "points": "8-4-0",
-  "winPercentage": 0.667
+  "points": "10-4-0",
+  "winPercentage": 0.714
  },
  {
   "teamName": "Olympia Hippies",
-  "totalPointsFor": 9005,
+  "totalPointsFor": 9112.2,
   "teamId": "r860p8dvmpejphif",
-  "gamesBack": 4,
+  "gamesBack": 5,
   "rank": 5,
-  "points": "7-5-0",
-  "winPercentage": 0.583
+  "points": "8-6-0",
+  "winPercentage": 0.571
  },
  {
   "teamName": "MidWes BearTigers",
-  "totalPointsFor": 8336.3,
+  "totalPointsFor": 8435.4,
   "teamId": "98x5yrsdmpoj14hk",
-  "gamesBack": 8,
+  "gamesBack": 9,
   "rank": 6,
-  "points": "3-9-0",
-  "winPercentage": 0.25
+  "points": "4-10-0",
+  "winPercentage": 0.286
  },
  {
   "teamName": "Joinville Flying Capybaras",
-  "totalPointsFor": 7972.8,
+  "totalPointsFor": 8130.2,
   "teamId": "3dcj85vrmpeclie8",
-  "gamesBack": 9,
+  "gamesBack": 11,
   "rank": 7,
-  "points": "2-10-0",
-  "winPercentage": 0.167
+  "points": "2-12-0",
+  "winPercentage": 0.143
  },
  {
   "teamName": "Milwaukee Brats",
-  "totalPointsFor": 7935.7,
+  "totalPointsFor": 8126.5,
   "teamId": "yvhv3mpqmphanev0",
-  "gamesBack": 10,
+  "gamesBack": 12,
   "rank": 8,
-  "points": "1-11-0",
-  "winPercentage": 0.083
+  "points": "1-13-0",
+  "winPercentage": 0.071
  }
 ]
