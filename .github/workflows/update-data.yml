@@ -1,7 +1,9 @@
 name: Update league data
 on:
   schedule:
-    - cron: "0 */3 * * *"   # every 3 hours
+    # GitHub is busiest right on the hour and can delay or drop jobs then, so these run at off-peak minutes.
+    - cron: "17 */3 * * *"   # every 3 hours
+    - cron: "47 5-10 * * *"  # plus hourly from about 10:47 PM to 3:47 AM Pacific, so the nightly log gets several tries
   workflow_dispatch:         # manual "Run workflow" button
 concurrency:
   group: league-data
