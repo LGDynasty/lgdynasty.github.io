@@ -2,6 +2,1324 @@
  "sport": "basketball",
  "entries": [
   {
+   "date": "2026-12-15",
+   "takenAt": "2026-12-16T08:38:49.205Z",
+   "previousAt": "2026-12-10T09:22:52.664Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "new-period",
+    "previousPeriod": 7,
+    "finals": null,
+    "games": []
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [
+     {
+      "player": "Jaden McDaniels",
+      "pos": "PF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Kon Knueppel",
+      "pos": "SF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Bam Adebayo",
+      "pos": "C",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Cameron Johnson",
+      "pos": "SG/SF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Anthony Davis",
+      "pos": "PF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Grayson Allen",
+      "pos": "SG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Cam Spencer",
+      "pos": "G/F",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Darius Garland",
+      "pos": "PG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Robert Williams",
+      "pos": "C",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Keegan Murray",
+      "pos": "PF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Jusuf Nurkic",
+      "pos": "C",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Tobe Awaka",
+      "pos": "PF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Jaylen Wells",
+      "pos": "SF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Alperen Sengun",
+      "pos": "F",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "LaMelo Ball",
+      "pos": "PG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Dillon Brooks",
+      "pos": "SG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Scottie Barnes",
+      "pos": "PF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Andrew Wiggins",
+      "pos": "SG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Keldon Johnson",
+      "pos": "G",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "CJ McCollum",
+      "pos": "SG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "DeAndre Hunter",
+      "pos": "PF/C",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Ryan Conwell",
+      "pos": "SG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Myles Turner",
+      "pos": "C",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Labaron Philon",
+      "pos": "PG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Davion Mitchell",
+      "pos": "PG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Shaedon Sharpe",
+      "pos": "SG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Cameron Carr",
+      "pos": "SG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Kyrie Irving",
+      "pos": "PG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Jalen Brunson",
+      "pos": "PG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Andre Drummond",
+      "pos": "C",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Dominick Barlow",
+      "pos": "C",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Danny Wolf",
+      "pos": "PF",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Brayden Burries",
+      "pos": "SG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Sergio De Larrea",
+      "pos": "PG",
+      "team": "Olympia Hippies"
+     },
+     {
+      "player": "Coby White",
+      "pos": "SG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Cedric Coward",
+      "pos": "SG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Keaton Wagler",
+      "pos": "SG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Tyrese Haliburton",
+      "pos": "SG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "OG Anunoby",
+      "pos": "PF",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Isaiah Hartenstein",
+      "pos": "PF/C",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Darryn Peterson",
+      "pos": "G",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Joan Beringer",
+      "pos": "F",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Caleb Wilson",
+      "pos": "PF",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Ben Simmons",
+      "pos": "PG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Jared McCain",
+      "pos": "G",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Khaman Maluach",
+      "pos": "C",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Matas Buzelis",
+      "pos": "SF",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Brook Lopez",
+      "pos": "C",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Moses Moody",
+      "pos": "SG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Aaron Nesmith",
+      "pos": "PF",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Christian Anderson",
+      "pos": "PG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "DeAnthony Melton",
+      "pos": "SG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Nique Clifford",
+      "pos": "SG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Daniel Gafford",
+      "pos": "C",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Tristan da Silva",
+      "pos": "G/F",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Morez Johnson",
+      "pos": "G/F",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Stephen Curry",
+      "pos": "G",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Dennis Schroder",
+      "pos": "SG/SF",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Devin Booker",
+      "pos": "SG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Yaxel Lendeborg",
+      "pos": "F",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Nikola Jokic",
+      "pos": "C",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Egor Demin",
+      "pos": "PG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Neemias Queta",
+      "pos": "C",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Kingston Flemings",
+      "pos": "PG",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Noah Penda",
+      "pos": "SF",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Cameron Boozer",
+      "pos": "F",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Jamal Shead",
+      "pos": "G/F",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Kyle Kuzma",
+      "pos": "SG/SF",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Trey Murphy",
+      "pos": "SG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Jaxson Hayes",
+      "pos": "C",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Miles Bridges",
+      "pos": "PF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Deni Avdija",
+      "pos": "SF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Dejounte Murray",
+      "pos": "SG/SF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Julius Randle",
+      "pos": "PF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Jordan Poole",
+      "pos": "SG/SF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Evan Mobley",
+      "pos": "PF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Brandon Ingram",
+      "pos": "SF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Norman Powell",
+      "pos": "G/F",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Tarris Reed",
+      "pos": "C",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Bradley Beal",
+      "pos": "SG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Walker Kessler",
+      "pos": "PF/C",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Joel Embiid",
+      "pos": "PF/C",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "P.J. Washington",
+      "pos": "PF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Donte DiVincenzo",
+      "pos": "PG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Jalen Suggs",
+      "pos": "PG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Alex Caruso",
+      "pos": "SF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Aaron Gordon",
+      "pos": "C",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Allen Graves",
+      "pos": "G/F",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Andrew Nembhard",
+      "pos": "G",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Damian Lillard",
+      "pos": "PG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Jakob Poeltl",
+      "pos": "C",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Josh Giddey",
+      "pos": "PG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Buddy Hield",
+      "pos": "G/F",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Paul George",
+      "pos": "SF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Naz Reid",
+      "pos": "F",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Mark Williams",
+      "pos": "C",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Collin Gillespie",
+      "pos": "G/F",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Austin Reaves",
+      "pos": "SG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Ty Jerome",
+      "pos": "SG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Trevon Brazile",
+      "pos": "F",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Zuby Ejiofor",
+      "pos": "PF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Luka Doncic",
+      "pos": "PG",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Tobias Harris",
+      "pos": "F",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "LeBron James",
+      "pos": "SF",
+      "team": "Hanoi Haramball"
+     },
+     {
+      "player": "Jalen Williams",
+      "pos": "SF",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Derrick White",
+      "pos": "G",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Collin Murray-Boyles",
+      "pos": "C",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Bruce Thornton",
+      "pos": "G",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Jalen Smith",
+      "pos": "PF/C",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Ajay Mitchell",
+      "pos": "PG",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Ja Morant",
+      "pos": "PG",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Jrue Holiday",
+      "pos": "SG",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Nolan Traore",
+      "pos": "G/F",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Hugo Gonzalez",
+      "pos": "SF",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Bennett Stirtz",
+      "pos": "PG",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Tari Eason",
+      "pos": "PF",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Matisse Thybulle",
+      "pos": "G/F",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Payton Pritchard",
+      "pos": "PG",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Precious Achiuwa",
+      "pos": "C",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "AJ Dybantsa",
+      "pos": "SG/SF",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Ausar Thompson",
+      "pos": "SF",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Chris Cenac",
+      "pos": "G/F",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Ivica Zubac",
+      "pos": "C",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Ebuka Okorie",
+      "pos": "G/F",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Toumani Camara",
+      "pos": "C",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Stephon Castle",
+      "pos": "SG",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Rudy Gobert",
+      "pos": "C",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Klay Thompson",
+      "pos": "SG",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Franz Wagner",
+      "pos": "SF",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Nicolas Claxton",
+      "pos": "PF/C",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Kevin Durant",
+      "pos": "G/F",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Bones Hyland",
+      "pos": "PG",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Cooper Flagg",
+      "pos": "SG/SF",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Jayson Tatum",
+      "pos": "PF",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "pos": "F",
+      "team": "Maryland Raccoons"
+     },
+     {
+      "player": "Daniss Jenkins",
+      "pos": "PG",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Jayden Quaintance",
+      "pos": "PF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Meleek Thomas",
+      "pos": "SG",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Giannis Antetokounmpo",
+      "pos": "F",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Kyshawn George",
+      "pos": "PF/C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Josh Hart",
+      "pos": "SG",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Zach Edey",
+      "pos": "C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Desmond Bane",
+      "pos": "SF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Cade Cunningham",
+      "pos": "PG",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "pos": "C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Derik Queen",
+      "pos": "C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Reed Sheppard",
+      "pos": "PG",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Yves Missi",
+      "pos": "PF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Charles Bassey",
+      "pos": "C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Scotty Pippen",
+      "pos": "G",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Aday Mara",
+      "pos": "C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Anthony Black",
+      "pos": "PG",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Ryan Rollins",
+      "pos": "PG",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Karim Lopez",
+      "pos": "SF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Alex Sarr",
+      "pos": "C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Kawhi Leonard",
+      "pos": "SG/SF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Jalen Duren",
+      "pos": "PF/C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Paul Reed",
+      "pos": "C",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Nikola Topic",
+      "pos": "G/F",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Zaccharie Risacher",
+      "pos": "SF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Dyson Daniels",
+      "pos": "G",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Isaiah Joe",
+      "pos": "SG/SF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Saddiq Bey",
+      "pos": "SF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Paolo Banchero",
+      "pos": "F",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Domantas Sabonis",
+      "pos": "PF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Immanuel Quickley",
+      "pos": "G/F",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "JaKobe Walter",
+      "pos": "SG",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Peyton Watson",
+      "pos": "SF",
+      "team": "Cleveland Heights"
+     },
+     {
+      "player": "Chet Holmgren",
+      "pos": "G/F",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Dylan Harper",
+      "pos": "SG/SF",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Ryan Kalkbrenner",
+      "pos": "C",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Dereck Lively",
+      "pos": "C",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Zach LaVine",
+      "pos": "G/F",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Oso Ighodaro",
+      "pos": "G/F",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "DayRon Sharpe",
+      "pos": "C",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Derrick Jones",
+      "pos": "SF",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Joshua Jefferson",
+      "pos": "PF",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Tyler Herro",
+      "pos": "SG/SF",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "RJ Barrett",
+      "pos": "SG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Tyrese Maxey",
+      "pos": "SG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Trae Young",
+      "pos": "G",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Tre Johnson",
+      "pos": "SG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Jaylin Williams",
+      "pos": "PF",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Mikel Brown",
+      "pos": "PG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Fred VanVleet",
+      "pos": "PG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Maxime Raynaud",
+      "pos": "C",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Zion Williamson",
+      "pos": "F",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Scoot Henderson",
+      "pos": "PG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Yanic Konan Niederhauser",
+      "pos": "C",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Christian Braun",
+      "pos": "SG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Darius Acuff",
+      "pos": "PG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Keyonte George",
+      "pos": "PG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Jalen Green",
+      "pos": "SG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Jalen Johnson",
+      "pos": "SF",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Ace Bailey",
+      "pos": "SF",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Moussa Diabate",
+      "pos": "PF/C",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Jeremiah Fears",
+      "pos": "PG",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Cason Wallace",
+      "pos": "G/F",
+      "team": "Milwaukee Brats"
+     },
+     {
+      "player": "Julian Champagnie",
+      "pos": "SF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Quentin Grimes",
+      "pos": "SG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Donovan Clingan",
+      "pos": "C",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Koa Peat",
+      "pos": "PF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Victor Wembanyama",
+      "pos": "PF/C",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Mikal Bridges",
+      "pos": "SG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Dylan Cardwell",
+      "pos": "C",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Aaron Wiggins",
+      "pos": "SG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "VJ Edgecombe",
+      "pos": "SG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Landry Shamet",
+      "pos": "SG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Tre Jones",
+      "pos": "G",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Brandin Podziemski",
+      "pos": "F",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "John Collins",
+      "pos": "SF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Kelly Oubre Jr.",
+      "pos": "SF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Amen Thompson",
+      "pos": "SG/SF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Jabari Smith",
+      "pos": "C",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Ayo Dosunmu",
+      "pos": "SF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Terrence Shannon",
+      "pos": "G/F",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Sandro Mamukelashvili",
+      "pos": "PF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Karl-Anthony Towns",
+      "pos": "PF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Jaime Jaquez",
+      "pos": "SF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "James Harden",
+      "pos": "SG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Chaney Johnson",
+      "pos": "SG/SF",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "pos": "PG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "John Poulakidas",
+      "pos": "SG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Jamal Murray",
+      "pos": "PG",
+      "team": "West Hills Action"
+     },
+     {
+      "player": "Michael Porter",
+      "pos": "F",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Isaiah Jackson",
+      "pos": "C",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Shai Gilgeous-Alexander",
+      "pos": "PG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Jaren Jackson",
+      "pos": "C",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Jimmy Butler",
+      "pos": "SF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Wendell Carter",
+      "pos": "C",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Bennedict Mathurin",
+      "pos": "SF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Brice Sensabaugh",
+      "pos": "SF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Hannes Steinbach",
+      "pos": "PF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Julian Reese",
+      "pos": "F",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Jaylen Brown",
+      "pos": "SG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Donovan Mitchell",
+      "pos": "PG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Lauri Markkanen",
+      "pos": "PF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "DeAaron Fox",
+      "pos": "SG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Tyrese Proctor",
+      "pos": "PG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Dailyn Swain",
+      "pos": "SG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Pelle Larsson",
+      "pos": "SF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Jerami Grant",
+      "pos": "G/F",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Jake LaRavia",
+      "pos": "PF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Jarrett Allen",
+      "pos": "C",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Duncan Robinson",
+      "pos": "SG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Rui Hachimura",
+      "pos": "PF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Kris Dunn",
+      "pos": "SG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Ziaire Williams",
+      "pos": "SF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Devin Vassell",
+      "pos": "G",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Mo Bamba",
+      "pos": "C",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Kevin Huerter",
+      "pos": "SF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Anthony Edwards",
+      "pos": "SG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Nate Ament",
+      "pos": "SF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Bobby Portis",
+      "pos": "PF/C",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Pascal Siakam",
+      "pos": "C",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Luguentz Dort",
+      "pos": "SG",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Mario Hezonja",
+      "pos": "PF",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Kelel Ware",
+      "pos": "C",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Brandon Miller",
+      "pos": "G/F",
+      "team": "Joinville Flying Capybaras"
+     },
+     {
+      "player": "Bilal Coulibaly",
+      "pos": "SG/SF",
+      "team": "Joinville Flying Capybaras"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-09",
    "takenAt": "2026-12-10T09:22:52.664Z",
    "previousAt": "2026-12-07T21:30:23.051Z",

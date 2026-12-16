@@ -2,6 +2,3679 @@
  "sport": "baseball",
  "entries": [
   {
+   "date": "2026-12-15",
+   "takenAt": "2026-12-16T08:38:49.205Z",
+   "previousAt": "2026-12-10T09:22:52.664Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "new-period",
+    "previousPeriod": 24,
+    "finals": null,
+    "games": []
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [
+     {
+      "player": "Chris Sale",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Alec Bohm",
+      "pos": "UT",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Coby Mayo",
+      "pos": "1B",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Corey Seager",
+      "pos": "SS",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Jurrangelo Cijntje",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Christian Walker",
+      "pos": "1B",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Pete Fairbanks",
+      "pos": "RP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Kenley Jansen",
+      "pos": "RP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Shohei Ohtani",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "DJ Herz",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Johnny Slawinski",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Cal Quantrill",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Starlyn Caba",
+      "pos": "SS",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Anthony Santander",
+      "pos": "RF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Michael McGreevy",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Joe Ryan",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Josuar Gonzalez",
+      "pos": "SS",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Felix Bautista",
+      "pos": "RP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Jordan Westburg",
+      "pos": "INF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Jackson Ferris",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Moises Ballesteros",
+      "pos": "C",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Nathan Flewelling",
+      "pos": "C",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Kevin McGonigle",
+      "pos": "3B",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Kyle Bradish",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Chase DeLauter",
+      "pos": "OF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "JT Quinn",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Kyle Leahy",
+      "pos": "RP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Kayson Cunningham",
+      "pos": "SS",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Tyler Glasnow",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Chase Dollander",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Cristian Arguelles",
+      "pos": "CF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Shane Baz",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "David Bednar",
+      "pos": "RP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Adley Rutschman",
+      "pos": "C",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Josh Naylor",
+      "pos": "INF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Matthew Boyd",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Braden Montgomery",
+      "pos": "CF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Ryan OHearn",
+      "pos": "1B",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Kevin Gausman",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Yhoiker Fajardo",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Elvis Alvarado",
+      "pos": "RP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Juneiker Caceres",
+      "pos": "CF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Dylan Beavers",
+      "pos": "LF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Eduard Bazardo",
+      "pos": "RP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Willson Contreras",
+      "pos": "1B",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Thomas White",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Willi Castro",
+      "pos": "RF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Brody Hopkins",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Brady Singer",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Luis Arraez",
+      "pos": "2B",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Justin Lamkin",
+      "pos": "SP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Sebastian Walcott",
+      "pos": "SS",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Emilio Pagan",
+      "pos": "RP",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "JoJo Parker",
+      "pos": "SS",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Byron Buxton",
+      "pos": "CF",
+      "team": "North Pole Natty Bohs"
+     },
+     {
+      "player": "Braylon Payne",
+      "pos": "CF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Khal Stephen",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Luis Durango",
+      "pos": "LF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Matt Wilkinson",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "David Shields",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Andrew Salas",
+      "pos": "CF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Quinn Mathews",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Addison Barger",
+      "pos": "3B",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Marcelo Mayer",
+      "pos": "2B",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Connelly Early",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Ryan Helsley",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Robbie Ray",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Isaac Paredes",
+      "pos": "3B",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Cooper Ingle",
+      "pos": "C",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Austin Riley",
+      "pos": "INF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Yordan Alvarez",
+      "pos": "LF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Jose Soriano",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Kevin Alvarez",
+      "pos": "CF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Brandon Young",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Kyle Stowers",
+      "pos": "OF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Spencer Arrighetti",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Leo De Vries",
+      "pos": "SS",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Hurston Waldrep",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "George Soriano",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Erik Miller",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Matthew Liberatore",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Hayden Wesneski",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Michael King",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Steele Hall",
+      "pos": "SS",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Kyle Schwarber",
+      "pos": "UT",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Matt Olson",
+      "pos": "1B",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Sean Manaea",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Braylon Doughty",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Brandon Lowe",
+      "pos": "2B",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Jason Adam",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Zebby Matthews",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Yoendrys Gomez",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Louis Varland",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Liam Doyle",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Shane Drohan",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Tristan Peters",
+      "pos": "RF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Tim Tawa",
+      "pos": "2B",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Ralphy Velazquez",
+      "pos": "1B",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Randy Rodriguez",
+      "pos": "RP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Nick Pivetta",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Bryan Reynolds",
+      "pos": "RF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "David Peterson",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Carson Benge",
+      "pos": "CF",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Drake Baldwin",
+      "pos": "C",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Christian Scott",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "JJ Wetherholt",
+      "pos": "SS",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Jonah Tong",
+      "pos": "SP",
+      "team": "Fenton Melonheads"
+     },
+     {
+      "player": "Fernando Cruz",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Zac Thornton",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Josh Adamczewski",
+      "pos": "SS",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Jakob Marsee",
+      "pos": "LF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Brent Headrick",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Giancarlo Stanton",
+      "pos": "RF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Henry Lalane",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Agustin Ramirez",
+      "pos": "C",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Alex Bregman",
+      "pos": "3B",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Logan Webb",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Alexander Frias",
+      "pos": "RF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Randy Dobnak",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "MacKenzie Gore",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Hunter Goodman",
+      "pos": "C",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Clarke Schmidt",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Trent Grisham",
+      "pos": "CF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Gavin Stone",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Ty Madden",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Jasson Dominguez",
+      "pos": "LF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Jose Altuve",
+      "pos": "2B",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Jacob Lopez",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Mark Vientos",
+      "pos": "3B",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Eli Willits",
+      "pos": "SS",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "George Lombard Jr.",
+      "pos": "SS",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Landen Roupp",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Edwin Uceta",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Hector Rodriguez",
+      "pos": "LF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Spencer Jones",
+      "pos": "RF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Will Warren",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Emmanuel Rodriguez",
+      "pos": "OF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Luis De Leon",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Didier Fuentes",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Blake Snell",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Edward Florentino",
+      "pos": "CF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Jesus Luzardo",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Vinnie Pasquantino",
+      "pos": "1B",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Cody Bellinger",
+      "pos": "CF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Gleyber Torres",
+      "pos": "2B",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Taitn Gray",
+      "pos": "C",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Joseph Dzierwa",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Max Fried",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Jose Berrios",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Ernie Clement",
+      "pos": "UT",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Dylan Dodd",
+      "pos": "RP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Esmerlyn Valdez",
+      "pos": "RF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Mookie Betts",
+      "pos": "SS",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Elmer Rodriguez",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Josiah Hartshorn",
+      "pos": "RF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Shane Bieber",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Gerrit Cole",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Caleb Durbin",
+      "pos": "INF",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Alfredo Duno",
+      "pos": "C",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Luis Perales",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Drew Thorpe",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Casey Mize",
+      "pos": "SP",
+      "team": "Arctic Real Survivors"
+     },
+     {
+      "player": "Brayan Bello",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Julio Rodriguez",
+      "pos": "OF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Travis Sykora",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Jeff Hoffman",
+      "pos": "RP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Kruz Schoolcraft",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Slade Caldwell",
+      "pos": "CF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Alex Clemmey",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Jonathan Santucci",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Andrew Painter",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Chase Meidroth",
+      "pos": "2B",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Bubba Chandler",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "James Wood",
+      "pos": "UT",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Andrew Pinckney",
+      "pos": "UT",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Jeferson Quero",
+      "pos": "C",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Franco Aleman",
+      "pos": "RP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Tre Morgan",
+      "pos": "1B",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Sean Burke",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Munetaka Murakami",
+      "pos": "3B",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "J.D. Thompson",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Tanner Bibee",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Masyn Winn",
+      "pos": "INF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Kyle Harrison",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Chad Patrick",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Brandon Pfaadt",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Adrian Morejon",
+      "pos": "RP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Mason Miller",
+      "pos": "RP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Colson Montgomery",
+      "pos": "SS",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Cade Smith",
+      "pos": "RP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Jared Jones",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Steven Kwan",
+      "pos": "LF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Merrill Kelly",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Jung Hoo Lee",
+      "pos": "CF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Jacob Wilson",
+      "pos": "UT",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Josiah Ragsdale",
+      "pos": "CF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Martin Perez",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Shane Smith",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Bryan Baker",
+      "pos": "RP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Angeibel Gomez",
+      "pos": "CF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Bryce Eldridge",
+      "pos": "1B",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Mike Vasil",
+      "pos": "RP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Aroldis Chapman",
+      "pos": "RP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Nick Kurtz",
+      "pos": "1B",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Keibert Ruiz",
+      "pos": "C",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Alex Freeland",
+      "pos": "INF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Kyle Tucker",
+      "pos": "RF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Reynaldo Lopez",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Bradgley Rodriguez",
+      "pos": "SP",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Theo Gillen",
+      "pos": "CF",
+      "team": "The Valley Giflords"
+     },
+     {
+      "player": "Curtis Mead",
+      "pos": "UT",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Jeremiah Estrada",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Ryne Nelson",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Brendan Donovan",
+      "pos": "3B",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Samy Natera Jr.",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Shotaro Morii",
+      "pos": "SS",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Dean Kremer",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Owen Murphy",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Trevor Larnach",
+      "pos": "UT",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Garrett Mitchell",
+      "pos": "UT",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Stephen Kolek",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Kodai Senga",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "David Morgan",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Tyler Alexander",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Edward Cabrera",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Mason Englert",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Jordan Lawlar",
+      "pos": "INF",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Jamie Arnold",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Gavin Kilen",
+      "pos": "SS",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Mike Trout",
+      "pos": "RF",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "William Kempner",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Jack Dreyer",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Dominic Canzone",
+      "pos": "OF",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Ranger Suarez",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Aiva Arquette",
+      "pos": "SS",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Freddy Peralta",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Reid Detmers",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Edwin Diaz",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Jack Wenninger",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Kris Bubic",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Miguel Ullola",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Aaron Ashby",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Tommy Troy",
+      "pos": "CF",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Cole Young",
+      "pos": "2B",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Kade Anderson",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Trey Yesavage",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Jo Adell",
+      "pos": "LF",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Enmanuel De Jesus",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Bobby Witt Jr.",
+      "pos": "SS",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Eric Lauer",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Will Smith",
+      "pos": "UT",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Patrick Sandoval",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Jonathan Aranda",
+      "pos": "1B",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Esteban Mejia",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Jackson Merrill",
+      "pos": "CF",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Luis Pena",
+      "pos": "SS",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Ivan Herrera",
+      "pos": "C",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Nolan Schanuel",
+      "pos": "1B",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Colt Keith",
+      "pos": "1B",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Gabriel Hughes",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Tyler Rogers",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Kyle Karros",
+      "pos": "3B",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Tyler Phillips",
+      "pos": "RP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Owen Caissie",
+      "pos": "RF",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Logan Gilbert",
+      "pos": "SP",
+      "team": "Joinville Friendly Capybaras"
+     },
+     {
+      "player": "Kerry Carpenter",
+      "pos": "LF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "CJ Abrams",
+      "pos": "INF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Joey Cantillo",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Cam Cannarella",
+      "pos": "CF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Manny Machado",
+      "pos": "3B",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Tanner Scott",
+      "pos": "RP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Josh Hader",
+      "pos": "RP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Cal Raleigh",
+      "pos": "C",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Framber Valdez",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Eduardo Tait",
+      "pos": "C",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Jake Bauers",
+      "pos": "UT",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Elian Pena",
+      "pos": "SS",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "George Klassen",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Cristopher Sanchez",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Sal Stewart",
+      "pos": "1B",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Ramon Marquez",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Brandon Nimmo",
+      "pos": "LF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Briggs McKenzie",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Jack Flaherty",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Bryan Woo",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Felnin Celesten",
+      "pos": "SS",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Bryson Stott",
+      "pos": "2B",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Jhoan Duran",
+      "pos": "RP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Ryan Sloan",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Jarren Duran",
+      "pos": "LF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Mason Montgomery",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Tyler Soderstrom",
+      "pos": "OF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Blake Walston",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Pete Crow-Armstrong",
+      "pos": "CF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Eugenio Suarez",
+      "pos": "3B",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Mitch Voit",
+      "pos": "2B",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Zack Wheeler",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Rhett Lowder",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Riley OBrien",
+      "pos": "RP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Gavin Williams",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Josue Briceno",
+      "pos": "INF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Nathan Eovaldi",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Seaver King",
+      "pos": "SS",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Lazaro Montes",
+      "pos": "OF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Colt Emerson",
+      "pos": "SS",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Alec Burleson",
+      "pos": "RF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Anthony Molina",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Nick Gonzales",
+      "pos": "SS",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Alex McFarlane",
+      "pos": "RP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Kevin Kelly",
+      "pos": "RP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Matt Brash",
+      "pos": "RP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Ethan Conrad",
+      "pos": "CF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Jonny Farmelo",
+      "pos": "CF",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Jacob deGrom",
+      "pos": "SP",
+      "team": "Washington State Winners"
+     },
+     {
+      "player": "Nick Martinez",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Gage Wood",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Demetrio Crisantes",
+      "pos": "2B",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Ceddanne Rafaela",
+      "pos": "CF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Andres Munoz",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Cody Bradford",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Nico Hoerner",
+      "pos": "2B",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Ronny Henriquez",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Trevor Megill",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Cam Collier",
+      "pos": "UT",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Cam Caminiti",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Jett Williams",
+      "pos": "SS",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Steven Okert",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Peter Lambert",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Quinn Priester",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Billy Carlson",
+      "pos": "SS",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Geraldo Perdomo",
+      "pos": "SS",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "AJ Smith-Shawver",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Yennier Cano",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Luis Lara",
+      "pos": "RF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Angel Genao",
+      "pos": "3B",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Braxton Garrett",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Shota Imanaga",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Abimelec Ortiz",
+      "pos": "OF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Ryan Zeferjahn",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Andrew Fischer",
+      "pos": "3B",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Kyle Teel",
+      "pos": "C",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Alejandro Kirk",
+      "pos": "UT",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Kevin Defrank",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Xavier Edwards",
+      "pos": "SS",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Nolan McLean",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Brett Callahan",
+      "pos": "RF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Robby Snelling",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Ty France",
+      "pos": "UT",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Anthony Bender",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Tommy Edman",
+      "pos": "LF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Ian Seymour",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Joshua Kuroda-Grauer",
+      "pos": "SS",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Yohandy Morales",
+      "pos": "INF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Max Meyer",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Kazuma Okamoto",
+      "pos": "3B",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Yuki Matsui",
+      "pos": "RP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Troy Melton",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Walker Buehler",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Sal Frelick",
+      "pos": "RF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Tyler Wells",
+      "pos": "SP",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Yandy Diaz",
+      "pos": "1B",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Zac Veen",
+      "pos": "OF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Ike Irish",
+      "pos": "C",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Cole Carrigg",
+      "pos": "CF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Juan Soto",
+      "pos": "RF",
+      "team": "Seoul Sovereigns"
+     },
+     {
+      "player": "Kendry Rojas",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Garrett Whitlock",
+      "pos": "RP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Juan Valera",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Alex Vesia",
+      "pos": "RP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Spencer Torkelson",
+      "pos": "1B",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Anthony Eyanson",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Francisco Lindor",
+      "pos": "SS",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Garrett Crochet",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Bryce Harper",
+      "pos": "OF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Bo Bichette",
+      "pos": "3B",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Ryan Johnson",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Aaron Parker",
+      "pos": "C",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Brice Turang",
+      "pos": "2B",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Sandy Alcantara",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Drew Rasmussen",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Wandy Asigen",
+      "pos": "SS",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Payton Tolle",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Brandon Woodruff",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Ketel Marte",
+      "pos": "INF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Matt Chapman",
+      "pos": "INF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Raisel Iglesias",
+      "pos": "RP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Griffin Jax",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Dylan Cease",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Charles Davalan",
+      "pos": "CF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Hunter Greene",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Tyron Guerrero",
+      "pos": "RP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Josh Hammond",
+      "pos": "3B",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Kyson Witherspoon",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Justin Gonzales",
+      "pos": "CF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Devin Williams",
+      "pos": "RP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Luke Weaver",
+      "pos": "RP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Andrew Morris",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Wilyer Abreu",
+      "pos": "RF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Robert Gasser",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Franklin Arias",
+      "pos": "SS",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Tyler Mahle",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Pablo Lopez",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Walker Jenkins",
+      "pos": "UT",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Roman Anthony",
+      "pos": "LF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Sonny Gray",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Karson Milbrandt",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Kristian Campbell",
+      "pos": "2B",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Triston Casas",
+      "pos": "1B",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Jackson Chourio",
+      "pos": "CF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Riley Greene",
+      "pos": "UT",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Justin Wrobleski",
+      "pos": "RP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Spencer Steer",
+      "pos": "1B",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Eric Hartman",
+      "pos": "LF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Brock Burke",
+      "pos": "RP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Ryan Jeffers",
+      "pos": "C",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Shea Langeliers",
+      "pos": "C",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Hayden Alvarez",
+      "pos": "CF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Corbin Carroll",
+      "pos": "RF",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Jake Latz",
+      "pos": "SP",
+      "team": "Portland Pioneers"
+     },
+     {
+      "player": "Logan Henderson",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Sam Bachman",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Trea Turner",
+      "pos": "SS",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Brent Rooker",
+      "pos": "UT",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Tarik Skubal",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Daniel Duarte",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Jake McCarthy",
+      "pos": "CF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Brandon Sproat",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Christian Zazueta",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Roldy Brito",
+      "pos": "CF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Cam Booser",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Paul Blackburn",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Jacob Webb",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Paul Skenes",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Will Klein",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Jhonny Level",
+      "pos": "SS",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Trey Gregory-Alford",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Kash Mayfield",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Konnor Griffin",
+      "pos": "SS",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Seiya Suzuki",
+      "pos": "RF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Zach Neto",
+      "pos": "INF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Justin Slaten",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Cade Cavalli",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Caleb Bonemer",
+      "pos": "SS",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Rico Garcia",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Emerson Hancock",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Tyler Bremner",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Lars Nootbaar",
+      "pos": "RF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Ben Joyce",
+      "pos": "RP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Ryan Waldschmidt",
+      "pos": "LF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Clay Holmes",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Kaelen Culpepper",
+      "pos": "SS",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Vladimir Guerrero Jr.",
+      "pos": "1B",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Dalton Rushing",
+      "pos": "C",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Otto Lopez",
+      "pos": "2B",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Zach Eflin",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Ryan Pepiot",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Braxton Ashcraft",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Hunter Brown",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Carter Jensen",
+      "pos": "C",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "River Ryan",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Brayden Taylor",
+      "pos": "3B",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "John Gil",
+      "pos": "SS",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Trevor Rogers",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Sam Antonacci",
+      "pos": "LF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Josue De Paula",
+      "pos": "LF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Caden Bodine",
+      "pos": "C",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Junior Caminero",
+      "pos": "3B",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Daylen Lile",
+      "pos": "OF",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Spencer Horwitz",
+      "pos": "UT",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Jacob Reimer",
+      "pos": "3B",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Nick Lodolo",
+      "pos": "SP",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Arjun Nimmala",
+      "pos": "SS",
+      "team": "St. Petersburg Tropapologists"
+     },
+     {
+      "player": "Mike Sirota",
+      "pos": "CF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Justin Crawford",
+      "pos": "LF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Lawrence Butler",
+      "pos": "RF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Dillon Dingler",
+      "pos": "C",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Nasim Nunez",
+      "pos": "SS",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "T.J. Rumfield",
+      "pos": "UT",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Caden Scarborough",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Carmen Mlodzinski",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "J.R. Ritchie",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Spencer Miles",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Zac Gallen",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Nick Loftin",
+      "pos": "2B",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Grant Holmes",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Michael Soroka",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Aaron Nola",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Drew Sommers",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Blaze Jordan",
+      "pos": "3B",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Enddy Azocar",
+      "pos": "CF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Gabe Speier",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Grayson Rodriguez",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Luis Gil",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Clayton Beeter",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Zack Gelof",
+      "pos": "3B",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Jackson Jobe",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Blade Tidwell",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Brooks Lee",
+      "pos": "INF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "LuJames Groover",
+      "pos": "3B",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Noah Schultz",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Evan Carter",
+      "pos": "OF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Bobby Miller",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Jack Leiter",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Druw Jones",
+      "pos": "CF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Joe Mack",
+      "pos": "C",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Andrew Vaughn",
+      "pos": "1B",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "James Triantos",
+      "pos": "CF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Andrew Alvarez",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Chandler Simpson",
+      "pos": "CF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Ezequiel Duran",
+      "pos": "SS",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Blaze Alexander",
+      "pos": "3B",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Maikel Garcia",
+      "pos": "3B",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Max Anderson",
+      "pos": "2B",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Emmet Sheehan",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Orion Kerkering",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Trevor McDonald",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Owen Ayers",
+      "pos": "C",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Noble Meyer",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Connor Prielipp",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Devin Fitz-Gerald",
+      "pos": "SS",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Logan Evans",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Keaton Winn",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Slade Cecconi",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Chase Petty",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Hayden Birdsong",
+      "pos": "RP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Reese Olson",
+      "pos": "SP",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "JJ Bleday",
+      "pos": "LF",
+      "team": "Sault Ste. Marie Locks"
+     },
+     {
+      "player": "Michael Massey",
+      "pos": "OF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Jake Bennett",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Jacob Melton",
+      "pos": "CF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Harry Ford",
+      "pos": "C",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Zyhir Hope",
+      "pos": "LF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Nate Lavender",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Jhostynxon Garcia",
+      "pos": "LF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Ozzie Albies",
+      "pos": "2B",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Oneil Cruz",
+      "pos": "CF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Gunnar Henderson",
+      "pos": "SS",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Trey Gibson",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Jarlin Susana",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Casey Schmitt",
+      "pos": "LF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Noah Cameron",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Bailey Ober",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Michael Forret",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Luis Campusano",
+      "pos": "C",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Corbin Burnes",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Jakob Junis",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Taylor Clarke",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Kane Kepley",
+      "pos": "CF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Gabriel Moreno",
+      "pos": "C",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Cade Povich",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Brayan Rocchio",
+      "pos": "INF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Bryan Abreu",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Carlos Estevez",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Ben Hess",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Shane McClanahan",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Mauricio Dubon",
+      "pos": "LF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "A.J. Blubaugh",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Kumar Rocker",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Jaxon Wiggins",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Luis Castillo",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Seth Hernandez",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Cade Horton",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Joe Musgrove",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Justin Steele",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Brooks Caple",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Tony Santillan",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Dansby Swanson",
+      "pos": "INF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Jefferson Rojas",
+      "pos": "2B",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Dylan Crews",
+      "pos": "RF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Ethan Frey",
+      "pos": "CF",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Grant Anderson",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Michael Busch",
+      "pos": "1B",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Jazz Chisholm Jr.",
+      "pos": "3B",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Porter Hodge",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Brock Stewart",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Spencer Strider",
+      "pos": "SP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Hunter Barco",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Anthony Nunez",
+      "pos": "RP",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Cooper Pratt",
+      "pos": "UT",
+      "team": "Southwest Kansas Rabid Coyotes"
+     },
+     {
+      "player": "Luis Robert Jr.",
+      "pos": "UT",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Jacob Gonzalez",
+      "pos": "SS",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Jose Ramirez",
+      "pos": "3B",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Javier Assad",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Gage Jump",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Ben Jacobs",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Alirio Ferrebus",
+      "pos": "C",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Randy Arozarena",
+      "pos": "LF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Luke Keaschall",
+      "pos": "CF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Matt Shaw",
+      "pos": "UT",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Nolan Perry",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Graham Ashcraft",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Boston Smith",
+      "pos": "C",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Hogan Harris",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Steven Cruz",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Tate Southisene",
+      "pos": "SS",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Jaison Chourio",
+      "pos": "CF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "George Kirby",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Tatsuya Imai",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Charlie Condon",
+      "pos": "LF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Rafael Devers",
+      "pos": "UT",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Andrew Abbott",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Cody Ponce",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Mick Abel",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Daniel Espino",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Dylan Smith",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Hagen Smith",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Juan Morillo",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Bryce Miller",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Cam Smith",
+      "pos": "RF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Carlos Correa",
+      "pos": "SS",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Francisco Alvarez",
+      "pos": "C",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Luke Adams",
+      "pos": "UT",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Hunter Gaddis",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Andre Pallante",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Henry Bolte",
+      "pos": "OF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Parker Messick",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Ty Johnson",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Aidan Smith",
+      "pos": "CF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Pete Alonso",
+      "pos": "1B",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "David Festa",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Travis Bazzana",
+      "pos": "UT",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Robby Ahlstrom",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Jeremy Pena",
+      "pos": "SS",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Colin Holderman",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Brett Bateman",
+      "pos": "UT",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Taj Bradley",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Pedro Ramirez",
+      "pos": "UT",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Keider Montero",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Brandon Marsh",
+      "pos": "CF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Robert Garcia",
+      "pos": "RP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Fernando Tatis Jr.",
+      "pos": "2B",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Bryce Elder",
+      "pos": "SP",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "James Tibbs III",
+      "pos": "RF",
+      "team": "Cuyahoga County Black Panthers"
+     },
+     {
+      "player": "Cam Schlittler",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Michael Arroyo",
+      "pos": "UT",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Edgardo Henriquez",
+      "pos": "RP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Dax Kilby",
+      "pos": "SS",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Brandon Clarke",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Ethan Salas",
+      "pos": "C",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Jesus Made",
+      "pos": "SS",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Luis Hernandez",
+      "pos": "SS",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Jace LaViolette",
+      "pos": "CF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Rainiel Rodriguez",
+      "pos": "C",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Cole Ragans",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Aaron Judge",
+      "pos": "UT",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Christian Encarnacion-Strand",
+      "pos": "3B",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Aidan Miller",
+      "pos": "SS",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Josh Jung",
+      "pos": "3B",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Jackson Holliday",
+      "pos": "2B",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Joshua Baez",
+      "pos": "CF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Ryan Weathers",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Max Clark",
+      "pos": "CF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Chase Harlan",
+      "pos": "3B",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Ben Brown",
+      "pos": "RP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "A.J. Ewing",
+      "pos": "LF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Angel Martinez",
+      "pos": "INF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Justin Martinez",
+      "pos": "RP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Kendry Chourio",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Daniel Palencia",
+      "pos": "RP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Ethan Holliday",
+      "pos": "SS",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Luis Mey",
+      "pos": "RP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Carlos Rodon",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Jonathan Bowlan",
+      "pos": "RP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Jac Caglianone",
+      "pos": "1B",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Walbert Urena",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Roki Sasaki",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Wyatt Langford",
+      "pos": "CF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Chase Burns",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Ronald Acuna Jr.",
+      "pos": "RF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Carlos Lagrange",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Tanner Franklin",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Michael Harris II",
+      "pos": "UT",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Samuel Basallo",
+      "pos": "C",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "William Contreras",
+      "pos": "C",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Eury Perez",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Xavier Neyens",
+      "pos": "3B",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Jordan Walker",
+      "pos": "OF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Spencer Schwellenbach",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Abner Uribe",
+      "pos": "RP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Ben Rice",
+      "pos": "1B",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Franklin Primera",
+      "pos": "C",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Bryce Rainer",
+      "pos": "SS",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Johnny King",
+      "pos": "SP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Brandyn Garcia",
+      "pos": "RP",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Francisco Renteria",
+      "pos": "CF",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Royce Lewis",
+      "pos": "1B",
+      "team": "Bronx Bandoleros"
+     },
+     {
+      "player": "Andres Gimenez",
+      "pos": "SS",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Nate George",
+      "pos": "CF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Vance Honeycutt",
+      "pos": "CF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Miguel Sime",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Andy Pages",
+      "pos": "CF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Jacob Misiorowski",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Brad Lord",
+      "pos": "RP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Bo Davidson",
+      "pos": "CF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Felipe De La Cruz",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Michael Wacha",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Ian Happ",
+      "pos": "OF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Yoshinobu Yamamoto",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Elly De La Cruz",
+      "pos": "INF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Liam Hicks",
+      "pos": "C",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Davis Martin",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Eduardo Rodriguez",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Jose Caballero",
+      "pos": "LF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Willy Adames",
+      "pos": "SS",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Emil Morales",
+      "pos": "SS",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Seth Lugo",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Tyson Hardin",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "J.T. Ginn",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Eduardo Quintero",
+      "pos": "CF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Cam Leiter",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Foster Griffin",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Nestor German",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Garrett Cleavinger",
+      "pos": "RP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Xavier Isaac",
+      "pos": "1B",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Erik Sabrowski",
+      "pos": "RP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Luis Garcia Jr.",
+      "pos": "2B",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Kody Clemens",
+      "pos": "RF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Matt McLain",
+      "pos": "2B",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Miguel Vargas",
+      "pos": "3B",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Mickey Moniak",
+      "pos": "CF",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Gregory Soto",
+      "pos": "RP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Coleman Crow",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Dustin May",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Ricky Tiedemann",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "JoJo Romero",
+      "pos": "RP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Mitch Keller",
+      "pos": "SP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Robert Suarez",
+      "pos": "RP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Max Muncy",
+      "pos": "UT",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Grant Taylor",
+      "pos": "RP",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Freddie Freeman",
+      "pos": "1B",
+      "team": "Arizona Asphalt"
+     },
+     {
+      "player": "Yohan Ramirez",
+      "pos": "RP",
+      "team": "Arizona Asphalt"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-09",
    "takenAt": "2026-12-10T09:22:52.664Z",
    "previousAt": "2026-12-07T21:30:23.051Z",

@@ -2,6 +2,137 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-15",
+   "takenAt": "2026-12-16T08:38:49.205Z",
+   "previousAt": "2026-12-10T09:22:52.664Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "new-period",
+    "period": 15,
+    "previousPeriod": 14,
+    "finals": [
+     {
+      "away": "Dallas Contenders",
+      "home": "SoFL Silver Medalists",
+      "awayScore": 99.68,
+      "homeScore": 150.96,
+      "awayDelta": 99.68,
+      "homeDelta": 150.96
+     },
+     {
+      "away": "Podunkville Praire Dogs",
+      "home": "I Miss The Podcast",
+      "awayScore": 109.7,
+      "homeScore": 124.92,
+      "awayDelta": 109.7,
+      "homeDelta": 124.92
+     },
+     {
+      "away": "Charlevoix Shanties",
+      "home": "Flower City Flyers",
+      "awayScore": 172.16,
+      "homeScore": 95.64,
+      "awayDelta": 172.16,
+      "homeDelta": 95.64
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "PNW Geoducks",
+      "awayScore": 130.72,
+      "homeScore": 136.26,
+      "awayDelta": 130.72,
+      "homeDelta": 136.26
+     },
+     {
+      "away": "MidWes BearTigers",
+      "home": "High Line Hitmen",
+      "awayScore": 115.34,
+      "homeScore": 148.48,
+      "awayDelta": 115.34,
+      "homeDelta": 148.48
+     },
+     {
+      "away": "San Diego Spirit",
+      "home": "Alton Owls",
+      "awayScore": 119.42,
+      "homeScore": 135.44,
+      "awayDelta": 119.42,
+      "homeDelta": 135.44
+     }
+    ],
+    "games": [
+     {
+      "away": "MidWes BearTigers",
+      "home": "I Miss The Podcast"
+     },
+     {
+      "away": "Charlevoix Shanties",
+      "home": "Dallas Contenders"
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "High Line Hitmen"
+     },
+     {
+      "away": "SoFL Silver Medalists",
+      "home": "Podunkville Praire Dogs"
+     }
+    ]
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Andy Dalton",
+      "pos": "QB",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Tommy Tremble",
+      "pos": "TE",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Cade Otton",
+      "pos": "TE",
+      "team": "Charlevoix Shanties"
+     },
+     {
+      "player": "Jalen Nailor",
+      "pos": "WR",
+      "team": "Charlevoix Shanties"
+     },
+     {
+      "player": "Jaylen Wright",
+      "pos": "RB",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Raheim Sanders",
+      "pos": "RB",
+      "team": "MidWes BearTigers"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Darren Waller",
+      "pos": "TE",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Matt Gay",
+      "pos": "K",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Mac Jones",
+      "pos": "QB",
+      "team": "Charlevoix Shanties"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-09",
    "takenAt": "2026-12-10T09:22:52.664Z",
    "previousAt": "2026-12-07T21:30:23.051Z",

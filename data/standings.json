@@ -2,6 +2,6 @@
  "error": {
   "onScreen": false,
   "code": "WARNING",
-  "message": "This API requires an API key. Contact Fantrax support to request access."
+  "message": "This API requires an API key. Request one at https://www.fantrax.com/developer"
  }
 }
