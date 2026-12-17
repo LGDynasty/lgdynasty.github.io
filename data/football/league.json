@@ -117,6 +117,7 @@
  "shard": 748,
  "sport": "nfl",
  "last_message_id": "1439246162686136320",
+ "draft_id": "1344914797522591745",
  "last_author_avatar": null,
  "last_author_display_name": "sys",
  "last_author_id": "166666666666666666",
@@ -126,7 +127,6 @@
  "last_message_time": 1797505534387,
  "last_pinned_message_id": null,
  "last_read_id": null,
- "draft_id": "1344914797522591745",
  "previous_league_id": "1243443639133159424",
  "roster_positions": [
   "QB",
