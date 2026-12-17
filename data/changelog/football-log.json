@@ -2,6 +2,74 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-16",
+   "takenAt": "2026-12-17T09:57:11.262Z",
+   "previousAt": "2026-12-16T08:38:49.205Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "none",
+    "period": 15,
+    "changes": []
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Jason Sanders",
+      "pos": "K",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Keaton Mitchell",
+      "pos": "RB",
+      "team": "The Valley Gridlords"
+     },
+     {
+      "player": "Josh Williams",
+      "pos": "RB",
+      "team": "High Line Hitmen"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Keenan Allen",
+      "pos": "WR",
+      "team": "High Line Hitmen"
+     },
+     {
+      "player": "Ameer Abdullah",
+      "pos": "RB",
+      "team": "The Valley Gridlords"
+     },
+     {
+      "player": "Kalif Raymond",
+      "pos": "WR",
+      "team": "Alton Owls"
+     },
+     {
+      "player": "MarShawn Lloyd",
+      "pos": "RB",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Jaylen Wright",
+      "pos": "RB",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Will Reichard",
+      "pos": "K",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Sam Roush",
+      "pos": "TE",
+      "team": "Charlevoix Shanties"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-15",
    "takenAt": "2026-12-16T08:38:49.205Z",
    "previousAt": "2026-12-10T09:22:52.664Z",
