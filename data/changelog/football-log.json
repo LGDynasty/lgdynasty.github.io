@@ -2,6 +2,77 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-17",
+   "takenAt": "2026-12-18T11:29:32.208Z",
+   "previousAt": "2026-12-17T09:57:11.262Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "changes",
+    "period": 15,
+    "changes": [
+     {
+      "away": "MidWes BearTigers",
+      "home": "I Miss The Podcast",
+      "awayScore": 28.2,
+      "homeScore": 13.8,
+      "awayDelta": 28.2,
+      "homeDelta": 13.8
+     },
+     {
+      "away": "Charlevoix Shanties",
+      "home": "Dallas Contenders",
+      "awayScore": 23.58,
+      "homeScore": 0,
+      "awayDelta": 23.58,
+      "homeDelta": 0
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "High Line Hitmen",
+      "awayScore": 5,
+      "homeScore": 0,
+      "awayDelta": 5,
+      "homeDelta": 0
+     },
+     {
+      "away": "SoFL Silver Medalists",
+      "home": "Podunkville Praire Dogs",
+      "awayScore": 0,
+      "homeScore": 15.6,
+      "awayDelta": 0,
+      "homeDelta": 15.6
+     }
+    ]
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Mac Jones",
+      "pos": "QB",
+      "team": "I Miss The Podcast"
+     },
+     {
+      "player": "Kedon Slovis",
+      "pos": "QB",
+      "team": "MidWes BearTigers"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Andy Dalton",
+      "pos": "QB",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Sione Vaki",
+      "pos": "RB",
+      "team": "I Miss The Podcast"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-16",
    "takenAt": "2026-12-17T09:57:11.262Z",
    "previousAt": "2026-12-16T08:38:49.205Z",
