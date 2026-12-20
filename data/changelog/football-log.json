@@ -2,6 +2,61 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-19",
+   "takenAt": "2026-12-20T10:58:02.573Z",
+   "previousAt": "2026-12-19T09:18:58.387Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "changes",
+    "period": 15,
+    "changes": [
+     {
+      "away": "MidWes BearTigers",
+      "home": "I Miss The Podcast",
+      "awayScore": 28.2,
+      "homeScore": 21.8,
+      "awayDelta": 0,
+      "homeDelta": 8
+     },
+     {
+      "away": "Charlevoix Shanties",
+      "home": "Dallas Contenders",
+      "awayScore": 41.08,
+      "homeScore": 22.8,
+      "awayDelta": 17.5,
+      "homeDelta": 22.8
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "High Line Hitmen",
+      "awayScore": 5,
+      "homeScore": 82.84,
+      "awayDelta": 0,
+      "homeDelta": 82.84
+     },
+     {
+      "away": "SoFL Silver Medalists",
+      "home": "Podunkville Praire Dogs",
+      "awayScore": 16.74,
+      "homeScore": 35.1,
+      "awayDelta": 16.74,
+      "homeDelta": 19.5
+     }
+    ]
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [
+     {
+      "player": "Kayshon Boutte",
+      "pos": "WR",
+      "team": "Charlevoix Shanties"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-18",
    "takenAt": "2026-12-19T09:18:58.387Z",
    "previousAt": "2026-12-18T11:29:32.208Z",
