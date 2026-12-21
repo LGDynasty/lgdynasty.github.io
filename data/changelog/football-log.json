@@ -2,6 +2,66 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-20",
+   "takenAt": "2026-12-21T10:42:33.772Z",
+   "previousAt": "2026-12-20T10:58:02.573Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "changes",
+    "period": 15,
+    "changes": [
+     {
+      "away": "MidWes BearTigers",
+      "home": "I Miss The Podcast",
+      "awayScore": 114.56,
+      "homeScore": 115.08,
+      "awayDelta": 86.36,
+      "homeDelta": 93.28
+     },
+     {
+      "away": "Charlevoix Shanties",
+      "home": "Dallas Contenders",
+      "awayScore": 132.08,
+      "homeScore": 90.1,
+      "awayDelta": 91,
+      "homeDelta": 67.3
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "High Line Hitmen",
+      "awayScore": 119.84,
+      "homeScore": 134.9,
+      "awayDelta": 114.84,
+      "homeDelta": 52.06
+     },
+     {
+      "away": "SoFL Silver Medalists",
+      "home": "Podunkville Praire Dogs",
+      "awayScore": 176.68,
+      "homeScore": 104.78,
+      "awayDelta": 159.94,
+      "homeDelta": 69.68
+     }
+    ]
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [
+     {
+      "player": "Mac Jones",
+      "pos": "QB",
+      "team": "I Miss The Podcast"
+     },
+     {
+      "player": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "I Miss The Podcast"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-19",
    "takenAt": "2026-12-20T10:58:02.573Z",
    "previousAt": "2026-12-19T09:18:58.387Z",
