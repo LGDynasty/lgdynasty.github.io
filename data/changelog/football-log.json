@@ -2,6 +2,48 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-23",
+   "takenAt": "2026-12-24T10:29:04.492Z",
+   "previousAt": "2026-12-23T10:12:34.952Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "none",
+    "period": 16,
+    "changes": []
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [
+     {
+      "player": "Tyler Higbee",
+      "pos": "TE",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Jalen Nailor",
+      "pos": "WR",
+      "team": "Charlevoix Shanties"
+     },
+     {
+      "player": "Darnell Washington",
+      "pos": "TE",
+      "team": "Flower City Flyers"
+     },
+     {
+      "player": "Kedon Slovis",
+      "pos": "QB",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Tai Felton",
+      "pos": "WR",
+      "team": "Flower City Flyers"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-22",
    "takenAt": "2026-12-23T10:12:34.952Z",
    "previousAt": "2026-12-22T10:21:06.546Z",
