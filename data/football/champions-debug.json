@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:41:04.567Z",
+ "updatedAt": "2026-12-25T18:45:17.202Z",
  "seasonsChecked": [
   {
    "season": "2026",
@@ -8,8 +8,8 @@
    "previousLeagueId": "1243443639133159424",
    "bracketMatches": 9,
    "finalMatch": {
-    "p": 1,
     "m": 7,
+    "p": 1,
     "r": 3,
     "l": null,
     "w": null,
