@@ -2,6 +2,47 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-24",
+   "takenAt": "2026-12-25T10:41:06.856Z",
+   "previousAt": "2026-12-24T10:29:04.492Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "changes",
+    "period": 16,
+    "changes": [
+     {
+      "away": "High Line Hitmen",
+      "home": "Charlevoix Shanties",
+      "awayScore": 0,
+      "homeScore": 7.4,
+      "awayDelta": 0,
+      "homeDelta": 7.4
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "Dallas Contenders",
+      "awayScore": 14.06,
+      "homeScore": 0,
+      "awayDelta": 14.06,
+      "homeDelta": 0
+     },
+     {
+      "away": "Alton Owls",
+      "home": "Flower City Flyers",
+      "awayScore": 4,
+      "homeScore": 0,
+      "awayDelta": 4,
+      "homeDelta": 0
+     }
+    ]
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-23",
    "takenAt": "2026-12-24T10:29:04.492Z",
    "previousAt": "2026-12-23T10:12:34.952Z",
