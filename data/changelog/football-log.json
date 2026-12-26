@@ -2,6 +2,95 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-25",
+   "takenAt": "2026-12-26T10:08:16.579Z",
+   "previousAt": "2026-12-25T10:41:06.856Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "changes",
+    "period": 16,
+    "changes": [
+     {
+      "away": "PNW Geoducks",
+      "home": "I Miss The Podcast",
+      "awayScore": 48.1,
+      "homeScore": 39.7,
+      "awayDelta": 48.1,
+      "homeDelta": 39.7
+     },
+     {
+      "away": "High Line Hitmen",
+      "home": "Charlevoix Shanties",
+      "awayScore": 49.24,
+      "homeScore": 63.1,
+      "awayDelta": 49.24,
+      "homeDelta": 55.7
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "Dallas Contenders",
+      "awayScore": 45.7,
+      "homeScore": 0,
+      "awayDelta": 31.64,
+      "homeDelta": 0
+     },
+     {
+      "away": "San Diego Spirit",
+      "home": "Podunkville Praire Dogs",
+      "awayScore": 0,
+      "homeScore": 3,
+      "awayDelta": 0,
+      "homeDelta": 3
+     },
+     {
+      "away": "Alton Owls",
+      "home": "Flower City Flyers",
+      "awayScore": 36.1,
+      "homeScore": 8.2,
+      "awayDelta": 32.1,
+      "homeDelta": 8.2
+     }
+    ]
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Joe Mixon",
+      "pos": "RB",
+      "team": "High Line Hitmen"
+     },
+     {
+      "player": "Will Howard",
+      "pos": "QB",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "PNW Geoducks"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Jacoby Brissett",
+      "pos": "QB",
+      "team": "PNW Geoducks"
+     },
+     {
+      "player": "Austin Ekeler",
+      "pos": "RB",
+      "team": "Alton Owls"
+     },
+     {
+      "player": "Josh Cameron",
+      "pos": "WR",
+      "team": "High Line Hitmen"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-24",
    "takenAt": "2026-12-25T10:41:06.856Z",
    "previousAt": "2026-12-24T10:29:04.492Z",
