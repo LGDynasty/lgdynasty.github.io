@@ -2,6 +2,69 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-26",
+   "takenAt": "2026-12-27T11:56:32.592Z",
+   "previousAt": "2026-12-26T10:08:16.579Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "changes",
+    "period": 16,
+    "changes": [
+     {
+      "away": "PNW Geoducks",
+      "home": "I Miss The Podcast",
+      "awayScore": 69.58,
+      "homeScore": 52.2,
+      "awayDelta": 21.48,
+      "homeDelta": 12.5
+     },
+     {
+      "away": "High Line Hitmen",
+      "home": "Charlevoix Shanties",
+      "awayScore": 62.24,
+      "homeScore": 63.1,
+      "awayDelta": 13,
+      "homeDelta": 0
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "Dallas Contenders",
+      "awayScore": 73,
+      "homeScore": 9.4,
+      "awayDelta": 27.3,
+      "homeDelta": 9.4
+     },
+     {
+      "away": "San Diego Spirit",
+      "home": "Podunkville Praire Dogs",
+      "awayScore": 0,
+      "homeScore": 16.42,
+      "awayDelta": 0,
+      "homeDelta": 13.42
+     },
+     {
+      "away": "Alton Owls",
+      "home": "Flower City Flyers",
+      "awayScore": 36.1,
+      "homeScore": 35.82,
+      "awayDelta": 0,
+      "homeDelta": 27.62
+     }
+    ]
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Jahan Dotson",
+      "pos": "WR",
+      "team": "Charlevoix Shanties"
+     }
+    ],
+    "dropped": [],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-25",
    "takenAt": "2026-12-26T10:08:16.579Z",
    "previousAt": "2026-12-25T10:41:06.856Z",
