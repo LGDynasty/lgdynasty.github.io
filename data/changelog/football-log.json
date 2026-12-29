@@ -2,6 +2,65 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-28",
+   "takenAt": "2026-12-29T07:15:05.562Z",
+   "previousAt": "2026-12-28T11:40:17.053Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "new-period",
+    "period": 17,
+    "previousPeriod": 16,
+    "finals": [
+     {
+      "away": "PNW Geoducks",
+      "home": "I Miss The Podcast",
+      "awayScore": 112.28,
+      "homeScore": 113.3,
+      "awayDelta": 0,
+      "homeDelta": 37.4
+     },
+     {
+      "away": "High Line Hitmen",
+      "home": "Charlevoix Shanties",
+      "awayScore": 100.94,
+      "homeScore": 107.92,
+      "awayDelta": 0,
+      "homeDelta": 4
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "Dallas Contenders",
+      "awayScore": 116.4,
+      "homeScore": 97.24,
+      "awayDelta": 0,
+      "homeDelta": 0
+     },
+     {
+      "away": "San Diego Spirit",
+      "home": "Podunkville Praire Dogs",
+      "awayScore": 80.72,
+      "homeScore": 109.74,
+      "awayDelta": 0,
+      "homeDelta": 18.2
+     },
+     {
+      "away": "Alton Owls",
+      "home": "Flower City Flyers",
+      "awayScore": 115.38,
+      "homeScore": 126.56,
+      "awayDelta": 38,
+      "homeDelta": 0
+     }
+    ],
+    "games": []
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-27",
    "takenAt": "2026-12-28T11:40:17.053Z",
    "previousAt": "2026-12-27T11:56:32.592Z",
