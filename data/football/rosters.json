@@ -281,7 +281,7 @@
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 60,
-   "waiver_position": 11,
+   "waiver_position": 10,
    "wins": 8
   },
   "starters": [
@@ -425,7 +425,7 @@
    "ties": 0,
    "total_moves": 0,
    "waiver_budget_used": 99,
-   "waiver_position": 12,
+   "waiver_position": 11,
    "wins": 10
   },
   "starters": [
@@ -730,11 +730,11 @@
   "starters": [
    "11566",
    "9506",
-   "7588",
+   "6790",
    "2133",
    "2216",
    "1466",
-   "12507",
+   "7588",
    "11562",
    "2020"
   ],
@@ -831,6 +831,7 @@
    "10222",
    "11610",
    "11625",
+   "11729",
    "12482",
    "12483",
    "12494",
@@ -872,8 +873,8 @@
    "ppts_decimal": 44,
    "ties": 0,
    "total_moves": 0,
-   "waiver_budget_used": 92,
-   "waiver_position": 10,
+   "waiver_budget_used": 94,
+   "waiver_position": 12,
    "wins": 9
   },
   "starters": [

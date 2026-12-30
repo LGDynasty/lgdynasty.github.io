@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T06:37:38.022Z",
+ "updatedAt": "2026-12-30T13:13:43.247Z",
  "seasonsChecked": [
   {
    "season": "2026",
@@ -13,8 +13,8 @@
     "r": 3,
     "l": null,
     "w": null,
-    "t1": null,
-    "t2": null,
+    "t1": 12,
+    "t2": 6,
     "t2_from": {
      "w": 5
     },
