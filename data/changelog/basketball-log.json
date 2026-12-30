@@ -2,6 +2,21 @@
  "sport": "basketball",
  "entries": [
   {
+   "date": "2026-12-29",
+   "takenAt": "2026-12-30T06:37:38.429Z",
+   "previousAt": "2026-12-29T07:15:05.562Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "none",
+    "changes": []
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-28",
    "takenAt": "2026-12-29T07:15:05.562Z",
    "previousAt": "2026-12-28T11:40:17.053Z",
