@@ -2,6 +2,44 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-30",
+   "takenAt": "2026-12-31T06:32:42.186Z",
+   "previousAt": "2026-12-30T06:37:38.429Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "none",
+    "period": 17,
+    "changes": []
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Sione Vaki",
+      "pos": "RB",
+      "team": "I Miss The Podcast"
+     }
+    ],
+    "dropped": [
+     {
+      "player": "Geno Smith",
+      "pos": "QB",
+      "team": "San Diego Spirit"
+     },
+     {
+      "player": "Gunnar Helm",
+      "pos": "TE",
+      "team": "Charlevoix Shanties"
+     },
+     {
+      "player": "Will Howard",
+      "pos": "QB",
+      "team": "PNW Geoducks"
+     }
+    ],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-29",
    "takenAt": "2026-12-30T06:37:38.429Z",
    "previousAt": "2026-12-29T07:15:05.562Z",
