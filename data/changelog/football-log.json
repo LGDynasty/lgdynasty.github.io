@@ -2,6 +2,63 @@
  "sport": "football",
  "entries": [
   {
+   "date": "2026-12-31",
+   "takenAt": "2027-01-01T07:01:40.691Z",
+   "previousAt": "2026-12-31T06:32:42.186Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "changes",
+    "period": 17,
+    "changes": [
+     {
+      "away": "PNW Geoducks",
+      "home": "High Line Hitmen",
+      "awayScore": 32.6,
+      "homeScore": 17,
+      "awayDelta": 32.6,
+      "homeDelta": 17
+     },
+     {
+      "away": "The Valley Gridlords",
+      "home": "MidWes BearTigers",
+      "awayScore": 46,
+      "homeScore": 0,
+      "awayDelta": 46,
+      "homeDelta": 0
+     },
+     {
+      "away": "Podunkville Praire Dogs",
+      "home": "Flower City Flyers",
+      "awayScore": 0,
+      "homeScore": 15,
+      "awayDelta": 0,
+      "homeDelta": 15
+     }
+    ]
+   },
+   "transactions": {
+    "added": [
+     {
+      "player": "Jameis Winston",
+      "pos": "QB",
+      "team": "MidWes BearTigers"
+     },
+     {
+      "player": "Josh Cuevas",
+      "pos": "TE",
+      "team": "High Line Hitmen"
+     },
+     {
+      "player": "Josh Cameron",
+      "pos": "WR",
+      "team": "High Line Hitmen"
+     }
+    ],
+    "dropped": [],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-30",
    "takenAt": "2026-12-31T06:32:42.186Z",
    "previousAt": "2026-12-30T06:37:38.429Z",
