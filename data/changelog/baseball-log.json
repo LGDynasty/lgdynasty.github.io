@@ -2,6 +2,21 @@
  "sport": "baseball",
  "entries": [
   {
+   "date": "2027-01-01",
+   "takenAt": "2027-01-02T06:31:42.190Z",
+   "previousAt": "2027-01-01T07:01:40.691Z",
+   "baseline": false,
+   "matchups": {
+    "kind": "none",
+    "changes": []
+   },
+   "transactions": {
+    "added": [],
+    "dropped": [],
+    "moved": []
+   }
+  },
+  {
    "date": "2026-12-31",
    "takenAt": "2027-01-01T07:01:40.691Z",
    "previousAt": "2026-12-31T06:32:42.186Z",
